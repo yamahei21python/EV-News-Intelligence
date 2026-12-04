@@ -1,6 +1,6 @@
 {
-    "updated_at": "2026-12-03 20:52:55",
-    "total_count": 148,
+    "updated_at": "2026-12-04 10:31:39",
+    "total_count": 244,
     "articles": [
         {
             "id": 161074,
@@ -1185,6 +1185,774 @@
             "published": "Wed, 02 Dec 2026 22:25:00 GMT",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFA1cDVzWjhFODRvamxKZjBMSDNQVjRSYmc4Y3huN1Rfa3ZIaUE5aWlJc0oxbmZDcnQ2ZDFvOWR3SUJfZ1IwX0V5bGIyTHc0YTB4d0xTcU1GVFVMRmZMTFNXcjdrMDBiNnpZMEstRmU1THJpSFNST2NBM1NyTHZjRkE?oc=5\" target=\"_blank\">新型『ジープ・レネゲード』は2030年までに発売 新プラットフォームで内燃機関とEV展開 先月発表新戦略の目玉に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
             "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 616097,
+            "title": "国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ - オルタナ",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QTkdzUWQxMWpaNVF6bEhqdWtPZUdJYURFNGFOdlRGZy15M2pGcGtpZTNhTklfLUZvZUExRlZGOFZGUzBqYUJlNA?oc=5",
+            "published": "Fri, 04 Dec 2026 09:05:33 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5QTkdzUWQxMWpaNVF6bEhqdWtPZUdJYURFNGFOdlRGZy15M2pGcGtpZTNhTklfLUZvZUExRlZGOFZGUzBqYUJlNA?oc=5\" target=\"_blank\">国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">オルタナ</font>",
+            "site_name": "オルタナ"
+        },
+        {
+            "id": 782619,
+            "title": "【独自】EV補助金 来年1月以降の新車登録を対象に4月から新たな補助金申請を可能にする方向で検討 予算の確保を前提に 政府 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweUU3MzcwQUZ3NWJpenZTVTF3TW9sNmg1VXZBM0hSb01yMkg5S2MxNnI0UHJuMkVXQVFmbThyTkwyMlZxRDc1c3BnM3pvc1p0alVFMDFzYw?oc=5",
+            "published": "Fri, 04 Dec 2026 10:07:21 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweUU3MzcwQUZ3NWJpenZTVTF3TW9sNmg1VXZBM0hSb01yMkg5S2MxNnI0UHJuMkVXQVFmbThyTkwyMlZxRDc1c3BnM3pvc1p0alVFMDFzYw?oc=5\" target=\"_blank\">【独自】EV補助金 来年1月以降の新車登録を対象に4月から新たな補助金申請を可能にする方向で検討 予算の確保を前提に 政府</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TBS NEWS DIG</font>",
+            "site_name": "TBS NEWS DIG"
+        },
+        {
+            "id": 601620,
+            "title": "自民税制調査会 EVの自動車重量税 道路負荷踏まえ税額検討急ぐ - NHKニュース",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01MmJIN3ZIclNxQ0RCbTJ1YnFSVFFtZ2JsN2lJZVEyRHNqMTZsYWxILV85elpianVuYUozMEZQdHZoRjlxdUM5NEREWC1pRTIxY3l0TG0yZlFwYnExYzJV?oc=5",
+            "published": "Fri, 04 Dec 2026 09:34:54 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE01MmJIN3ZIclNxQ0RCbTJ1YnFSVFFtZ2JsN2lJZVEyRHNqMTZsYWxILV85elpianVuYUozMEZQdHZoRjlxdUM5NEREWC1pRTIxY3l0TG0yZlFwYnExYzJV?oc=5\" target=\"_blank\">自民税制調査会 EVの自動車重量税 道路負荷踏まえ税額検討急ぐ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NHKニュース</font>",
+            "site_name": "NHKニュース"
+        },
+        {
+            "id": 210300,
+            "title": "国内EVシェア初の5%超え、補助金切れで駆け込み 世界水準なお遠く - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYjd6T1pqOGdObjNMcW5xSUtqRFJrenhONklDMWJPcWdIcWVoY3JITnJiVk9XckNhSU1NM3ZuckdXdEdDamJWdS1KLUFlQXlUTVNrZjlFMDRtOFNjNWdYNG9La3FGR3QxZVRtVA?oc=5",
+            "published": "Fri, 04 Dec 2026 04:32:09 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBsYjd6T1pqOGdObjNMcW5xSUtqRFJrenhONklDMWJPcWdIcWVoY3JITnJiVk9XckNhSU1NM3ZuckdXdEdDamJWdS1KLUFlQXlUTVNrZjlFMDRtOFNjNWdYNG9La3FGR3QxZVRtVA?oc=5\" target=\"_blank\">国内EVシェア初の5%超え、補助金切れで駆け込み 世界水準なお遠く</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+            "site_name": "日本経済新聞"
+        },
+        {
+            "id": 402331,
+            "title": "EVバッテリー、想定外の「第二の人生」 - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVBLcE1ncThjd1F0cUpqVUhDbmZ0d2RSdGVBTkl4YmdiOXdFR1hVdTE1R1JRakpjZ1JDcEFDc1l0Z3k1bG5wY2gzMzdvNHQwQ0ZBM2ZaMGVQbS16OV81dkx3MmsxQ3FtNmhuVzRwaHM2b0d2TExIMzQ0dFNocWR0cFd6QQ?oc=5",
+            "published": "Fri, 04 Dec 2026 01:40:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVBLcE1ncThjd1F0cUpqVUhDbmZ0d2RSdGVBTkl4YmdiOXdFR1hVdTE1R1JRakpjZ1JDcEFDc1l0Z3k1bG5wY2gzMzdvNHQwQ0ZBM2ZaMGVQbS16OV81dkx3MmsxQ3FtNmhuVzRwaHM2b0d2TExIMzQ0dFNocWR0cFd6QQ?oc=5\" target=\"_blank\">EVバッテリー、想定外の「第二の人生」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+            "site_name": "WSJ"
+        },
+        {
+            "id": 989321,
+            "title": "EVが公道を駆け抜ける！南相馬・小高で12月10日にレース:イベント・レジャー - 福島民友新聞社",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ybklTdW5lSm9JWkZEQUdFTFVIbjhyUWY2cUZMRXM0OGw4V1o2WFJFMXhVTnpuZHBKN2tNcERLa0Npb0lfRlBqbGFaUmhtdXVTVl96TUVkMGt4bVQxUkJfS0xKNUNCTlVQ?oc=5",
+            "published": "Fri, 04 Dec 2026 02:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE4ybklTdW5lSm9JWkZEQUdFTFVIbjhyUWY2cUZMRXM0OGw4V1o2WFJFMXhVTnpuZHBKN2tNcERLa0Npb0lfRlBqbGFaUmhtdXVTVl96TUVkMGt4bVQxUkJfS0xKNUNCTlVQ?oc=5\" target=\"_blank\">EVが公道を駆け抜ける！南相馬・小高で12月10日にレース:イベント・レジャー</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福島民友新聞社</font>",
+            "site_name": "福島民友新聞社"
+        },
+        {
+            "id": 515916,
+            "title": "EV見に来た客に逆質問「修正点は？」でも名刺交換NG、鴻海の戦略 - 朝日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dVFkR0RWOHVQNGRiMHpFSHhPQXVOMnVISDlLalA0TDNQS1pDSWRpdEphb21NUHRtaDlEYjZ4N3pSQlN6RkRENVhkY2I4LWduSnhQbVhHRkh0OXQ3d3ZWbERacGJFVXM?oc=5",
+            "published": "Thu, 03 Dec 2026 22:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dVFkR0RWOHVQNGRiMHpFSHhPQXVOMnVISDlLalA0TDNQS1pDSWRpdEphb21NUHRtaDlEYjZ4N3pSQlN6RkRENVhkY2I4LWduSnhQbVhHRkh0OXQ3d3ZWbERacGJFVXM?oc=5\" target=\"_blank\">EV見に来た客に逆質問「修正点は？」でも名刺交換NG、鴻海の戦略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
+            "site_name": "朝日新聞"
+        },
+        {
+            "id": 966070,
+            "title": "豪大研究チーム、使用済みＥＶ電池を３分で診断 - Economic Media Bulletin Limited (EMB)",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QMEJiV2JlT3NxLXVWVVRPNWtubDFkdXpRTjBNTHNENGoyY2tLb2hPUmhvcmF6TXlWdUE5QTZoTFprd0VkdVFTTnFnR0hycXBTU3ZpVXZ4QTg4dGNqcWc?oc=5",
+            "published": "Fri, 04 Dec 2026 07:49:50 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QMEJiV2JlT3NxLXVWVVRPNWtubDFkdXpRTjBNTHNENGoyY2tLb2hPUmhvcmF6TXlWdUE5QTZoTFprd0VkdVFTTnFnR0hycXBTU3ZpVXZ4QTg4dGNqcWc?oc=5\" target=\"_blank\">豪大研究チーム、使用済みＥＶ電池を３分で診断</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Economic Media Bulletin Limited (EMB)</font>",
+            "site_name": "Economic Media Bulletin Limited (EMB)"
+        },
+        {
+            "id": 758997,
+            "title": "中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設 - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXpkc3FuRUoxdE5SUklHRkJGR0ZQaHBuZ1hqN0otTXFpbFdnb2xFb0VNWjRQSy1IV3IweE9Pa284UXIyQmNEUXZtb3NyQkF4Q1BEZDdibHlVdklobWlMZ0NDZWV1UUM3UVhOS3h5MHMteENoYnFlR2ZyVi1iSWFrVHhlbGFtT28?oc=5",
+            "published": "Fri, 04 Dec 2026 05:04:15 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOOXpkc3FuRUoxdE5SUklHRkJGR0ZQaHBuZ1hqN0otTXFpbFdnb2xFb0VNWjRQSy1IV3IweE9Pa284UXIyQmNEUXZtb3NyQkF4Q1BEZDdibHlVdklobWlMZ0NDZWV1UUM3UVhOS3h5MHMteENoYnFlR2ZyVi1iSWFrVHhlbGFtT28?oc=5\" target=\"_blank\">中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+            "site_name": "Reuters"
+        },
+        {
+            "id": 81939,
+            "title": "EVバッテリー、想定外の「第二の人生」 | The Wall Street Journal発 - ダイヤモンド・オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VcmVrMVh5QWZoeU9NUi04c1Z2bDVLSy1Uek9qSGxnY3pOVTZtZm9VSG5lUDdYelRPVGRzTkRXekhNNmJ4ZEJPbGFXY0M?oc=5",
+            "published": "Fri, 04 Dec 2026 01:40:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VcmVrMVh5QWZoeU9NUi04c1Z2bDVLSy1Uek9qSGxnY3pOVTZtZm9VSG5lUDdYelRPVGRzTkRXekhNNmJ4ZEJPbGFXY0M?oc=5\" target=\"_blank\">EVバッテリー、想定外の「第二の人生」 | The Wall Street Journal発</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ダイヤモンド・オンライン</font>",
+            "site_name": "ダイヤモンド・オンライン"
+        },
+        {
+            "id": 641671,
+            "title": "【独自】EV補助金 来年1月以降の新車登録を対象に4月から新たな補助金申請を可能にする方向で検討 予算の確保を前提に 政府 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNVThacmZ4NjZweE5ETXlhdGF0MFdxd1FKN0Y1cmlmMkVZQlZncVVFMXh6YzJRQnozV0pEek9NWFcyWjVWVXFYR09rTXVvd0pHcEhrbEV4eC1RdG9MamdkNDJEZU5sVF83YnIyXy1SNDMtRnh6?oc=5",
+            "published": "Fri, 04 Dec 2026 10:07:21 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBNVThacmZ4NjZweE5ETXlhdGF0MFdxd1FKN0Y1cmlmMkVZQlZncVVFMXh6YzJRQnozV0pEek9NWFcyWjVWVXFYR09rTXVvd0pHcEhrbEV4eC1RdG9MamdkNDJEZU5sVF83YnIyXy1SNDMtRnh6?oc=5\" target=\"_blank\">【独自】EV補助金 来年1月以降の新車登録を対象に4月から新たな補助金申請を可能にする方向で検討 予算の確保を前提に 政府</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TBS NEWS DIG</font>",
+            "site_name": "TBS NEWS DIG"
+        },
+        {
+            "id": 271629,
+            "title": "【独自】2027年1月以降の新車登録で補助を検討 11月終了のEV購入補助金 額は最大130万円から最大70万円程度に減額する案を軸に調整（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVDNERDh1dlM4eVp4b2x5UVIyMzk3SVV3M0FYekxKZ2wtSXc2VjJHd3A0MnR5TVpuemVzMzNaMFBzbWRMMzhWd1lZSEJQSWFPcUlwMnh0Wk5BRjN2cFpDVFVXLW9PTExiR3M3NkQtZ3UxazNZRnN5MlFZUmhqX2c?oc=5",
+            "published": "Fri, 04 Dec 2026 03:32:37 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVDNERDh1dlM4eVp4b2x5UVIyMzk3SVV3M0FYekxKZ2wtSXc2VjJHd3A0MnR5TVpuemVzMzNaMFBzbWRMMzhWd1lZSEJQSWFPcUlwMnh0Wk5BRjN2cFpDVFVXLW9PTExiR3M3NkQtZ3UxazNZRnN5MlFZUmhqX2c?oc=5\" target=\"_blank\">【独自】2027年1月以降の新車登録で補助を検討 11月終了のEV購入補助金 額は最大130万円から最大70万円程度に減額する案を軸に調整（TBS NEWS DIG Powered by JNN）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 856723,
+            "title": "【兵庫】BYDの国内最大ショールーム、姫路に 軽EV「ラッコ」など6車種展示 - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xdmFKOGYtQU5pWUtsZzc0SzBPZHlsSm4yaEx6b3hQcERGTFFuWWU4S1FQS2Ryc3Y1Q1F5SUlBRTZsRjhSdDBxMzNiZXpSNGgzaFJjLWtRcHlhMXd3VUV1WF8xNTNuWmtHRElrYw?oc=5",
+            "published": "Fri, 04 Dec 2026 07:28:14 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5xdmFKOGYtQU5pWUtsZzc0SzBPZHlsSm4yaEx6b3hQcERGTFFuWWU4S1FQS2Ryc3Y1Q1F5SUlBRTZsRjhSdDBxMzNiZXpSNGgzaFJjLWtRcHlhMXd3VUV1WF8xNTNuWmtHRElrYw?oc=5\" target=\"_blank\">【兵庫】BYDの国内最大ショールーム、姫路に 軽EV「ラッコ」など6車種展示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+            "site_name": "日本経済新聞"
+        },
+        {
+            "id": 923273,
+            "title": "石川県津幡町が最新EVバスを披露 来月から「のるーと津幡」で運行（石川テレビ） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zd0I2YmJBUDVGOHRHMFFrcHhqdF84blVKTVliM2pCNEJQX2N1UVgxSjFCUVNiVTBFOXotX1lMWHB0MGVaWGhqN0FxYnM5bVhZZkJoVkd1TWtIVG9yUTM5RGtFejNIQmh4NWtZTjVWRVEyTVF5WWZGbXNxV1dUQk0?oc=5",
+            "published": "Fri, 04 Dec 2026 09:46:01 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9zd0I2YmJBUDVGOHRHMFFrcHhqdF84blVKTVliM2pCNEJQX2N1UVgxSjFCUVNiVTBFOXotX1lMWHB0MGVaWGhqN0FxYnM5bVhZZkJoVkd1TWtIVG9yUTM5RGtFejNIQmh4NWtZTjVWRVEyTVF5WWZGbXNxV1dUQk0?oc=5\" target=\"_blank\">石川県津幡町が最新EVバスを披露 来月から「のるーと津幡」で運行（石川テレビ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 543076,
+            "title": "BYDハンガリーEV工場、27年に稼働 年間30万台生産 - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV3F5Qk92emdyblpGcGQ1Q1NKNXpSdG12Q2pSZ3pfUWU4LVJDbnNVMXM4d0NOS0VQYm1WS29IT2JzVG54QTFRNEdDT096YmJnbjNHUjVrNHhWT1QyVkJXTlhOOFV5Qmhpc2w4Qw?oc=5",
+            "published": "Fri, 04 Dec 2026 08:10:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV3F5Qk92emdyblpGcGQ1Q1NKNXpSdG12Q2pSZ3pfUWU4LVJDbnNVMXM4d0NOS0VQYm1WS29IT2JzVG54QTFRNEdDT096YmJnbjNHUjVrNHhWT1QyVkJXTlhOOFV5Qmhpc2w4Qw?oc=5\" target=\"_blank\">BYDハンガリーEV工場、27年に稼働 年間30万台生産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+            "site_name": "日本経済新聞"
+        },
+        {
+            "id": 296361,
+            "title": "盛岡市の都南営業所管内でEVバスの運行開始 これで盛岡地区すべての営業所で導入 岩手 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3VnJyWGFfMlJQbWluRWRDRWg3TDZCd2dpTjlJS2hnNEFqZ1FHUFpsVVJpaHU2a2h1MWVZaVhVUlFsVmsyc2RycFU3ejdsUWZPMnk3clQzblFxUQ?oc=5",
+            "published": "Fri, 04 Dec 2026 06:56:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3VnJyWGFfMlJQbWluRWRDRWg3TDZCd2dpTjlJS2hnNEFqZ1FHUFpsVVJpaHU2a2h1MWVZaVhVUlFsVmsyc2RycFU3ejdsUWZPMnk3clQzblFxUQ?oc=5\" target=\"_blank\">盛岡市の都南営業所管内でEVバスの運行開始 これで盛岡地区すべての営業所で導入 岩手</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TBS NEWS DIG</font>",
+            "site_name": "TBS NEWS DIG"
+        },
+        {
+            "id": 588349,
+            "title": "0シリーズから生き残ったホンダの新型EV「アルファ」がインドで登場 約330万円のSUVは2027年に日本発売か（ベストカーWeb） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNFRKcmU0RmxkY0RrcU1FYU1pNTBYTlQ1R1NyeUxiLTRtYnhYZzhnN0d0WWMzZjVGZm95bFowRVdPRklxRi1Kd2pGZUpReTlwS2RZdDdqVDhiWElLRXNyLWE1Ql9OaUItRjZGRkhYTFRXalZWSHFDd2xoamFlTDQ?oc=5",
+            "published": "Fri, 04 Dec 2026 08:01:04 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNFRKcmU0RmxkY0RrcU1FYU1pNTBYTlQ1R1NyeUxiLTRtYnhYZzhnN0d0WWMzZjVGZm95bFowRVdPRklxRi1Kd2pGZUpReTlwS2RZdDdqVDhiWElLRXNyLWE1Ql9OaUItRjZGRkhYTFRXalZWSHFDd2xoamFlTDQ?oc=5\" target=\"_blank\">0シリーズから生き残ったホンダの新型EV「アルファ」がインドで登場 約330万円のSUVは2027年に日本発売か（ベストカーWeb）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 811082,
+            "title": "中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設（ロイター） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY2w5a25sS2NLWXk4eENBOUtLY2ppd2NSM3N5TlNhN1Q0YWN2bTZackxYaUZHaHRiNEhobFloU3ZiVjJIRVZzRkdhSUdmdEp2Z3lxUVJITTZqeVlaNzVSa3ZVZlV3c2VqemJ2aksxRUZ3WEQ2czdtNDl6TWRjWmc?oc=5",
+            "published": "Fri, 04 Dec 2026 05:04:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY2w5a25sS2NLWXk4eENBOUtLY2ppd2NSM3N5TlNhN1Q0YWN2bTZackxYaUZHaHRiNEhobFloU3ZiVjJIRVZzRkdhSUdmdEp2Z3lxUVJITTZqeVlaNzVSa3ZVZlV3c2VqemJ2aksxRUZ3WEQ2czdtNDl6TWRjWmc?oc=5\" target=\"_blank\">中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 426277,
+            "title": "全日本EV-GP最終戦でHMCJ Racingが総合4位！IONIQ 5 Nとバッテリー温度戦略で挑んだ筑波の戦いをレポート - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zOE03cEVHSW0zOXE2OV80ZUVSaThveHZiXzZLSDFoVl9jcmZiWDVxaXlLOVVQb1VlYzJfbDRoMWVrT05zSFBFa1EtOWJ0c19Ud1VFNzRWMFgxRzM4T0M5X2JrQ2pxbEZha2c1WW5kTTZWTW43OW9MTTBxRnFNSFE?oc=5",
+            "published": "Fri, 04 Dec 2026 02:53:45 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5zOE03cEVHSW0zOXE2OV80ZUVSaThveHZiXzZLSDFoVl9jcmZiWDVxaXlLOVVQb1VlYzJfbDRoMWVrT05zSFBFa1EtOWJ0c19Ud1VFNzRWMFgxRzM4T0M5X2JrQ2pxbEZha2c1WW5kTTZWTW43OW9MTTBxRnFNSFE?oc=5\" target=\"_blank\">全日本EV-GP最終戦でHMCJ Racingが総合4位！IONIQ 5 Nとバッテリー温度戦略で挑んだ筑波の戦いをレポート</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 981352,
+            "title": "スズキ初の軽EV「eスカイ」、補助金終了でも212万円から 310km航続で受注堅調 - BigGo ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LODZTWktua2o5T2FJTW1jUFJOdzlDUm83cnlrN3dLVS1wREgxZ3JMeElhUkozZ20ySG43ZnNSUW1jUWl3N3M0M25feExrSFpHbVhjU3dsOUN0WHFtUmdOOXUyeVdQSjIzdEJFQjh5anphUEdZ?oc=5",
+            "published": "Fri, 04 Dec 2026 03:25:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9LODZTWktua2o5T2FJTW1jUFJOdzlDUm83cnlrN3dLVS1wREgxZ3JMeElhUkozZ20ySG43ZnNSUW1jUWl3N3M0M25feExrSFpHbVhjU3dsOUN0WHFtUmdOOXUyeVdQSjIzdEJFQjh5anphUEdZ?oc=5\" target=\"_blank\">スズキ初の軽EV「eスカイ」、補助金終了でも212万円から 310km航続で受注堅調</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+            "site_name": "BigGo ファイナンス"
+        },
+        {
+            "id": 775709,
+            "title": "盛岡市の都南営業所管内でEVバスの運行開始 これで盛岡地区すべての営業所で導入 岩手（IBC岩手放送） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hUXVuQnAzQ1NXTFZEZjM3Y3J6cXVBUEF3cGQyU0VROEZmOXB4bDhvVnlnZndzTjEzM2JqWFQwTm42aDZsUFZ6SFptNW5wMXhQY3A0X1lPNWVMZklLRTRPTHppaVBneFhDMU9TbDVGWDdLc1ByOUxjV0xmVnl5SU0?oc=5",
+            "published": "Fri, 04 Dec 2026 06:57:17 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5hUXVuQnAzQ1NXTFZEZjM3Y3J6cXVBUEF3cGQyU0VROEZmOXB4bDhvVnlnZndzTjEzM2JqWFQwTm42aDZsUFZ6SFptNW5wMXhQY3A0X1lPNWVMZklLRTRPTHppaVBneFhDMU9TbDVGWDdLc1ByOUxjV0xmVnl5SU0?oc=5\" target=\"_blank\">盛岡市の都南営業所管内でEVバスの運行開始 これで盛岡地区すべての営業所で導入 岩手（IBC岩手放送）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 916691,
+            "title": "中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設 - ニューズウィーク日本版",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UckdLckM2MnVha3FHV2FkR0JROEdxamdrQTE1V3pUT041WloxZFdhalZsZVNuR1hEaTVUNlNIN1lRTUtYS3ZfLWVxUGtsT0ZUTHJNU01rMzNXQQ?oc=5",
+            "published": "Fri, 04 Dec 2026 05:04:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UckdLckM2MnVha3FHV2FkR0JROEdxamdrQTE1V3pUT041WloxZFdhalZsZVNuR1hEaTVUNlNIN1lRTUtYS3ZfLWVxUGtsT0ZUTHJNU01rMzNXQQ?oc=5\" target=\"_blank\">中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニューズウィーク日本版</font>",
+            "site_name": "ニューズウィーク日本版"
+        },
+        {
+            "id": 872511,
+            "title": "航続距離502kmのEV「アルファ」、ホンダが来年度国内投入…インドで世界初公開 - ニュースイッチ by 日刊工業新聞社",
+            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE04TXE5Nm1CRE1fTm1takYwa1RqeXBIVUpUOUYwSXJOY3ZjTmh5VGwtUC1EckUxM3NlRGdpaXlyTk1UUQ?oc=5",
+            "published": "Thu, 03 Dec 2026 21:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE04TXE5Nm1CRE1fTm1takYwa1RqeXBIVUpUOUYwSXJOY3ZjTmh5VGwtUC1EckUxM3NlRGdpaXlyTk1UUQ?oc=5\" target=\"_blank\">航続距離502kmのEV「アルファ」、ホンダが来年度国内投入…インドで世界初公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースイッチ by 日刊工業新聞社</font>",
+            "site_name": "ニュースイッチ by 日刊工業新聞社"
+        },
+        {
+            "id": 643638,
+            "title": "中国BYD、ハンガリーEV工場の稼働を27年に延期 年産30万台体制へ - 電波新聞デジタル",
+            "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxQajV6VllkVTN0cHJnUGdxZExzWDVuRGg3UV9vWTJRN2xsQ1VGLUdxSmZ5YkJiaUZwZnpBMHVHNFVyTEg3b2w2bHJDTkVlNW9CclR5TVJyQUhWMXJNRktXZDRJNElYYmJKRW1RSmRTNm1GMHNzRXNNcHJObUlSOVd3eWozM3pVODhZYU1OaDRBdnlrdWJNVFMyajVTaE5mZjJrN3hMX2N3MUxJNGpuSnBiS1ZRS3piOV92R3VodTg3Wk5yMk1aY0dZaFdGOWZYZWRNUmpkV0hhQkc1ZE9JU2pNcXFrOHJwQ2czcnZ1LU5JWkF6dnQyU3JHcFhTVEJ4WjVqQTFOZXJYeHJOUkVaaGY3N2d4UjkteC0yRFdqWUZsLUVlRTZ2MDNEUnpzTUViMHNCNUhSZEtVWXktR2pXcDdlRWRNdU5sT0x0bXRXWkNFeHJOZGl0bGZDblFpam1KRVpJcDlDTWg5NVRKbV9UUEd6Q0VXUlJReS1SZllRZElBSDVnQlU3VWkyY1BLQkJkbkY2X0s3NjZKZnR2Um1KSzF6SC01TndyRDdvNjg4cGRiSXBpOTYwOVNIcV9HTTBiZmF6ZndrdzdyMk15V2R6V0pxTVc2czNRRU45ZDUwZ0xDUGxBRS1iNDBfUVUyWFpyYmo5MGlGNEM4QlpkT0xjamhJM0RoeFlRSldTcEpiOTJYSWkweDBxemFfd3gtczdWWGNqRnBrY3lxakNuOEEwSkhLSFN5SEVXcUxDNUNuTw?oc=5",
+            "published": "Fri, 04 Dec 2026 09:19:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMivARBVV95cUxQajV6VllkVTN0cHJnUGdxZExzWDVuRGg3UV9vWTJRN2xsQ1VGLUdxSmZ5YkJiaUZwZnpBMHVHNFVyTEg3b2w2bHJDTkVlNW9CclR5TVJyQUhWMXJNRktXZDRJNElYYmJKRW1RSmRTNm1GMHNzRXNNcHJObUlSOVd3eWozM3pVODhZYU1OaDRBdnlrdWJNVFMyajVTaE5mZjJrN3hMX2N3MUxJNGpuSnBiS1ZRS3piOV92R3VodTg3Wk5yMk1aY0dZaFdGOWZYZWRNUmpkV0hhQkc1ZE9JU2pNcXFrOHJwQ2czcnZ1LU5JWkF6dnQyU3JHcFhTVEJ4WjVqQTFOZXJYeHJOUkVaaGY3N2d4UjkteC0yRFdqWUZsLUVlRTZ2MDNEUnpzTUViMHNCNUhSZEtVWXktR2pXcDdlRWRNdU5sT0x0bXRXWkNFeHJOZGl0bGZDblFpam1KRVpJcDlDTWg5NVRKbV9UUEd6Q0VXUlJReS1SZllRZElBSDVnQlU3VWkyY1BLQkJkbkY2X0s3NjZKZnR2Um1KSzF6SC01TndyRDdvNjg4cGRiSXBpOTYwOVNIcV9HTTBiZmF6ZndrdzdyMk15V2R6V0pxTVc2czNRRU45ZDUwZ0xDUGxBRS1iNDBfUVUyWFpyYmo5MGlGNEM4QlpkT0xjamhJM0RoeFlRSldTcEpiOTJYSWkweDBxemFfd3gtczdWWGNqRnBrY3lxakNuOEEwSkhLSFN5SEVXcUxDNUNuTw?oc=5\" target=\"_blank\">中国BYD、ハンガリーEV工場の稼働を27年に延期 年産30万台体制へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波新聞デジタル</font>",
+            "site_name": "電波新聞デジタル"
+        },
+        {
+            "id": 615030,
+            "title": "万博EVバス、移送・保管に4000万円超 処理難航で長期化 - 毎日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nZnVPYzQyeUVzWEFnYmEwWFpVVTZSNTdyUXpwWU5teUhuaEl5ZVF6bUU1UXI4NUlnRllaX250LVYxdnRMdUswdUt2Vnc5NTkyT01TN2o4SV9BcG9lTVp0dHR1YmFpUXRT?oc=5",
+            "published": "Thu, 03 Dec 2026 22:01:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nZnVPYzQyeUVzWEFnYmEwWFpVVTZSNTdyUXpwWU5teUhuaEl5ZVF6bUU1UXI4NUlnRllaX250LVYxdnRMdUswdUt2Vnc5NTkyT01TN2o4SV9BcG9lTVp0dHR1YmFpUXRT?oc=5\" target=\"_blank\">万博EVバス、移送・保管に4000万円超 処理難航で長期化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+            "site_name": "毎日新聞"
+        },
+        {
+            "id": 23435,
+            "title": "スズキ「新型軽EV」は補助金終了でも狙い目？ 車両価格212万円から＆「航続距離310km」を実現！ 同社初の軽乗用EV「e SKY」とは - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzVMd1ZqMUlJcVhNQ19KOUktVXcxQkdIUFYwNU92eFk0VFZkRkR1amdpNkVXLVNoaVJTX1ZmdE5MdHlSV2l2SUI1VVZNYVduT2Fqa1ZDVVI1X25pS2ZVRzVmc0VVeVhXRW9OSVhHQ1JwWEI2bG5TOUU1bGVrclBONzRqN0hYQ2pI?oc=5",
+            "published": "Fri, 04 Dec 2026 02:50:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzVMd1ZqMUlJcVhNQ19KOUktVXcxQkdIUFYwNU92eFk0VFZkRkR1amdpNkVXLVNoaVJTX1ZmdE5MdHlSV2l2SUI1VVZNYVduT2Fqa1ZDVVI1X25pS2ZVRzVmc0VVeVhXRW9OSVhHQ1JwWEI2bG5TOUU1bGVrclBONzRqN0hYQ2pI?oc=5\" target=\"_blank\">スズキ「新型軽EV」は補助金終了でも狙い目？ 車両価格212万円から＆「航続距離310km」を実現！ 同社初の軽乗用EV「e SKY」とは</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 465293,
+            "title": "EV全振りから現実路線へ、ホンダはHV「アヴァンシア」で再起を図る（マイナビニュース） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNWVBVHdjSE9zVTJaQ052UnlwbUE2WnMzbDlycmRCZnJ3Tmk2Z1FlVHFHSjd1TUJSTXFWUEYzcmI1cnl4YzhoQzl2OU5tYjFTN2YtRWhYWFozQWd5OG54X01acVlVNHJBcEdfbG53S2dsY01GTWcwdTk2Tk8td0U?oc=5",
+            "published": "Fri, 04 Dec 2026 03:11:11 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNWVBVHdjSE9zVTJaQ052UnlwbUE2WnMzbDlycmRCZnJ3Tmk2Z1FlVHFHSjd1TUJSTXFWUEYzcmI1cnl4YzhoQzl2OU5tYjFTN2YtRWhYWFozQWd5OG54X01acVlVNHJBcEdfbG53S2dsY01GTWcwdTk2Tk8td0U?oc=5\" target=\"_blank\">EV全振りから現実路線へ、ホンダはHV「アヴァンシア」で再起を図る（マイナビニュース）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 794872,
+            "title": "ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか（Merkmal） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3bHNqVWtGUDRud0pCcVVKSXhFMXFrT2VHZndWTk1rTFJTQksyV0FBUmgtbXQ1azVHTV9XTkppUC03bXlTUGhzdl9NYUhLTmE2NVRHR2FhT2xaZXY4UFpqcVo5Q3RwS2llNjBDa2FxNi1QMjU1dnNNOGhfYWFCcUE?oc=5",
+            "published": "Thu, 03 Dec 2026 21:21:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB3bHNqVWtGUDRud0pCcVVKSXhFMXFrT2VHZndWTk1rTFJTQksyV0FBUmgtbXQ1azVHTV9XTkppUC03bXlTUGhzdl9NYUhLTmE2NVRHR2FhT2xaZXY4UFpqcVo5Q3RwS2llNjBDa2FxNi1QMjU1dnNNOGhfYWFCcUE?oc=5\" target=\"_blank\">ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか（Merkmal）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 119397,
+            "title": "特別支援学校のEVバス再開へ“発進不能の原因は安全機能作動” - NHKニュース",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvanlfOXJHb2gtOFcxbzB4aktkb2ptNWh0WWF6dEFHNzZkcXE3elBnX3d6SlJGUFRjMDhZSW9Ta0JURnJyZWVsWUlfTzVCV3FIbWdTMGFSenYzamVmZ19B?oc=5",
+            "published": "Fri, 04 Dec 2026 07:43:01 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvanlfOXJHb2gtOFcxbzB4aktkb2ptNWh0WWF6dEFHNzZkcXE3elBnX3d6SlJGUFRjMDhZSW9Ta0JURnJyZWVsWUlfTzVCV3FIbWdTMGFSenYzamVmZ19B?oc=5\" target=\"_blank\">特別支援学校のEVバス再開へ“発進不能の原因は安全機能作動”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NHKニュース</font>",
+            "site_name": "NHKニュース"
+        },
+        {
+            "id": 891918,
+            "title": "全日本EV-GP最終戦でHMCJ Racingが総合4位！IONIQ 5 Nとバッテリー温度戦略で挑んだ筑波の戦いをレポート - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0tBWWpVSHlVdEF6V3FwRlJ1dTRtWmtBZXlSNjk4UkJVQUVfNUNJaGhkU2FPam5lZU5aN3FkR21PZzJuTTduQndDdEtjMUlhRlQyTzJtNHlWSnE1c2FNaDU5M3h6VXlpREE4U0x2VmZPZTlLSnA2Z2xoY3A0em5UTTVaRnVNOF9ZRnpGZWh3?oc=5",
+            "published": "Fri, 04 Dec 2026 02:53:45 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0tBWWpVSHlVdEF6V3FwRlJ1dTRtWmtBZXlSNjk4UkJVQUVfNUNJaGhkU2FPam5lZU5aN3FkR21PZzJuTTduQndDdEtjMUlhRlQyTzJtNHlWSnE1c2FNaDU5M3h6VXlpREE4U0x2VmZPZTlLSnA2Z2xoY3A0em5UTTVaRnVNOF9ZRnpGZWh3?oc=5\" target=\"_blank\">全日本EV-GP最終戦でHMCJ Racingが総合4位！IONIQ 5 Nとバッテリー温度戦略で挑んだ筑波の戦いをレポート</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 416702,
+            "title": "日産エルグランドが日本カー・オブ・ザ・イヤー受賞！ EV台頭も話題に | スマートニュース - SmartNews",
+            "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQbUp5aEZ3SEdRUk5VX3lWMDlrMVIyVEtLYTNXb1NkODBKVGtNaHhYeUFoTE9vN1hyRFVfeWRyX0RRMWhQQml5clQ2NXNUemg5ZGdxOEtEUkFldGJ1aUQ3YkgtU2FscUJFXzFWT01oYVF3SUFzb1I0V1NTaUlvVHFDRkZ4ZDFORmE2Wk9qVG1CamVHNDRzV2paRFRDRzVQMEJYSTFIODlWdWc5LVBqVEdWeXAyOFpvNUF3bjMxaTh2RmFLQjV6aXdQUkE1TVBHZFFXNXo1bTZkSVJrVE85SDVDVzNwNXJTbm41MFl2bVZhbWhKaVE0WXppQzFPSFJRUkNXM2d5VmNUanVLRmlKdkZLSEsxWndBcjAzWC1XaTk3WWVlT2oyc1ZaT2ZaM2l1R1RWbXFXNVhBNk1fQlN6bE1QT2tjbkpFTE5zTDFtQkxzcUdodU4yY2hPRkhKRFpSaGNKaVRWQ0JVeVBpRWR6XzItNWlMZW4yMUdzSDN5SUkyZHFQUjV0dGdNY1AzaGFBODdUcEl2NnpKaEVFbnQ3MXFkbmZWYkFpbkNCVXpxbGZsU213OVgyc1FFOGFZTUd1MWwxVEUyYlNHMi1zb1hjLVRZZXV1MkVVVXFXVTY1RUZwZ3dJeG90Umc?oc=5",
+            "published": "Fri, 04 Dec 2026 07:32:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gNBVV95cUxQbUp5aEZ3SEdRUk5VX3lWMDlrMVIyVEtLYTNXb1NkODBKVGtNaHhYeUFoTE9vN1hyRFVfeWRyX0RRMWhQQml5clQ2NXNUemg5ZGdxOEtEUkFldGJ1aUQ3YkgtU2FscUJFXzFWT01oYVF3SUFzb1I0V1NTaUlvVHFDRkZ4ZDFORmE2Wk9qVG1CamVHNDRzV2paRFRDRzVQMEJYSTFIODlWdWc5LVBqVEdWeXAyOFpvNUF3bjMxaTh2RmFLQjV6aXdQUkE1TVBHZFFXNXo1bTZkSVJrVE85SDVDVzNwNXJTbm41MFl2bVZhbWhKaVE0WXppQzFPSFJRUkNXM2d5VmNUanVLRmlKdkZLSEsxWndBcjAzWC1XaTk3WWVlT2oyc1ZaT2ZaM2l1R1RWbXFXNVhBNk1fQlN6bE1QT2tjbkpFTE5zTDFtQkxzcUdodU4yY2hPRkhKRFpSaGNKaVRWQ0JVeVBpRWR6XzItNWlMZW4yMUdzSDN5SUkyZHFQUjV0dGdNY1AzaGFBODdUcEl2NnpKaEVFbnQ3MXFkbmZWYkFpbkNCVXpxbGZsU213OVgyc1FFOGFZTUd1MWwxVEUyYlNHMi1zb1hjLVRZZXV1MkVVVXFXVTY1RUZwZ3dJeG90Umc?oc=5\" target=\"_blank\">日産エルグランドが日本カー・オブ・ザ・イヤー受賞！ EV台頭も話題に | スマートニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SmartNews</font>",
+            "site_name": "SmartNews"
+        },
+        {
+            "id": 298658,
+            "title": "11月輸入車販売、テスラが実質初の2位 EV比率は25%に - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwQU9PMXo1TVFNMGdzYkNadElyb09nX3JWdGFIUFQ0ZklUQ1NBWW9laUd2VmVXd1lSNFNQbTFiVW9pMVBZaXQtRDMxVnhFRkpLQUxTVHdMR015TGdKLXdta0JtUnEwR3VOeVR6LQ?oc=5",
+            "published": "Fri, 04 Dec 2026 04:25:50 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAwQU9PMXo1TVFNMGdzYkNadElyb09nX3JWdGFIUFQ0ZklUQ1NBWW9laUd2VmVXd1lSNFNQbTFiVW9pMVBZaXQtRDMxVnhFRkpLQUxTVHdMR015TGdKLXdta0JtUnEwR3VOeVR6LQ?oc=5\" target=\"_blank\">11月輸入車販売、テスラが実質初の2位 EV比率は25%に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+            "site_name": "日本経済新聞"
+        },
+        {
+            "id": 268271,
+            "title": "EVが公道を駆け抜ける！南相馬・小高で12月10日にレース - 47NEWS",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41RUZuZGFzcFp5UEVFdzdYeG1ER1ZyOXBPa1p2cDluajFtRWRWR1RkOXdYU2UzN2lRQmZtempWUFZkWDJ1SHBraGVDOA?oc=5",
+            "published": "Fri, 04 Dec 2026 02:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE41RUZuZGFzcFp5UEVFdzdYeG1ER1ZyOXBPa1p2cDluajFtRWRWR1RkOXdYU2UzN2lRQmZtempWUFZkWDJ1SHBraGVDOA?oc=5\" target=\"_blank\">EVが公道を駆け抜ける！南相馬・小高で12月10日にレース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
+            "site_name": "47NEWS"
+        },
+        {
+            "id": 559753,
+            "title": "電気自動車の導入推進には、共創とサステナビリティーへの注力が必要 - IBM",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQnJxam1Ra0F4ek9ENk1ac1dwUjNvMGFsVWdPaGJ6NWFaMWd5YTZWQkN2a3JSaHR3SDdFZU5tTDJfSV9hYncyUjZzMHIybUVDUUdUMFdxUWhmZzdRWF93eV91bWtJQVM3YXFNNjRR?oc=5",
+            "published": "Fri, 04 Dec 2026 01:45:45 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBRQnJxam1Ra0F4ek9ENk1ac1dwUjNvMGFsVWdPaGJ6NWFaMWd5YTZWQkN2a3JSaHR3SDdFZU5tTDJfSV9hYncyUjZzMHIybUVDUUdUMFdxUWhmZzdRWF93eV91bWtJQVM3YXFNNjRR?oc=5\" target=\"_blank\">電気自動車の導入推進には、共創とサステナビリティーへの注力が必要</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IBM</font>",
+            "site_name": "IBM"
+        },
+        {
+            "id": 707795,
+            "title": "世界初、窒化ガリウムを用いたEVの走行実験に成功 名古屋大学・天野浩特別教授らの研究グループ - 中日新聞Web",
+            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtdzcxNnpDam80aTZuTEJRZlctNTFycmJXdTZ3bXhTZjJGa19IRVRZSlFwNWhUYlRTTW01REhZRUJDdlUtaTlFazd1XzFZRUdhaU5wcw?oc=5",
+            "published": "Thu, 03 Dec 2026 21:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtdzcxNnpDam80aTZuTEJRZlctNTFycmJXdTZ3bXhTZjJGa19IRVRZSlFwNWhUYlRTTW01REhZRUJDdlUtaTlFazd1XzFZRUdhaU5wcw?oc=5\" target=\"_blank\">世界初、窒化ガリウムを用いたEVの走行実験に成功 名古屋大学・天野浩特別教授らの研究グループ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中日新聞Web</font>",
+            "site_name": "中日新聞Web"
+        },
+        {
+            "id": 578126,
+            "title": "シーサー顔のAIM EVM！超小型EVに詰め込まれた生活圏モビリティの可能性 - Motor Fan",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jdEtTOWtmNGdnMTgySG1mVkJNRTJla2tPUUpINFRCZVQwaF9xeTZHa2x2ZTNPckhRSF9yX1BTQllUNC1YR3A3YzZ2NVhiLThCTU93TTNUVQ?oc=5",
+            "published": "Fri, 04 Dec 2026 00:46:56 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jdEtTOWtmNGdnMTgySG1mVkJNRTJla2tPUUpINFRCZVQwaF9xeTZHa2x2ZTNPckhRSF9yX1BTQllUNC1YR3A3YzZ2NVhiLThCTU93TTNUVQ?oc=5\" target=\"_blank\">シーサー顔のAIM EVM！超小型EVに詰め込まれた生活圏モビリティの可能性</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Motor Fan</font>",
+            "site_name": "Motor Fan"
+        },
+        {
+            "id": 320305,
+            "title": "【難解略語】「EV」が何の略か分かりますか？ 知っているけど… - 現代ビジネス",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDa1ZSZmtNWUk0SkVDQnBuVHNRUEliSFhxTWxQYUtDRHhtd3BQOWdxZmpDMHo2eV9xV0l3bWVlT2ZtRTAxQ05BOEZCd2Q0Tlk?oc=5",
+            "published": "Fri, 04 Dec 2026 00:22:43 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDa1ZSZmtNWUk0SkVDQnBuVHNRUEliSFhxTWxQYUtDRHhtd3BQOWdxZmpDMHo2eV9xV0l3bWVlT2ZtRTAxQ05BOEZCd2Q0Tlk?oc=5\" target=\"_blank\">【難解略語】「EV」が何の略か分かりますか？ 知っているけど…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">現代ビジネス</font>",
+            "site_name": "現代ビジネス"
+        },
+        {
+            "id": 147031,
+            "title": "タイ財務省、旧車買い替え・EVバイク支援に計600億円相当を承認 12月8日の閣議提出へ - newsclip.be",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJWlQxbHE5RDRQaFQzbndMNm9nbjNvUld4ZHVFV3hPb2lGYmpUdjF1T2VfMGg0TzVLNl9adzJ1NW9VdGJGWTBJLS1iS1dSUjZxLWZWS2dQbEFGaUd3?oc=5",
+            "published": "Fri, 04 Dec 2026 04:03:22 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJWlQxbHE5RDRQaFQzbndMNm9nbjNvUld4ZHVFV3hPb2lGYmpUdjF1T2VfMGg0TzVLNl9adzJ1NW9VdGJGWTBJLS1iS1dSUjZxLWZWS2dQbEFGaUd3?oc=5\" target=\"_blank\">タイ財務省、旧車買い替え・EVバイク支援に計600億円相当を承認 12月8日の閣議提出へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">newsclip.be</font>",
+            "site_name": "newsclip.be"
+        },
+        {
+            "id": 107386,
+            "title": "「トヨタがついにEVバイクを!?」わずか30秒で折りたたみできるEVバイク 『BKE Concept』とは - carview!",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1ybEdwbm5PRHJjQXE2bFFpLUdGYm5weU1yMFlMaDRLd3l2ZDZ5MmMyZ04tWlo0QjNLZEMwUW52aFZMT3NMTkZfeXpBYjF6UXV2MEExVnRZeTd5MGpKYXREUFo4ZW13Z1ZkRFFjbFA5ZkpmMHZRcXBpWXBaaXBYTmFPOWcweG1B?oc=5",
+            "published": "Fri, 04 Dec 2026 02:10:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdk1ybEdwbm5PRHJjQXE2bFFpLUdGYm5weU1yMFlMaDRLd3l2ZDZ5MmMyZ04tWlo0QjNLZEMwUW52aFZMT3NMTkZfeXpBYjF6UXV2MEExVnRZeTd5MGpKYXREUFo4ZW13Z1ZkRFFjbFA5ZkpmMHZRcXBpWXBaaXBYTmFPOWcweG1B?oc=5\" target=\"_blank\">「トヨタがついにEVバイクを!?」わずか30秒で折りたたみできるEVバイク 『BKE Concept』とは</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+            "site_name": "carview!"
+        },
+        {
+            "id": 992540,
+            "title": "トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxzcWdHc1NjZk5vc0ZHaXMzWnZYdWZDNG5GTmQ2Q2lCYWFFaHlfM0VZTngyY0dUaGF5RDVIaFg1QnJIM3BwQk9USU5HbnUzekFHZEZtU1ZLUy1DOHJJN2hZaW9kRzZPbGV4dlFwOTY1Ui1sdFo2UzVEVGZrTXZaaG50dFNhYWtE?oc=5",
+            "published": "Fri, 04 Dec 2026 02:04:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxzcWdHc1NjZk5vc0ZHaXMzWnZYdWZDNG5GTmQ2Q2lCYWFFaHlfM0VZTngyY0dUaGF5RDVIaFg1QnJIM3BwQk9USU5HbnUzekFHZEZtU1ZLUy1DOHJJN2hZaW9kRzZPbGV4dlFwOTY1Ui1sdFo2UzVEVGZrTXZaaG50dFNhYWtE?oc=5\" target=\"_blank\">トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+            "site_name": "山陽新聞"
+        },
+        {
+            "id": 736764,
+            "title": "ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOHVpb1A5bDZKWEtSaUFweXVIdENSeXpEbzFXNzkwTFFYTVc2Q19aQkJIczBQLTA3RS13cmVfWGxKc0NMOGtsdWpJOGQtdkxPUkpnLW1BVUJZaHBKTElJc2Z1TV91Q1VJbU9TRnlhYy1FX05HdDVWUmVWSWs1dlBiR3hzZUtCRjQ?oc=5",
+            "published": "Thu, 03 Dec 2026 23:53:44 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQOHVpb1A5bDZKWEtSaUFweXVIdENSeXpEbzFXNzkwTFFYTVc2Q19aQkJIczBQLTA3RS13cmVfWGxKc0NMOGtsdWpJOGQtdkxPUkpnLW1BVUJZaHBKTElJc2Z1TV91Q1VJbU9TRnlhYy1FX05HdDVWUmVWSWs1dlBiR3hzZUtCRjQ?oc=5\" target=\"_blank\">ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+            "site_name": "Reuters"
+        },
+        {
+            "id": 765587,
+            "title": "2種のEV「もうぐる」と「さくら」、三重県明和町斎宮跡周辺で無料運行…12月27日まで - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpdlFfMVhEN1ltcWdJWlBzaHczWW5JRWdJOFNjbnJqVVNPT2J3UUx5VUdsMS1nWGhjUk1iZVRYMDVNMndjcjZ2U3JGS0Vtdkg2dThvRGJJTGEwdkJoZy1z?oc=5",
+            "published": "Fri, 04 Dec 2026 03:45:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpdlFfMVhEN1ltcWdJWlBzaHczWW5JRWdJOFNjbnJqVVNPT2J3UUx5VUdsMS1nWGhjUk1iZVRYMDVNMndjcjZ2U3JGS0Vtdkg2dThvRGJJTGEwdkJoZy1z?oc=5\" target=\"_blank\">2種のEV「もうぐる」と「さくら」、三重県明和町斎宮跡周辺で無料運行…12月27日まで</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 564129,
+            "title": "中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設 - Infoseek",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5VHZ1dXBRYXFBVEd0SWw0ZGxOeXowR09zQ3MxZGRES0ZOTVl4QktPdDZ0R09zTEhQMlpBY0tLNGpfOVd6SURETnkzOGowTVVDdURxV0wzRVVSMlg0UWoxczFnY3ExWVFlU3drRWtR?oc=5",
+            "published": "Fri, 04 Dec 2026 05:04:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFB5VHZ1dXBRYXFBVEd0SWw0ZGxOeXowR09zQ3MxZGRES0ZOTVl4QktPdDZ0R09zTEhQMlpBY0tLNGpfOVd6SURETnkzOGowTVVDdURxV0wzRVVSMlg0UWoxczFnY3ExWVFlU3drRWtR?oc=5\" target=\"_blank\">中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+            "site_name": "Infoseek"
+        },
+        {
+            "id": 964498,
+            "title": "スズキ「新型軽EV」は補助金終了でも狙い目？ 車両価格212万円から＆「航続距離310km」を実現！ 同社初の軽乗用EV「e SKY」とは（くるまのニュース） | 自動車情報・ニュース - carview!",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUExUSnFzU2toQWJKTnlGa2lNOHh5X21RV1dSYnRodGhBeDVyWUhlWi13VXI3dkRJMllDa1d1LWNLSmk4WVdpTVJWNGhXQkdTbVNsazdRX3l4cTFrTTJsWFdQdXFfdG9idlp6RHZYRkVTR0NuaFp4U0ItUkNHdE1ZQU80R2hVaHN5Ql9rNUtfRG9NaTRm?oc=5",
+            "published": "Fri, 04 Dec 2026 02:50:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQUExUSnFzU2toQWJKTnlGa2lNOHh5X21RV1dSYnRodGhBeDVyWUhlWi13VXI3dkRJMllDa1d1LWNLSmk4WVdpTVJWNGhXQkdTbVNsazdRX3l4cTFrTTJsWFdQdXFfdG9idlp6RHZYRkVTR0NuaFp4U0ItUkNHdE1ZQU80R2hVaHN5Ql9rNUtfRG9NaTRm?oc=5\" target=\"_blank\">スズキ「新型軽EV」は補助金終了でも狙い目？ 車両価格212万円から＆「航続距離310km」を実現！ 同社初の軽乗用EV「e SKY」とは（くるまのニュース） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+            "site_name": "carview!"
+        },
+        {
+            "id": 285667,
+            "title": "万博EVバス、移送・保管に4000万円超 処理難航で長期化 (毎日新聞) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFJ5d3hGVE00a2ZIaV9kbGRoZDkxWnFSZ056VUJEbXM5Q0hqeDZINU5QblVxWlFQT3YtN3BLY2NEQWFHVGhHcFRwc1Z3Qm1XOGtQaE96ZXplZFJtZnBJQ2dNSDdTMVAxaVhPV04yaHJjeURuVzZzbHBjX1hfVW91YVBCY0FBcWNLRTItdWRR?oc=5",
+            "published": "Thu, 03 Dec 2026 22:01:13 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPSFJ5d3hGVE00a2ZIaV9kbGRoZDkxWnFSZ056VUJEbXM5Q0hqeDZINU5QblVxWlFQT3YtN3BLY2NEQWFHVGhHcFRwc1Z3Qm1XOGtQaE96ZXplZFJtZnBJQ2dNSDdTMVAxaVhPV04yaHJjeURuVzZzbHBjX1hfVW91YVBCY0FBcWNLRTItdWRR?oc=5\" target=\"_blank\">万博EVバス、移送・保管に4000万円超 処理難航で長期化 (毎日新聞)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 480006,
+            "title": "【ヤフコメで話題】「BYDの日本市場進出と評価の変化」「国産車との比較で浮かぶ課題」 - EV時代の自動車選びに揺れる声 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFpBZGhhNlpBNGZmN19CQkdMU21CWm1oWkU1VzJlTTZSQ3RBa2w3eVlvWkUtXzMzb3hoWFpFYlcxWjhVQWlsMHo3QlBRQWh1QUNDTGNVLUtTTDZnRUZOZExGZHNDMUdXSDdBVElPRVdOcG9wcU1RRUR3Yk5WaklndFBVTGhLSjRaMWdBTGZB?oc=5",
+            "published": "Fri, 04 Dec 2026 06:36:53 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFpBZGhhNlpBNGZmN19CQkdMU21CWm1oWkU1VzJlTTZSQ3RBa2w3eVlvWkUtXzMzb3hoWFpFYlcxWjhVQWlsMHo3QlBRQWh1QUNDTGNVLUtTTDZnRUZOZExGZHNDMUdXSDdBVElPRVdOcG9wcU1RRUR3Yk5WaklndFBVTGhLSjRaMWdBTGZB?oc=5\" target=\"_blank\">【ヤフコメで話題】「BYDの日本市場進出と評価の変化」「国産車との比較で浮かぶ課題」 - EV時代の自動車選びに揺れる声</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 679286,
+            "title": "石川県津幡町が最新EVバスを披露 来月から「のるーと津幡」で運行 - 石川テレビ",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lYU83UVRwZU1iTDhtcmNxbGFOS2JHaFJtbDJERDAyQW5wVFVRUVNyRWh3MTlvTHBvQVBtVmFmNWMwM2NpZ2JfZGlmT3BmX0l0S2NFaC0ySTQ?oc=5",
+            "published": "Fri, 04 Dec 2026 04:34:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lYU83UVRwZU1iTDhtcmNxbGFOS2JHaFJtbDJERDAyQW5wVFVRUVNyRWh3MTlvTHBvQVBtVmFmNWMwM2NpZ2JfZGlmT3BmX0l0S2NFaC0ySTQ?oc=5\" target=\"_blank\">石川県津幡町が最新EVバスを披露 来月から「のるーと津幡」で運行</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">石川テレビ</font>",
+            "site_name": "石川テレビ"
+        },
+        {
+            "id": 515584,
+            "title": "EUのEV優遇策、仏独伊が対象絞り込み要求 日本製に厳しい視線 - BigGo ファイナンス",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0akxrXzF0bjRhVm85X2pNTkpORHY5OEhYN1A0RnRVeUx2SGtmUWNVYlBBdG1kYjhrdEVzcjVjZll0OXBGcUZxS19fVzRsUU91TnhONGczYTRadk9GaVkyRW94U3FVVzRxRnE4MmZEd1RNRGVo?oc=5",
+            "published": "Thu, 03 Dec 2026 21:25:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFB0akxrXzF0bjRhVm85X2pNTkpORHY5OEhYN1A0RnRVeUx2SGtmUWNVYlBBdG1kYjhrdEVzcjVjZll0OXBGcUZxS19fVzRsUU91TnhONGczYTRadk9GaVkyRW94U3FVVzRxRnE4MmZEd1RNRGVo?oc=5\" target=\"_blank\">EUのEV優遇策、仏独伊が対象絞り込み要求 日本製に厳しい視線</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+            "site_name": "BigGo ファイナンス"
+        },
+        {
+            "id": 216751,
+            "title": "中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ　バス工場増設 - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenBrNUFzZlFKUlYzR1JZSFJsRjh0NnI3MG9jWmpFUUppSkVGMllTTjVmb1h5Z0JJNEdueFJEUUF2UmVrVWZVeWZuNTVzcUZBT0JVdTZRaGZ2RWlqV3dhbHVFNjRKV04wUWVRZXNrQWE3bnYyMGlwLVNpOGhYeHFKcndXQ2VjRlXSAYcBQVVfeXFMTXpwazVBc2ZRSlJWM0dSWUhSbEY4dDZyNzBvY1pqRVFKaUpFRjJZU041Zm9YeWdCSTRHbnhSRFFBdlJla1VmVXlmbjU1c3FGQU9CVXU2UWhmdkVpald3YWx1RTY0SldOMFFlUWVza0FhN252MjBpcC1TaThoWHhxSnJ3V0NlY0ZV?oc=5",
+            "published": "Fri, 04 Dec 2026 05:04:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNenBrNUFzZlFKUlYzR1JZSFJsRjh0NnI3MG9jWmpFUUppSkVGMllTTjVmb1h5Z0JJNEdueFJEUUF2UmVrVWZVeWZuNTVzcUZBT0JVdTZRaGZ2RWlqV3dhbHVFNjRKV04wUWVRZXNrQWE3bnYyMGlwLVNpOGhYeHFKcndXQ2VjRlXSAYcBQVVfeXFMTXpwazVBc2ZRSlJWM0dSWUhSbEY4dDZyNzBvY1pqRVFKaUpFRjJZU041Zm9YeWdCSTRHbnhSRFFBdlJla1VmVXlmbjU1c3FGQU9CVXU2UWhmdkVpald3YWx1RTY0SldOMFFlUWVza0FhN252MjBpcC1TaThoWHhxSnJ3V0NlY0ZV?oc=5\" target=\"_blank\">中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ　バス工場増設</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
+        },
+        {
+            "id": 819978,
+            "title": "新型3列7人乗りSUV『メルセデス・ベンツGLB』日本導入開始！ EQB後継となるEV 同一プラットフォームのガソリン版は来年発表予定 - AUTOCAR JAPAN",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ub25LR2xDSlRBZ1lSTk9NNm9zY1p3SW5sVUItRXVwNHdFYVpRbGJ3NFJtZm1pU1ZXcjlXQ0F3YkhPeTFlTmtDd1NvTQ?oc=5",
+            "published": "Fri, 04 Dec 2026 08:25:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ub25LR2xDSlRBZ1lSTk9NNm9zY1p3SW5sVUItRXVwNHdFYVpRbGJ3NFJtZm1pU1ZXcjlXQ0F3YkhPeTFlTmtDd1NvTQ?oc=5\" target=\"_blank\">新型3列7人乗りSUV『メルセデス・ベンツGLB』日本導入開始！ EQB後継となるEV 同一プラットフォームのガソリン版は来年発表予定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
+            "site_name": "AUTOCAR JAPAN"
+        },
+        {
+            "id": 398303,
+            "title": "新型3列7人乗りSUV『メルセデス・ベンツGLB』日本導入開始！ EQB後継となるEV 同一プラットフォームのガソリン版は来年発表予定 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FY29WSHo5NC1nSkJxLVpLaXA2TkFHTXREODBrNFdZalk2N0I2TTMwRDNmXzlDZWV3YTRsQW1KdXRpVk1xWXBhQXFuU3lIVFRoQjA5dXJNaUI1enJnaFhjQ21XSGJGS29jRGZxNXlfcGZxdGRDRXVfOEtaOHdtN2c?oc=5",
+            "published": "Fri, 04 Dec 2026 08:25:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5FY29WSHo5NC1nSkJxLVpLaXA2TkFHTXREODBrNFdZalk2N0I2TTMwRDNmXzlDZWV3YTRsQW1KdXRpVk1xWXBhQXFuU3lIVFRoQjA5dXJNaUI1enJnaFhjQ21XSGJGS29jRGZxNXlfcGZxdGRDRXVfOEtaOHdtN2c?oc=5\" target=\"_blank\">新型3列7人乗りSUV『メルセデス・ベンツGLB』日本導入開始！ EQB後継となるEV 同一プラットフォームのガソリン版は来年発表予定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 815941,
+            "title": "韓国が一連の支援策、国産EV・自動運転の増強目指す―中国メディア - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUlqUDhtS1M0SjRrdjRucG9ISFJoREZBeUo1WW5OOXBtMmlsbkhfcnBtRWhCak40NWNGWFdYR3Q4clJrYmw2ZjZQZkFYY2VVYmg2TVNvZkY4Nnp3M3RkclhFbWtUVHlMWUFVOWxFSkp5YURBNGVNU0dZclJMYkhpOVB2NkpHUmlYNmN4RXZPTdIBjwFBVV95cUxOYUlqUDhtS1M0SjRrdjRucG9ISFJoREZBeUo1WW5OOXBtMmlsbkhfcnBtRWhCak40NWNGWFdYR3Q4clJrYmw2ZjZQZkFYY2VVYmg2TVNvZkY4Nnp3M3RkclhFbWtUVHlMWUFVOWxFSkp5YURBNGVNU0dZclJMYkhpOVB2NkpHUmlYNmN4RXZPTQ?oc=5",
+            "published": "Thu, 03 Dec 2026 21:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUlqUDhtS1M0SjRrdjRucG9ISFJoREZBeUo1WW5OOXBtMmlsbkhfcnBtRWhCak40NWNGWFdYR3Q4clJrYmw2ZjZQZkFYY2VVYmg2TVNvZkY4Nnp3M3RkclhFbWtUVHlMWUFVOWxFSkp5YURBNGVNU0dZclJMYkhpOVB2NkpHUmlYNmN4RXZPTdIBjwFBVV95cUxOYUlqUDhtS1M0SjRrdjRucG9ISFJoREZBeUo1WW5OOXBtMmlsbkhfcnBtRWhCak40NWNGWFdYR3Q4clJrYmw2ZjZQZkFYY2VVYmg2TVNvZkY4Nnp3M3RkclhFbWtUVHlMWUFVOWxFSkp5YURBNGVNU0dZclJMYkhpOVB2NkpHUmlYNmN4RXZPTQ?oc=5\" target=\"_blank\">韓国が一連の支援策、国産EV・自動運転の増強目指す―中国メディア</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
+        },
+        {
+            "id": 240998,
+            "title": "ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か（ロイター） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTm4weU1qb1JYLThobWs5eEg5aHVRMzZNQ2JBbXc4aEhRTXdWSVEtMjlwLWh6aktpb1F4M2xFQzlBTUQ0b2JMajR3Q1dZWVZhM2VpaHliQll2ZWVfVTE3S1VseG1qUHBRM3I2U3ZLbmhPcVkyNGh0eGJQbHJBNVk?oc=5",
+            "published": "Thu, 03 Dec 2026 23:51:59 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTm4weU1qb1JYLThobWs5eEg5aHVRMzZNQ2JBbXc4aEhRTXdWSVEtMjlwLWh6aktpb1F4M2xFQzlBTUQ0b2JMajR3Q1dZWVZhM2VpaHliQll2ZWVfVTE3S1VseG1qUHBRM3I2U3ZLbmhPcVkyNGh0eGJQbHJBNVk?oc=5\" target=\"_blank\">ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 135451,
+            "title": "EV電池向け「デンカブラック」製造設備、タイで完工…年産約1万1000トン - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1heTRpZXdmdmU1TGhHSXV1UFRrRTlXTHQyMHBwT1NjVFlUYjFhMVRiUEZKTXVYMG5pUjAtY2NVTWNDLUhhX3dfbEtqbVZPSnloZlZGUFRBdHNNQVgzSmI0?oc=5",
+            "published": "Fri, 04 Dec 2026 02:15:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1heTRpZXdmdmU1TGhHSXV1UFRrRTlXTHQyMHBwT1NjVFlUYjFhMVRiUEZKTXVYMG5pUjAtY2NVTWNDLUhhX3dfbEtqbVZPSnloZlZGUFRBdHNNQVgzSmI0?oc=5\" target=\"_blank\">EV電池向け「デンカブラック」製造設備、タイで完工…年産約1万1000トン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 945486,
+            "title": "EV拡大で電池廃棄量倍増 鉱物含まれるも多くは適切処理されず - 毎日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wQ1hUSmgxTkV6VHJ5X1lXVGRWTUk4NnRoc1MwVFRxbTFMY09BWEt1Y25TOEdxOTJCZjJvVi03c1F0bk4xeFNBVUpTVEVnSHJNb2xLSWNKckxFZ0p6WGZFYk0xQzh1UlFS?oc=5",
+            "published": "Fri, 04 Dec 2026 01:34:36 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wQ1hUSmgxTkV6VHJ5X1lXVGRWTUk4NnRoc1MwVFRxbTFMY09BWEt1Y25TOEdxOTJCZjJvVi03c1F0bk4xeFNBVUpTVEVnSHJNb2xLSWNKckxFZ0p6WGZFYk0xQzh1UlFS?oc=5\" target=\"_blank\">EV拡大で電池廃棄量倍増 鉱物含まれるも多くは適切処理されず</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+            "site_name": "毎日新聞"
+        },
+        {
+            "id": 442840,
+            "title": "画像 | 2188万円スタート､2027年中日本導入予定…EV専業化を決断した新生ジャガーの第1号車｢タイプ01｣に見る改革の是非 - 東洋経済オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sX0RIQlNRQ2pXNXBpSzhENkR1Y1BDNHQtZWhjZXRIc09oOFhqZTFVM1FYaEstRFVyUEh4ZUhoZTBGLXNNUG44OXdjNkl0WkFIQXlNcS1tTmpXeDRRcWkw?oc=5",
+            "published": "Fri, 04 Dec 2026 07:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sX0RIQlNRQ2pXNXBpSzhENkR1Y1BDNHQtZWhjZXRIc09oOFhqZTFVM1FYaEstRFVyUEh4ZUhoZTBGLXNNUG44OXdjNkl0WkFIQXlNcS1tTmpXeDRRcWkw?oc=5\" target=\"_blank\">画像 | 2188万円スタート､2027年中日本導入予定…EV専業化を決断した新生ジャガーの第1号車｢タイプ01｣に見る改革の是非</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
+            "site_name": "東洋経済オンライン"
+        },
+        {
+            "id": 768189,
+            "title": "世界一のワイパーラバー生産 EV時代も存在感発揮 - 経済界ウェブ",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqWlFwOFJWSTZvZ1RkN2JLRFk1RGhOYVlvTGNSZV90UTBqbUUyS0J2RDd4bWUwTnVsYnVSdVY4RzdZNzRreGNNVTFRSEprV1pUdmww?oc=5",
+            "published": "Thu, 03 Dec 2026 20:51:32 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqWlFwOFJWSTZvZ1RkN2JLRFk1RGhOYVlvTGNSZV90UTBqbUUyS0J2RDd4bWUwTnVsYnVSdVY4RzdZNzRreGNNVTFRSEprV1pUdmww?oc=5\" target=\"_blank\">世界一のワイパーラバー生産 EV時代も存在感発揮</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">経済界ウェブ</font>",
+            "site_name": "経済界ウェブ"
+        },
+        {
+            "id": 363816,
+            "title": "ＥＶ販売、初の１０万台突破 ２６年、補助金で需要喚起 - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRX0JhNHNCNFRRV0hfV0xQSlJFdFE4c2tlU2lad0YyeDVwWGs2M3NqaUs4OGhEenZjQmhUU000Qmk0NUxMVXRlcDJBR1BBTk83Vk9uYV9wYUJ0RlhFRnlENlhsS2VxMkZIYkphRG1Sdw?oc=5",
+            "published": "Thu, 03 Dec 2026 18:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBRX0JhNHNCNFRRV0hfV0xQSlJFdFE4c2tlU2lad0YyeDVwWGs2M3NqaUs4OGhEenZjQmhUU000Qmk0NUxMVXRlcDJBR1BBTk83Vk9uYV9wYUJ0RlhFRnlENlhsS2VxMkZIYkphRG1Sdw?oc=5\" target=\"_blank\">ＥＶ販売、初の１０万台突破 ２６年、補助金で需要喚起</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+            "site_name": "山陽新聞"
+        },
+        {
+            "id": 947376,
+            "title": "EV全振りから現実路線へ、ホンダはHV「アヴァンシア」で再起を図る (マイナビニュース) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUZ0NTVFc2p4NlE3WWlXYm43M1RhTFhQUzVlczhESHZLZ0xjMjdwWk1nQzJpX1h6TnhVVFNLSklITmN6aWV6UGI2UWc1OGliNDBIRFJVeVVrTks4V0ZjLW9CcGNqVnlZMnZIRVRDQjJtdm5rTl9ETXNyU25zUkh3TUNfOVI1Skowc05jdnRn?oc=5",
+            "published": "Fri, 04 Dec 2026 03:11:11 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUZ0NTVFc2p4NlE3WWlXYm43M1RhTFhQUzVlczhESHZLZ0xjMjdwWk1nQzJpX1h6TnhVVFNLSklITmN6aWV6UGI2UWc1OGliNDBIRFJVeVVrTks4V0ZjLW9CcGNqVnlZMnZIRVRDQjJtdm5rTl9ETXNyU25zUkh3TUNfOVI1Skowc05jdnRn?oc=5\" target=\"_blank\">EV全振りから現実路線へ、ホンダはHV「アヴァンシア」で再起を図る (マイナビニュース)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 10242,
+            "title": "EVバッテリー、想定外の「第二の人生」 - クーリエ・ジャポン",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDdhblBpNHRIRmNaQTdmM21ZcXNBeWJ1bXFUUHN5WWNMQnQzQk9vSnA0VW05MHFtYVo2Tmx0NHpEcnYyUFd6cmt5Qk81Rl82UzVwSEtYUjdKcmMxTDd6c2NFRTduNy10VlM2c0VSNGhZdXU1c0trZGRLUW50U2NqSjg0NHNlTUVycE8yVmh5U1NnVF81Q0xZempKekZTV1VGLXFVNWFwMjIxdw?oc=5",
+            "published": "Fri, 04 Dec 2026 01:40:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUDdhblBpNHRIRmNaQTdmM21ZcXNBeWJ1bXFUUHN5WWNMQnQzQk9vSnA0VW05MHFtYVo2Tmx0NHpEcnYyUFd6cmt5Qk81Rl82UzVwSEtYUjdKcmMxTDd6c2NFRTduNy10VlM2c0VSNGhZdXU1c0trZGRLUW50U2NqSjg0NHNlTUVycE8yVmh5U1NnVF81Q0xZempKekZTV1VGLXFVNWFwMjIxdw?oc=5\" target=\"_blank\">EVバッテリー、想定外の「第二の人生」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">クーリエ・ジャポン</font>",
+            "site_name": "クーリエ・ジャポン"
+        },
+        {
+            "id": 265264,
+            "title": "新時代ジャガー、2台目の高級EVは『タイプ02』と命名 「運転手付き」の大型SUV？ 欧州で商標登録申請 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HM195SzdjdjVIY1c1eGU4c2pWeFNBTWZSZms3dmd2aGtNNVltbDFXakRydWR2a0JZN1VPUW9TLW8yTDRCQmEtamRscGZRbmswb052MDVjLVVsYmNyRVdSOFJkb3lYOHFMWEtlRFhVVlNfd013WV8yWl81bkw4ZmM?oc=5",
+            "published": "Thu, 03 Dec 2026 22:25:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9HM195SzdjdjVIY1c1eGU4c2pWeFNBTWZSZms3dmd2aGtNNVltbDFXakRydWR2a0JZN1VPUW9TLW8yTDRCQmEtamRscGZRbmswb052MDVjLVVsYmNyRVdSOFJkb3lYOHFMWEtlRFhVVlNfd013WV8yWl81bkw4ZmM?oc=5\" target=\"_blank\">新時代ジャガー、2台目の高級EVは『タイプ02』と命名 「運転手付き」の大型SUV？ 欧州で商標登録申請</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 946265,
+            "title": "新時代ジャガー、2台目の高級EVは『タイプ02』と命名 「運転手付き」の大型SUV？ 欧州で商標登録申請 - AUTOCAR JAPAN",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1neWlOR0I0R3lTSThWcGhVS3oxU3pub1hyYS12dFRuNFQ0UDlmNEl0WlZzdWllZ2hzY0ZDMFpTZU5pTnROOWEzX0Zndw?oc=5",
+            "published": "Thu, 03 Dec 2026 22:25:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1neWlOR0I0R3lTSThWcGhVS3oxU3pub1hyYS12dFRuNFQ0UDlmNEl0WlZzdWllZ2hzY0ZDMFpTZU5pTnROOWEzX0Zndw?oc=5\" target=\"_blank\">新時代ジャガー、2台目の高級EVは『タイプ02』と命名 「運転手付き」の大型SUV？ 欧州で商標登録申請</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
+            "site_name": "AUTOCAR JAPAN"
+        },
+        {
+            "id": 53116,
+            "title": "欧州産優遇策、ＥＶなどの７割が対象外か - Economic Media Bulletin Limited (EMB)",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTEhvbEt6Wm9zMVVNaExycVlsZkl4Tlc3X1pDVGxScmNvM01xZDJUbGtwREU4WFFfQlZodDNOZ2V1QWRrTnBJLTdQV2JWbW5feTctMW1pSXR6djA?oc=5",
+            "published": "Fri, 04 Dec 2026 00:04:26 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTEhvbEt6Wm9zMVVNaExycVlsZkl4Tlc3X1pDVGxScmNvM01xZDJUbGtwREU4WFFfQlZodDNOZ2V1QWRrTnBJLTdQV2JWbW5feTctMW1pSXR6djA?oc=5\" target=\"_blank\">欧州産優遇策、ＥＶなどの７割が対象外か</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Economic Media Bulletin Limited (EMB)</font>",
+            "site_name": "Economic Media Bulletin Limited (EMB)"
+        },
+        {
+            "id": 512148,
+            "title": "欧州ＥＶ優遇、加盟国二分 - OANDA証券",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LbkVLTlpsWDZlU0ZvbTV2bkYyLVluUEthZG1mcmo5VjhhZXN5aEowUVR4d3R5eHdpMm13SVhhdFp3eENmNUxzOUloR1lqamx5US11S3pzWTB4YTBzTnF5M3NEUEhEUzBNUElsTmprQ3VzOVdCSEE?oc=5",
+            "published": "Thu, 03 Dec 2026 20:59:55 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9LbkVLTlpsWDZlU0ZvbTV2bkYyLVluUEthZG1mcmo5VjhhZXN5aEowUVR4d3R5eHdpMm13SVhhdFp3eENmNUxzOUloR1lqamx5US11S3pzWTB4YTBzTnF5M3NEUEhEUzBNUElsTmprQ3VzOVdCSEE?oc=5\" target=\"_blank\">欧州ＥＶ優遇、加盟国二分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OANDA証券</font>",
+            "site_name": "OANDA証券"
+        },
+        {
+            "id": 835458,
+            "title": "ゴルファーも注目！ キャデラックの新型ラグジュアリーEV「ヴィスティック」が12月15日にお披露目 - ALBA Net",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xVDZQMFYzTUIwZ0RfV1RudDdVc2hDclNGbHZVeERKb0hSS1hHSjcycE9XUnhPcmljWWVMMjl1TEptSkxTUlplVl9ycktMMmFjOGliZ0ZwLU8tQjBtWkZhM3A3Q2RhV0lDRjR1VGQtY2F6X0Zr?oc=5",
+            "published": "Fri, 04 Dec 2026 03:00:06 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE8xVDZQMFYzTUIwZ0RfV1RudDdVc2hDclNGbHZVeERKb0hSS1hHSjcycE9XUnhPcmljWWVMMjl1TEptSkxTUlplVl9ycktMMmFjOGliZ0ZwLU8tQjBtWkZhM3A3Q2RhV0lDRjR1VGQtY2F6X0Zr?oc=5\" target=\"_blank\">ゴルファーも注目！ キャデラックの新型ラグジュアリーEV「ヴィスティック」が12月15日にお披露目</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ALBA Net</font>",
+            "site_name": "ALBA Net"
+        },
+        {
+            "id": 423418,
+            "title": "欧州ＥＶ優遇、加盟国二分 仏独伊は日本製に厳しく - 中日新聞Web",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmSHMyYVpGYkhDQ3J4aTFseWk0RHRlNnlKNkZycTlLWmQ3T3BDRGZRRFRMQjdpYk4yVm52WVlZMVZ5TXN5b2RMNkduT1pteVlxdmxxVnN4QmlIS1QySDFjNlYxZ19IYUU?oc=5",
+            "published": "Thu, 03 Dec 2026 20:59:53 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmSHMyYVpGYkhDQ3J4aTFseWk0RHRlNnlKNkZycTlLWmQ3T3BDRGZRRFRMQjdpYk4yVm52WVlZMVZ5TXN5b2RMNkduT1pteVlxdmxxVnN4QmlIS1QySDFjNlYxZ19IYUU?oc=5\" target=\"_blank\">欧州ＥＶ優遇、加盟国二分 仏独伊は日本製に厳しく</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中日新聞Web</font>",
+            "site_name": "中日新聞Web"
+        },
+        {
+            "id": 344191,
+            "title": "「バスの墓場」270キロ先に 万博EV、消えぬ「負の遺産」 [写真特集1/12] - 毎日新聞",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObTZiSURMRlZQMEJseVZONE5KckRyVGxkYl9hVmJjT1loZGtGakhGYmloMmxlVDNSeThpM2lPRHJUWXhoT0ZkVGZVUHZhOTV3bVA5ZUYyRDlIZlVTZmpoLXAyYmpJRGVHcGRHLVFUYTZQWXhHZll0dXY2TTNOSmVUUWlvVzJQTEE?oc=5",
+            "published": "Thu, 03 Dec 2026 21:59:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxObTZiSURMRlZQMEJseVZONE5KckRyVGxkYl9hVmJjT1loZGtGakhGYmloMmxlVDNSeThpM2lPRHJUWXhoT0ZkVGZVUHZhOTV3bVA5ZUYyRDlIZlVTZmpoLXAyYmpJRGVHcGRHLVFUYTZQWXhHZll0dXY2TTNOSmVUUWlvVzJQTEE?oc=5\" target=\"_blank\">「バスの墓場」270キロ先に 万博EV、消えぬ「負の遺産」 [写真特集1/12]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+            "site_name": "毎日新聞"
+        },
+        {
+            "id": 381768,
+            "title": "欧州ＥＶ優遇、加盟国二分 - 京都新聞デジタル",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZWHVLSU96X2RnRzVETUhwSFZJYmVPSC16TG50a1ZUbnVfYkFkMDNCTUZ5dC16dFptUEVHMGttbC1JcTV6RjU4ak04amMyLW10RkVadHZSeG8?oc=5",
+            "published": "Thu, 03 Dec 2026 20:59:59 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZWHVLSU96X2RnRzVETUhwSFZJYmVPSC16TG50a1ZUbnVfYkFkMDNCTUZ5dC16dFptUEVHMGttbC1JcTV6RjU4ak04amMyLW10RkVadHZSeG8?oc=5\" target=\"_blank\">欧州ＥＶ優遇、加盟国二分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">京都新聞デジタル</font>",
+            "site_name": "京都新聞デジタル"
+        },
+        {
+            "id": 68079,
+            "title": "欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく (共同通信) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUc0UDFIVGxrQ0pIS1lGbkZGTnpuekMxdUxtWkEycUlOcEw2aW95bWMtXzhCNUp3MW5tWGNkeDFMWUVfWHZ1V0x3c1I3bS0tS1ZXRnh3SGtkcE5EaTY2SzdVYVhtSkl0UURHZG55cHlMb2R0cmN3VlBNVlViT2JhXzFkODAxdmZOX1ExQ3hn?oc=5",
+            "published": "Thu, 03 Dec 2026 20:59:53 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUc0UDFIVGxrQ0pIS1lGbkZGTnpuekMxdUxtWkEycUlOcEw2aW95bWMtXzhCNUp3MW5tWGNkeDFMWUVfWHZ1V0x3c1I3bS0tS1ZXRnh3SGtkcE5EaTY2SzdVYVhtSkl0UURHZG55cHlMb2R0cmN3VlBNVlViT2JhXzFkODAxdmZOX1ExQ3hn?oc=5\" target=\"_blank\">欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく (共同通信)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 621740,
+            "title": "航続距離502kmのEV「アルファ」、ホンダが来年度国内投入…インドで世界初公開 (ニュースイッチ) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHZfbzVvamhVWWQwY1VYWnNXdlNoSFlSSHg5V1FlYVZqb2s0Tlk0SUhrdGVoWXVETUZlcnZ4QWxyOGNZUnExQkd4M2U4NllYOExfb2hYME52Y2JJNmpDUFBvZThrZGFSalEzdjVzOEFWMG14bW9CVUZiRFUyWXN6UzVJaEt6MXhsYlh5SkRR?oc=5",
+            "published": "Fri, 04 Dec 2026 00:10:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHZfbzVvamhVWWQwY1VYWnNXdlNoSFlSSHg5V1FlYVZqb2s0Tlk0SUhrdGVoWXVETUZlcnZ4QWxyOGNZUnExQkd4M2U4NllYOExfb2hYME52Y2JJNmpDUFBvZThrZGFSalEzdjVzOEFWMG14bW9CVUZiRFUyWXN6UzVJaEt6MXhsYlh5SkRR?oc=5\" target=\"_blank\">航続距離502kmのEV「アルファ」、ホンダが来年度国内投入…インドで世界初公開 (ニュースイッチ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 829737,
+            "title": "韓国とＥＶ・鉱物で協力拡大—３年ぶり閣僚級委員会開催 - Jakarta Nippo",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBMEpzbU1GbEFadGF4UWwxaHhfZ0haUk5aRHJPUTl6LXBtX0pDemxCUXVuQWZBeTBNOHFLU1lWV25KcUc3RlJMWUE2TzQ?oc=5",
+            "published": "Thu, 03 Dec 2026 20:41:34 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBMEpzbU1GbEFadGF4UWwxaHhfZ0haUk5aRHJPUTl6LXBtX0pDemxCUXVuQWZBeTBNOHFLU1lWV25KcUc3RlJMWUE2TzQ?oc=5\" target=\"_blank\">韓国とＥＶ・鉱物で協力拡大—３年ぶり閣僚級委員会開催</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Jakarta Nippo</font>",
+            "site_name": "Jakarta Nippo"
+        },
+        {
+            "id": 782554,
+            "title": "災害時も電力自給で「最大5日」生活可能 アイム・ユニバース、EV装備の住宅公開 - 産経ニュース",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92bEgzbF9QYl9xWmVsMHA2Q2psSDJmZ1AxbmJwWXZSTUdNbVZCaE83bUcxVndPaXN1aVl3Qk5DeGdZUnRSbDNZOTBXTC1zV1FVdU5iYU5ZQlc4dmtfeVp1c1pwcHE2clhmai1zNTF5VEtCZGxIN3c?oc=5",
+            "published": "Fri, 04 Dec 2026 10:02:32 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE92bEgzbF9QYl9xWmVsMHA2Q2psSDJmZ1AxbmJwWXZSTUdNbVZCaE83bUcxVndPaXN1aVl3Qk5DeGdZUnRSbDNZOTBXTC1zV1FVdU5iYU5ZQlc4dmtfeVp1c1pwcHE2clhmai1zNTF5VEtCZGxIN3c?oc=5\" target=\"_blank\">災害時も電力自給で「最大5日」生活可能 アイム・ユニバース、EV装備の住宅公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">産経ニュース</font>",
+            "site_name": "産経ニュース"
+        },
+        {
+            "id": 553215,
+            "title": "バステクで中国製EVバスの勢いが消えた！ 万博騒動と経済安保で激変する日本のバス業界、今本当に必要な「国産小型EV」が存在しないジレンマ（WEB CARTOP） | 自動車情報・ニュース - carview!",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeG1WcEhGU3d6QWJaUEhJRFp1aUpGVHRiWkZfM25MNG9oc3F4aEprTTRLMHFHUDJfYmxMSzFXZmlXT0Vha1FGM184aUxiZGRXVHBTc3pmRkd3VHpJYjd5U3Itd2k2MV9CVktOeW9EQWFQSFUwOTZUS2RsWU40eDVBQVdiU1NsT2xq?oc=5",
+            "published": "Thu, 03 Dec 2026 21:20:22 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeG1WcEhGU3d6QWJaUEhJRFp1aUpGVHRiWkZfM25MNG9oc3F4aEprTTRLMHFHUDJfYmxMSzFXZmlXT0Vha1FGM184aUxiZGRXVHBTc3pmRkd3VHpJYjd5U3Itd2k2MV9CVktOeW9EQWFQSFUwOTZUS2RsWU40eDVBQVdiU1NsT2xq?oc=5\" target=\"_blank\">バステクで中国製EVバスの勢いが消えた！ 万博騒動と経済安保で激変する日本のバス業界、今本当に必要な「国産小型EV」が存在しないジレンマ（WEB CARTOP） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+            "site_name": "carview!"
+        },
+        {
+            "id": 795681,
+            "title": "画像19 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説 - ウォーカープラス",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wajYtNUF1TVNYMmd2LTNnc0lvYTMtZUM4SjBmUEtZX08wWXgwa3dCcnZuYXhQMHI2allDWkJ0QkMteEhxTVB4MHhoVS1yNDZfejUwVUdOYl9oT296SDVoYWdwSVo3b2NIUUhqaGpB?oc=5",
+            "published": "Fri, 04 Dec 2026 06:20:12 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9wajYtNUF1TVNYMmd2LTNnc0lvYTMtZUM4SjBmUEtZX08wWXgwa3dCcnZuYXhQMHI2allDWkJ0QkMteEhxTVB4MHhoVS1yNDZfejUwVUdOYl9oT296SDVoYWdwSVo3b2NIUUhqaGpB?oc=5\" target=\"_blank\">画像19 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
+            "site_name": "ウォーカープラス"
+        },
+        {
+            "id": 795957,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80OERkUHJNcUFQRUNoQVBSWnhLbDdNX0dxYTRSdmZWOEFISjl2a05MV1pHcjMzeEd3dktXVjFETGV5SWZ0Y0J0ams1SHhvNE9kUGRPTzRsS2xLalFBNEpGMmw2b0dwVzJyMC1r?oc=5",
+            "published": "Fri, 04 Dec 2026 06:45:57 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE80OERkUHJNcUFQRUNoQVBSWnhLbDdNX0dxYTRSdmZWOEFISjl2a05MV1pHcjMzeEd3dktXVjFETGV5SWZ0Y0J0ams1SHhvNE9kUGRPTzRsS2xLalFBNEpGMmw2b0dwVzJyMC1r?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 233171,
+            "title": "メルセデスベンツGLB新型のEV『electric GLB』発表、航続最大680km…899万円 - Push on! Mycar-life",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrZTR4bFlKUVRFUWdQXzBRRkg0ZnczZXEyNEhoT0lFdmlxd1lFTjZWWFBGZW50XzVleXpVMzQ3RlFnU2x0UkNVc2dyZTB1aG9TdDNqTFhaaHVfYlFkb2FIZEtIblJYZXc?oc=5",
+            "published": "Thu, 03 Dec 2026 23:00:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrZTR4bFlKUVRFUWdQXzBRRkg0ZnczZXEyNEhoT0lFdmlxd1lFTjZWWFBGZW50XzVleXpVMzQ3RlFnU2x0UkNVc2dyZTB1aG9TdDNqTFhaaHVfYlFkb2FIZEtIblJYZXc?oc=5\" target=\"_blank\">メルセデスベンツGLB新型のEV『electric GLB』発表、航続最大680km…899万円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Push on! Mycar-life</font>",
+            "site_name": "Push on! Mycar-life"
+        },
+        {
+            "id": 947988,
+            "title": "欧州ＥＶ優遇、加盟国二分 仏独伊は日本製に厳しく | | 全国のニュース - 佐賀新聞",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ybnNwRTJrMXdWeWY2OXg2Z2NadEVacG9XSG5MZlVXRlRVQnNBUzRFVDFlaFExOGViVHVrU2ExZUh5ZDRPX3pVa19OVk5VMlozRlFtNmNB?oc=5",
+            "published": "Thu, 03 Dec 2026 20:59:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE0ybnNwRTJrMXdWeWY2OXg2Z2NadEVacG9XSG5MZlVXRlRVQnNBUzRFVDFlaFExOGViVHVrU2ExZUh5ZDRPX3pVa19OVk5VMlozRlFtNmNB?oc=5\" target=\"_blank\">欧州ＥＶ優遇、加盟国二分 仏独伊は日本製に厳しく | | 全国のニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">佐賀新聞</font>",
+            "site_name": "佐賀新聞"
+        },
+        {
+            "id": 244244,
+            "title": "独MAN、大型EVバンを欧州4か国で展開 - LOGISTICS TODAY",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wR29DVThka1RNX1lGMG1jUlh4eXZtTThvdTVBblI1bHRKa2t5ZXZ3dGpWZUREak9xbmsyYTJ0eTJzMDA5MkRNZm5B?oc=5",
+            "published": "Thu, 03 Dec 2026 22:21:21 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9wR29DVThka1RNX1lGMG1jUlh4eXZtTThvdTVBblI1bHRKa2t5ZXZ3dGpWZUREak9xbmsyYTJ0eTJzMDA5MkRNZm5B?oc=5\" target=\"_blank\">独MAN、大型EVバンを欧州4か国で展開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGISTICS TODAY</font>",
+            "site_name": "LOGISTICS TODAY"
+        },
+        {
+            "id": 81329,
+            "title": "ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か (ロイター) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjIwT20zTHVkMW1WU1ZVTEZ6UXp5dndhSi01TVdjNXNTNDhnWmZOQWxNMVhSeU1mdFVBcmhleHU5Z1p4YW5PS1NjdzVUNjBWQXM2Ylpaa2ZTX2QwdlRscG03djY0cDFqSmYyY0tsQndOZjJOVGx3VnFCR09pUjJkX0tRQ3pIdkRDVm5vVk1R?oc=5",
+            "published": "Thu, 03 Dec 2026 23:51:59 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNTjIwT20zTHVkMW1WU1ZVTEZ6UXp5dndhSi01TVdjNXNTNDhnWmZOQWxNMVhSeU1mdFVBcmhleHU5Z1p4YW5PS1NjdzVUNjBWQXM2Ylpaa2ZTX2QwdlRscG03djY0cDFqSmYyY0tsQndOZjJOVGx3VnFCR09pUjJkX0tRQ3pIdkRDVm5vVk1R?oc=5\" target=\"_blank\">ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か (ロイター)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 600142,
+            "title": "EV電池向け「デンカブラック」製造設備、タイで完工…年産約1万1000トン 1枚目の写真・画像 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHgxbHdJQzEyZEh0UlpTeGludGwyRFRiUkJnU2h5YVVsb2JVN2h0WlM1RkgzWkJuVTBfMVctZkJyUE1TVUlwVUdGSFlmMUk1Uks3ZXNhXzdlOTV6MDU0VjFjSkd0RTJfN1R5U0hVOVdTdmJaMnJibVpvaGRiNnRZbGZ1dFU5Z0pIYURoQ1N3WQ?oc=5",
+            "published": "Fri, 04 Dec 2026 02:15:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHgxbHdJQzEyZEh0UlpTeGludGwyRFRiUkJnU2h5YVVsb2JVN2h0WlM1RkgzWkJuVTBfMVctZkJyUE1TVUlwVUdGSFlmMUk1Uks3ZXNhXzdlOTV6MDU0VjFjSkd0RTJfN1R5U0hVOVdTdmJaMnJibVpvaGRiNnRZbGZ1dFU5Z0pIYURoQ1N3WQ?oc=5\" target=\"_blank\">EV電池向け「デンカブラック」製造設備、タイで完工…年産約1万1000トン 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 127393,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVo1V0ZTTXQ1T19tUGpBdTRVcV9zaU5hMC1MOUE0V2daT3dhbG50NHlFUUlZUUVDcDZKWjk0ZW5uUmdIYVQ5czE3V3NkeWZzQzZ5S3dlcHRNdlFuYllDTGYzSlFDM2FTMzNRNk9aMGQtY3AzemE2STFaYUt2d2d3NFo5LTVCdVlfM1E?oc=5",
+            "published": "Fri, 04 Dec 2026 06:45:57 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVo1V0ZTTXQ1T19tUGpBdTRVcV9zaU5hMC1MOUE0V2daT3dhbG50NHlFUUlZUUVDcDZKWjk0ZW5uUmdIYVQ5czE3V3NkeWZzQzZ5S3dlcHRNdlFuYllDTGYzSlFDM2FTMzNRNk9aMGQtY3AzemE2STFaYUt2d2d3NFo5LTVCdVlfM1E?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 739190,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVdfOGZPN193OGlJVUJ6MUwxMGk4VU00U0Z3RFhjRUNKRTZySENVRmRjRW5JQl9YOElKTjFZY1FicmZtbHlyZUFYMGVmYWItVEJ6WWdtVVFGc1g2Ml95LXpiSjNZU2RmQ3Y1cllHTEV1RzN3SWJQSnplSkRnR1lpNEZSM2YwR0JtUXc?oc=5",
+            "published": "Fri, 04 Dec 2026 06:45:57 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQVVdfOGZPN193OGlJVUJ6MUwxMGk4VU00U0Z3RFhjRUNKRTZySENVRmRjRW5JQl9YOElKTjFZY1FicmZtbHlyZUFYMGVmYWItVEJ6WWdtVVFGc1g2Ml95LXpiSjNZU2RmQ3Y1cllHTEV1RzN3SWJQSnplSkRnR1lpNEZSM2YwR0JtUXc?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 632771,
+            "title": "ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWU1hQkNqU0IzbFRpX1ZkQnIzbnRfTkNlUHF1UzNhLTQwLTBReDJHeExyXzM1cGU3TlIxTUQ1MGhXa1hXNjVJcjQxdXA4STZIZlE1LUZLZm50X3k0blduOXJXZi0yUzB0RFFTbkRQNEtDdGItZmxHRHhNZ05SOFI5ZnJkejRxWVVZ0gGIAUFVX3lxTE1ZTWFCQ2pTQjNsVGlfVmRCcjNudF9OQ2VQcXVTM2EtNDAtMFF4Mkd4THJfMzVwZTdOUjFNRDUwaFdrWFc2NUlyNDF1cDhJNkhmUTUtRktmbnRfeTRuV245cldmLTJTMHREUVNuRFA0S0N0Yi1mbEdEeE1nTlI4UjlmcmR6NHFZVVk?oc=5",
+            "published": "Thu, 03 Dec 2026 21:21:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWU1hQkNqU0IzbFRpX1ZkQnIzbnRfTkNlUHF1UzNhLTQwLTBReDJHeExyXzM1cGU3TlIxTUQ1MGhXa1hXNjVJcjQxdXA4STZIZlE1LUZLZm50X3k0blduOXJXZi0yUzB0RFFTbkRQNEtDdGItZmxHRHhNZ05SOFI5ZnJkejRxWVVZ0gGIAUFVX3lxTE1ZTWFCQ2pTQjNsVGlfVmRCcjNudF9OQ2VQcXVTM2EtNDAtMFF4Mkd4THJfMzVwZTdOUjFNRDUwaFdrWFc2NUlyNDF1cDhJNkhmUTUtRktmbnRfeTRuV245cldmLTJTMHREUVNuRFA0S0N0Yi1mbEdEeE1nTlI4UjlmcmR6NHFZVVk?oc=5\" target=\"_blank\">ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
+        },
+        {
+            "id": 397757,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUGtuRzdtQk1Dd0wwLVJHQXlKLUZVYkxUdFNYLU92NDRjWVAwNHZJRmxWYmlKczNDckVYMDhwQmpyeGdITmhmbFdUdm92MlltMkgwSXRBc1RaNUp5VkxLNjZoeFlnTkZENFlPLW0waEVTMUozaTVxcG9lczdfM2VVNi1ONXdEUEtybWc?oc=5",
+            "published": "Fri, 04 Dec 2026 06:45:57 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOUGtuRzdtQk1Dd0wwLVJHQXlKLUZVYkxUdFNYLU92NDRjWVAwNHZJRmxWYmlKczNDckVYMDhwQmpyeGdITmhmbFdUdm92MlltMkgwSXRBc1RaNUp5VkxLNjZoeFlnTkZENFlPLW0waEVTMUozaTVxcG9lczdfM2VVNi1ONXdEUEtybWc?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 610156,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkJLQVFMTkR5N3czN1d4MUs2NUlTUm8weU5uaGYtRDZmcDhZV2tWUm1peHdTZUIyS2ItRTc1SkEwUTJmT2twLWJ1b0dacHJEYTkzZmNvbm5XdTBaY191NkVRYUREYVJNUzJtRjZqUFN2U0Y4cU9jajJZcTB3ajBJV24tajB4OWt3SGc?oc=5",
+            "published": "Fri, 04 Dec 2026 06:45:57 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkJLQVFMTkR5N3czN1d4MUs2NUlTUm8weU5uaGYtRDZmcDhZV2tWUm1peHdTZUIyS2ItRTc1SkEwUTJmT2twLWJ1b0dacHJEYTkzZmNvbm5XdTBaY191NkVRYUREYVJNUzJtRjZqUFN2U0Y4cU9jajJZcTB3ajBJV24tajB4OWt3SGc?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 36186,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTNHTVFwSktYOXowQmtuOEctd2VZTlhzcFBUdmk2N3FsOG9mWHUxTkpzV1hhRTY1X2xEai1oai0zTmFJd3F5cDN3V2NDNEZHVWRSMG1kTll0bFI4TEU1UndpQ3pDRHhXdlk1MVZzY1JhM1ZVZkU0ZWlka293bVBTMm9CaEZkWXNpZGc?oc=5",
+            "published": "Fri, 04 Dec 2026 06:45:57 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTNHTVFwSktYOXowQmtuOEctd2VZTlhzcFBUdmk2N3FsOG9mWHUxTkpzV1hhRTY1X2xEai1oai0zTmFJd3F5cDN3V2NDNEZHVWRSMG1kTll0bFI4TEU1UndpQ3pDRHhXdlk1MVZzY1JhM1ZVZkU0ZWlka293bVBTMm9CaEZkWXNpZGc?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 302128,
+            "title": "スズキ「212万円からの新型軽」がスゴい！ 補助金抜きでも手の届く価格！ 航続距離310kmの「e SKY」とは - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSU4wZEFJT2pERWFjMUttbjVDazl5RTItTHZlYTQ3Ri1zSWxDOE9QaFBRVFNsUW5pVU5MdEF3clU0WmZxN0V0eFRRQ3F6dUREWHBUanhxNzVPOGxhSTdhemZIdmJRVXd3cHNVbDZKNUpydXdHTm9jVGRtQnNUaE5DQVBMYWNlQdIBhgFBVV95cUxOSU4wZEFJT2pERWFjMUttbjVDazl5RTItTHZlYTQ3Ri1zSWxDOE9QaFBRVFNsUW5pVU5MdEF3clU0WmZxN0V0eFRRQ3F6dUREWHBUanhxNzVPOGxhSTdhemZIdmJRVXd3cHNVbDZKNUpydXdHTm9jVGRtQnNUaE5DQVBMYWNlQQ?oc=5",
+            "published": "Fri, 04 Dec 2026 02:50:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOSU4wZEFJT2pERWFjMUttbjVDazl5RTItTHZlYTQ3Ri1zSWxDOE9QaFBRVFNsUW5pVU5MdEF3clU0WmZxN0V0eFRRQ3F6dUREWHBUanhxNzVPOGxhSTdhemZIdmJRVXd3cHNVbDZKNUpydXdHTm9jVGRtQnNUaE5DQVBMYWNlQdIBhgFBVV95cUxOSU4wZEFJT2pERWFjMUttbjVDazl5RTItTHZlYTQ3Ri1zSWxDOE9QaFBRVFNsUW5pVU5MdEF3clU0WmZxN0V0eFRRQ3F6dUREWHBUanhxNzVPOGxhSTdhemZIdmJRVXd3cHNVbDZKNUpydXdHTm9jVGRtQnNUaE5DQVBMYWNlQQ?oc=5\" target=\"_blank\">スズキ「212万円からの新型軽」がスゴい！ 補助金抜きでも手の届く価格！ 航続距離310kmの「e SKY」とは</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
+        },
+        {
+            "id": 338197,
+            "title": "「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム - Webモーターマガジン",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oMzFGQTZuMUctbmstZHExRVlSN0Z1aXFkRGRtYy1vZ0FxTkpFNFhKaWhiY20wS3F1MXB6YVNUTko3QzZXSFNhaGU3X3RWMnNGUTZ3dEFBVW1xaWRWMnB1SkFaR2V3X2VtWGhISlhmal9wbXpDM2pseVVCdk1fZDg?oc=5",
+            "published": "Fri, 04 Dec 2026 06:27:52 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1oMzFGQTZuMUctbmstZHExRVlSN0Z1aXFkRGRtYy1vZ0FxTkpFNFhKaWhiY20wS3F1MXB6YVNUTko3QzZXSFNhaGU3X3RWMnNGUTZ3dEFBVW1xaWRWMnB1SkFaR2V3X2VtWGhISlhmal9wbXpDM2pseVVCdk1fZDg?oc=5\" target=\"_blank\">「雨の日も寒い朝も、ドアを閉めて暖房ON。車検いらずの1人乗りEVミニカー「ビベルクルーザー」で近所の足が快適に」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
+            "site_name": "Webモーターマガジン"
+        },
+        {
+            "id": 885539,
+            "title": "ＥＵ各国、ＥＶ優遇案で意見相違　メード「イン」か「ウィズ」か - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDR4VTlZWE9YcGxQRlp0djZsSXNOMGZ3RVRmV1NGQUhuTVlqZURDZUNIVWJoczhTaFgtMHdmUmQ4eDhUTUN6N2JqQXhuUU11MzZqZWJMRlBaZWwyS3FJTlpBdVljWUNtUEFfYTR1MktyaXo3X0dvTV9Jd0thQkxvdDFZNUw4UzTSAYcBQVVfeXFMTUw0eFU5WVhPWHBsUEZadHY2bElzTjBmd0VUZldTRkFIbk1ZamVEQ2VDSFViaHM4U2hYLTB3ZlJkOHg4VE1DejdiakF4blFNdTM2amViTEZQWmVsMktxSU5aQXVZY1lDbVBBX2E0dTJLcml6N19Hb01fSXdLYUJMb3QxWTVMOFM0?oc=5",
+            "published": "Thu, 03 Dec 2026 23:51:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDR4VTlZWE9YcGxQRlp0djZsSXNOMGZ3RVRmV1NGQUhuTVlqZURDZUNIVWJoczhTaFgtMHdmUmQ4eDhUTUN6N2JqQXhuUU11MzZqZWJMRlBaZWwyS3FJTlpBdVljWUNtUEFfYTR1MktyaXo3X0dvTV9Jd0thQkxvdDFZNUw4UzTSAYcBQVVfeXFMTUw0eFU5WVhPWHBsUEZadHY2bElzTjBmd0VUZldTRkFIbk1ZamVEQ2VDSFViaHM4U2hYLTB3ZlJkOHg4VE1DejdiakF4blFNdTM2amViTEZQWmVsMktxSU5aQXVZY1lDbVBBX2E0dTJLcml6N19Hb01fSXdLYUJMb3QxWTVMOFM0?oc=5\" target=\"_blank\">ＥＵ各国、ＥＶ優遇案で意見相違　メード「イン」か「ウィズ」か</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
+        },
+        {
+            "id": 390249,
+            "title": "新時代ジャガー、2台目の高級EVは『タイプ02』と命名 「運転手付き」の大型SUV？ 欧州で商標登録申請 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDVqYmFFTVpOai1jUFJBMnkwQmxpd0FXNHROT21LZDlzLUZwS2lkLVYzdGFTX1o5V285dnRQLV9IcFllMUFWcEVONG9CZzBnLTVlTXFTcDZtQTg2ZmFSeGNVSVpLNFptRXppc19xMC1hVDZKbkN6d21wYjN6SFhobEtzLTdHbUpjUUw4Vmhn?oc=5",
+            "published": "Thu, 03 Dec 2026 22:47:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNNDVqYmFFTVpOai1jUFJBMnkwQmxpd0FXNHROT21LZDlzLUZwS2lkLVYzdGFTX1o5V285dnRQLV9IcFllMUFWcEVONG9CZzBnLTVlTXFTcDZtQTg2ZmFSeGNVSVpLNFptRXppc19xMC1hVDZKbkN6d21wYjN6SFhobEtzLTdHbUpjUUw4Vmhn?oc=5\" target=\"_blank\">新時代ジャガー、2台目の高級EVは『タイプ02』と命名 「運転手付き」の大型SUV？ 欧州で商標登録申請</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 552343,
+            "title": "ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか (Merkmal) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEFRT3FNTU4tMlVrRGV5RjRBZmREZUpZeXdhcDhkMm9waHA0ejg3WHFhQ2p5X2pwclJ6WGdNS25kdHJncDlvLUR0X1k3WTlvWVYtdnp0MTM3S01IS09BXzZZSU05dmtPd09sTjhBMUllWldXd1FzWUpTOXBMUmVoWU1UOXhCSWNKVkcybmtR?oc=5",
+            "published": "Thu, 03 Dec 2026 21:55:11 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPUEFRT3FNTU4tMlVrRGV5RjRBZmREZUpZeXdhcDhkMm9waHA0ejg3WHFhQ2p5X2pwclJ6WGdNS25kdHJncDlvLUR0X1k3WTlvWVYtdnp0MTM3S01IS09BXzZZSU05dmtPd09sTjhBMUllWldXd1FzWUpTOXBMUmVoWU1UOXhCSWNKVkcybmtR?oc=5\" target=\"_blank\">ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか (Merkmal)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 327380,
+            "title": "ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か - Infoseek",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNlNjTXNuWmI0SXRnU3U1bjBXWElrMHdTWWFjSTRzT2lRdFU3Y1Q4VDV3UE1rQThWRHZjN0ZDeGYtaUNySWYxRlVZeHczdGNFQnhWRnBOLXZZRjhheUNGNl9aejdfMml5dEpLcGVn?oc=5",
+            "published": "Thu, 03 Dec 2026 23:51:59 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBRNlNjTXNuWmI0SXRnU3U1bjBXWElrMHdTWWFjSTRzT2lRdFU3Y1Q4VDV3UE1rQThWRHZjN0ZDeGYtaUNySWYxRlVZeHczdGNFQnhWRnBOLXZZRjhheUNGNl9aejdfMml5dEpLcGVn?oc=5\" target=\"_blank\">ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+            "site_name": "Infoseek"
+        },
+        {
+            "id": 82066,
+            "title": "米テスラ、ＥＶトラック生産縮小 来年半ばに - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ySGZzYUR1SjRnOHNxMTdVMjVRaVJ5dFdwaGVkb1A5MDVUUFBvNDNVQlhjZUp0ak9tWkEtYm5qTENTZklxSGZqWFcxVWVRV0pqS18zaHFtMDNqcnpHV0dLMUdhZw?oc=5",
+            "published": "Thu, 03 Dec 2026 16:24:42 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ySGZzYUR1SjRnOHNxMTdVMjVRaVJ5dFdwaGVkb1A5MDVUUFBvNDNVQlhjZUp0ak9tWkEtYm5qTENTZklxSGZqWFcxVWVRV0pqS18zaHFtMDNqcnpHV0dLMUdhZw?oc=5\" target=\"_blank\">米テスラ、ＥＶトラック生産縮小 来年半ばに</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+            "site_name": "山陽新聞"
+        },
+        {
+            "id": 207816,
+            "title": "BYDの海外販売倍増、ファーウェイ系EVは半減 中国自動車業界の激変 #エキスパートトピ(高口康太)へのコメント - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUVFRTkx6RzI1WXlKTDBxeUIzcTV5dU5PemFycElLd1lKU3h6SmJkVWZVTEhyQnA2aUd0NWtfckhPSi1SSzgtQlNrdGYxenVrX005eEFqNmlqMTlDb09HVUVJeW5JaF9jN0ljR0U2RjR1WXQzTnl5ajhiR190RnRkbk05d3pPRy1YeWFoTk1n?oc=5",
+            "published": "Thu, 03 Dec 2026 22:46:20 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPUVFRTkx6RzI1WXlKTDBxeUIzcTV5dU5PemFycElLd1lKU3h6SmJkVWZVTEhyQnA2aUd0NWtfckhPSi1SSzgtQlNrdGYxenVrX005eEFqNmlqMTlDb09HVUVJeW5JaF9jN0ljR0U2RjR1WXQzTnl5ajhiR190RnRkbk05d3pPRy1YeWFoTk1n?oc=5\" target=\"_blank\">BYDの海外販売倍増、ファーウェイ系EVは半減 中国自動車業界の激変 #エキスパートトピ(高口康太)へのコメント</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 431880,
+            "title": "欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく - NEWSjp",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mUW1XVmp3X3N1OHJITWN4YnlUeFVrNkRNZE5DazR6OXd5UjlkTWZ4VWpCWl85X1NDSDBRRU1nRjVRRnpmOGs2LTFGQllEdw?oc=5",
+            "published": "Thu, 03 Dec 2026 20:59:53 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mUW1XVmp3X3N1OHJITWN4YnlUeFVrNkRNZE5DazR6OXd5UjlkTWZ4VWpCWl85X1NDSDBRRU1nRjVRRnpmOGs2LTFGQllEdw?oc=5\" target=\"_blank\">欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NEWSjp</font>",
+            "site_name": "NEWSjp"
+        },
+        {
+            "id": 168786,
+            "title": "サブスク使えば約190万円から!? ホンダ初のインド生産ＥＶ「アルファ」の衝撃コスパと気になる中身 - carview!",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlZnSlBfUUNNbHhQbUFJa29ZVUJxcFJsNjhfNmNGalJGZXhaUHp5empjNUZYeWdYY08yX1VhazlnMWIxRFdEaXRsR2IxVkhGTS13WFpsa2gyX2pObS1CNnJlY2l1MTA2N1RYLUQ1bE5Sakd2QVN3cUVHRlpQeEpka2pBYUdfQU40?oc=5",
+            "published": "Fri, 04 Dec 2026 02:50:26 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlZnSlBfUUNNbHhQbUFJa29ZVUJxcFJsNjhfNmNGalJGZXhaUHp5empjNUZYeWdYY08yX1VhazlnMWIxRFdEaXRsR2IxVkhGTS13WFpsa2gyX2pObS1CNnJlY2l1MTA2N1RYLUQ1bE5Sakd2QVN3cUVHRlpQeEpka2pBYUdfQU40?oc=5\" target=\"_blank\">サブスク使えば約190万円から!? ホンダ初のインド生産ＥＶ「アルファ」の衝撃コスパと気になる中身</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+            "site_name": "carview!"
         }
     ]
 }

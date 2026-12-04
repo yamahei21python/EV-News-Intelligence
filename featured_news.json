@@ -6,8 +6,8 @@
         "published": "Thu, 03 Dec 2026 09:30:00 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE4ybVJoRmRGV1lQX0cwMjVNaGUtUm1fODdPTVhwYnFaV2I3Ui1fQUdBUDRuSllhM1lzQldzZExadnpTS2lUcUU5NzQ5M2hJSTVzT0hQNjZqSjhyaERPM3RJZ2tvcVFzVzhPVXJGNw?oc=5\" target=\"_blank\">現代自動車、韓国に初のEV工場 AI×ロボの新生産方式で輸出攻勢</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
         "site_name": "日本経済新聞",
-        "primary_category": "Strategic",
-        "reason": "現代自動車の韓国新工場とAI生産方式は業界の戦略的動向として重要。",
+        "primary_category": "Supply Chain",
+        "reason": "現代自動車のAI×ロボ生産方式導入は生産革新の重要ニュース。",
         "score": 85,
         "is_highly_important": true
     },
@@ -18,8 +18,8 @@
         "published": "Thu, 03 Dec 2026 07:46:00 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQY25KeDVaR0daSGp0SlhxWmlWb1ZDajVGRzNvMUNkSlVWTFYtcElnWFF6dFRHdWpaamJnQmlIN2U3OGpPT1JvMlpNU0dEdG5xTVlmSFJWNE5kZlpqRHN2TzBzV1JIWHN6d3BmTEFObTVGTW40MzBhYWhrYnk5bWhPMGlfTEZ6RkRaWUpuZy13?oc=5\" target=\"_blank\">現代自動車、韓国で20億ドルEV工場開設－生産能力は年間最大20万台、中国BYDとの競争激化で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
         "site_name": "Bloomberg.com",
-        "primary_category": "Strategic",
-        "reason": "現代自の投資と生産能力拡充は競合環境に直接的な影響を与える。",
+        "primary_category": "Strategy",
+        "reason": "現代自動車の大型投資は競合環境に与える影響が大きく重要。",
         "score": 80,
         "is_highly_important": true
     },
@@ -31,8 +31,20 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNOG1VdVE0dGF2SGY4YWpsY0R1NFYza24tRE11NmhrbFpaZzdONTQ3emdGZFRuc0s1N3lwNVNmOGxuVFZRbG4xNGNaMGotTDZja2FleGdEUG9ncks5Q3haMlRfTTFScHFHSlQ0OWFpVXRLRWJFSTRkWGJ4aHpHRDdHektNcENkM1JtVFNDZmcwM0VhWVBxUnR2VWhvN3laeEdvU0E?oc=5\" target=\"_blank\">ホンダ、EV戦略をインドに移行、その理由は</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IDNFinancials</font>",
         "site_name": "IDNFinancials",
         "primary_category": "Strategy",
-        "reason": "ホンダのEV戦略の拠点移行は経営戦略上の重要事項。",
-        "score": 80,
+        "reason": "ホンダのEV戦略の大幅な修正方針として極めて重要。",
+        "score": 90,
+        "is_highly_important": true
+    },
+    {
+        "id": 328786,
+        "title": "ホンダの新型EV、ゼロシリーズ改め「アルファ」 インドで世界初公開 日本で2027年中に発売（日刊自動車新聞） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBENUxURDBCc0J3R3RTZWRTSzJ5WnMycERCSGo1MDN1ODM2Y0tpcUtJeWpSajVrZGlldFFfcEY2blpJaUZqQXhSNkhJX09xSDZ3RG50WjhwYjJwYlFPZkNkOTBaQTVsLS04OVg1Nnc0RXk0V1V6TmNyUWFQWnN3Rms?oc=5",
+        "published": "Wed, 02 Dec 2026 22:23:33 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBENUxURDBCc0J3R3RTZWRTSzJ5WnMycERCSGo1MDN1ODM2Y0tpcUtJeWpSajVrZGlldFFfcEY2blpJaUZqQXhSNkhJX09xSDZ3RG50WjhwYjJwYlFPZkNkOTBaQTVsLS04OVg1Nnc0RXk0V1V6TmNyUWFQWnN3Rms?oc=5\" target=\"_blank\">ホンダの新型EV、ゼロシリーズ改め「アルファ」 インドで世界初公開 日本で2027年中に発売（日刊自動車新聞）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Strategy",
+        "reason": "ホンダの新EV世界展開に関する具体的なロードマップ。",
+        "score": 75,
         "is_highly_important": true
     },
     {
@@ -43,20 +55,8 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1ha2tLQ0hSNE40UWZ2cnJ4cG5HSVZBLTk1cUpOd3lvOUp6VWl6VEN3UENmMnVYbTFKTEFTeE0xLWZ5bFNVdVNXZUJ3RGFwbmdweE1Qbng3SHNuMFpwaVVtZ3FTODU2RkZoU29wQw?oc=5\" target=\"_blank\">EV重量課税で財源捻出、ガソリン税廃止で7600億円不足 政府･与党</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
         "site_name": "日本経済新聞",
         "primary_category": "Policy",
-        "reason": "税制変更は業界構造と消費に直結する政策的ニュース。",
+        "reason": "税制変更の検討はEV普及に直結する政策的重要ニュース。",
         "score": 90,
-        "is_highly_important": true
-    },
-    {
-        "id": 862060,
-        "title": "「EV補助金の次は増税か」年1万7000円を基準に新課税！ ネットで噴き出す不満、排気量基準の自動車税はどう変わる？ - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQXotbW5Pdk9rYW5vVl8tUmZPQVN3VGpYN1lfcEtlejJ5cFdFTloyQmQwVURtd3FCbjVPUkxhallMMktiTm1MbC1VWGxITjR3SFFsekJVLUFnWWIyWUp0b2puWE16cE1HenFPczFxbnc2UER5U2xEQ2xXM3FCZ1U?oc=5",
-        "published": "Thu, 03 Dec 2026 08:53:33 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5oQXotbW5Pdk9rYW5vVl8tUmZPQVN3VGpYN1lfcEtlejJ5cFdFTloyQmQwVURtd3FCbjVPUkxhallMMktiTm1MbC1VWGxITjR3SFFsekJVLUFnWWIyWUp0b2puWE16cE1HenFPczFxbnc2UER5U2xEQ2xXM3FCZ1U?oc=5\" target=\"_blank\">「EV補助金の次は増税か」年1万7000円を基準に新課税！ ネットで噴き出す不満、排気量基準の自動車税はどう変わる？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-        "site_name": "Yahoo!ニュース",
-        "primary_category": "Policy",
-        "reason": "EV増税の検討に関する社会的な反応として重要。",
-        "score": 75,
         "is_highly_important": true
     },
     {
@@ -66,8 +66,8 @@
         "published": "Thu, 03 Dec 2026 06:09:17 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1rR1hKZ0NUaFI1OUFmd01oM2VJd3FfbDdxandhM0dQU2tzdVNENjBQb3g5U0FXaUdpSXFBRmhvSUgwTDNtQThNOXZGaUhjQS1yVEJqcExvbmtvN1hnQ0E0NThwZFFpT0dERjNVaGZ5VG9CTFdiV19Pd0JzRDZmakE?oc=5\" target=\"_blank\">現代自の韓国ＥＶ工場完成、年最大20万台生産能力 ＡＩも活用（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
         "site_name": "Yahoo!ニュース",
-        "primary_category": "Strategic",
-        "reason": "韓国への新工場建設は供給網に関わる重要事項。",
+        "primary_category": "Strategy",
+        "reason": "主要メーカーの生産体制刷新は重要性が高い。",
         "score": 80,
         "is_highly_important": true
     },
@@ -78,22 +78,10 @@
         "published": "Thu, 03 Dec 2026 05:01:06 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE51UFFObU0tTEZZZ2NuZk10Z1dQdmVpODFnZTB0d0dybHdkdEhMSml0U255T3hCZEQwTUI5bXhBWmo2UGRiNEx2TmVpVQ?oc=5\" target=\"_blank\">電池廃棄量、20年で倍増 EV拡大、国連がリサイクル訴え</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
         "site_name": "47NEWS",
-        "primary_category": "Sustainability",
-        "reason": "電池リサイクルの国際的課題はサプライチェーン戦略に直結。",
+        "primary_category": "Environment",
+        "reason": "リサイクル課題の提示はEV産業の長期持続可能性に関わる。",
         "score": 70,
         "is_highly_important": false
-    },
-    {
-        "id": 835944,
-        "title": "ビンファスト最終赤字3500億円 1〜9月、EV事業拡大は継続 - 日本経済新聞",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoaW9LUDRGNU9QTm9Rc1ZoRFU5VmpGR1VuVGc3UUhvMGk3dlhNa3pYV1lsdjRHbGVkVGVLZzF6ZHNycDZJcnNrdzJDSHdGZ1VDUWxpVUJfZW41cWREcms0bDIwZ0MzU0ttT1Fidg?oc=5",
-        "published": "Thu, 03 Dec 2026 06:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBoaW9LUDRGNU9QTm9Rc1ZoRFU5VmpGR1VuVGc3UUhvMGk3dlhNa3pYV1lsdjRHbGVkVGVLZzF6ZHNycDZJcnNrdzJDSHdGZ1VDUWxpVUJfZW41cWREcms0bDIwZ0MzU0ttT1Fidg?oc=5\" target=\"_blank\">ビンファスト最終赤字3500億円 1〜9月、EV事業拡大は継続</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-        "site_name": "日本経済新聞",
-        "primary_category": "Performance",
-        "reason": "財務赤字と拡大路線は当該企業の安定性に直結するため重要。",
-        "score": 70,
-        "is_highly_important": true
     },
     {
         "id": 954899,
@@ -103,19 +91,7 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE92YkU4dFNMNVlfVTR3NkM0SVQ1YmItV01MUTRsclU5UXFVbFJkdDRwcm9ROUh3N1NUOFF4NmFzbTdmMFFrSzhFMG0wenNnOE9BNFpmaHRVTncwUWgyQXFYdDQwLUZPSDIzUk9UdVdJTUZWUi05?oc=5\" target=\"_blank\">EU新車市場でEVがガソリン車を初逆転…シェア23%対22%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
         "site_name": "BigGo ファイナンス",
         "primary_category": "Market",
-        "reason": "市場シェア逆転の統計はトレンド把握として重要。",
-        "score": 85,
-        "is_highly_important": true
-    },
-    {
-        "id": 936576,
-        "title": "ホンダＥＶ、インド市場開拓へ 国内は来年発売 - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lXzFKU3JVRHNDYkgtUG5FcS12ZnNlYjg0dDJBWHpFRkhZUklXUU5ZMmNPZ3J2SW5kRXUxSkYtNzNkSk1Pay14MFNIUTdMcDc0djV5U1ZaOW4wNTVG?oc=5",
-        "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lXzFKU3JVRHNDYkgtUG5FcS12ZnNlYjg0dDJBWHpFRkhZUklXUU5ZMmNPZ3J2SW5kRXUxSkYtNzNkSk1Pay14MFNIUTdMcDc0djV5U1ZaOW4wNTVG?oc=5\" target=\"_blank\">ホンダＥＶ、インド市場開拓へ 国内は来年発売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-        "site_name": "朝日新聞",
-        "primary_category": "Strategy",
-        "reason": "ホンダのインド軸足はEV戦略の大きな転換点。",
+        "reason": "市場シェアの逆転は統計的に重要。",
         "score": 75,
         "is_highly_important": true
     },
@@ -127,8 +103,8 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRSXBYT01JckZ2NTBoemktT1JPMjhOX2JocUZTQ3VMVGlyWGp3MElJTWRsdHI4SUlmVjlFT1FZdDRJNThsTG1uWEhKUjNNRTJMdHFJVlUzRlBOLVN0b2h6RU9CNy0?oc=5\" target=\"_blank\">【写真・画像】【欧州ＥＶ優遇政策】中国猛攻、強まる産業保護 日本製除外に補助金の影 | | プライムニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">佐賀新聞</font>",
         "site_name": "佐賀新聞",
         "primary_category": "Policy",
-        "reason": "地政学的なEV保護政策と日本製排除は重要。",
-        "score": 90,
+        "reason": "欧州の対中関税等の政策は極めて重要。",
+        "score": 85,
         "is_highly_important": true
     },
     {
@@ -138,9 +114,9 @@
         "published": "Wed, 02 Dec 2026 23:30:29 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9yd2d4Yk85aWRDSlZNcHVxZWkxdGlHOHRMbTV6cndhbTNnS0RiTGxsUF9yWWg0U2tLbDBEZDhJZHh1WjEwTzZXc2VvMGNqVUI0VFNmYzFPLTVraEtPRUN1VFJkR19jTkZvUjFHc2t2MnlBY0kzTjM3RG51SDVJbHc?oc=5\" target=\"_blank\">ホンダ、インド生産ＥＶを日本や欧州に輸出へ＝現地法人トップ（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
         "site_name": "Yahoo!ニュース",
-        "primary_category": "Strategic",
-        "reason": "生産拠点の移転と輸出戦略の変更。",
-        "score": 80,
+        "primary_category": "Strategy",
+        "reason": "輸出戦略の変更はメーカーにとって重大。",
+        "score": 75,
         "is_highly_important": true
     },
     {
@@ -151,21 +127,9 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84SnpQdWVZRUFiVHdER1c1X2t5SWJrWU5EOHY5REkybGFFZG1QYVg1X2dwSE1lM1I0cUZpWXBIWXBxOUF2OG1Wd25xX1Bxb1dhNTF2dXZORmxJNTdVdUV3Z0FHSWJyUUU?oc=5\" target=\"_blank\">社説：欧州ＥＶ優遇策 日本車排除の見直しを求める</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
         "site_name": "読売新聞",
         "primary_category": "Policy",
-        "reason": "欧州の政策に関する日本自動車業界の論調として重要。",
-        "score": 85,
-        "is_highly_important": true
-    },
-    {
-        "id": 922065,
-        "title": "（けいざい＋）鴻海ＥＶ「黒衣」の実像：上 お客様は自動車メーカー - 朝日新聞",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQTc0Q2ZXeTdiaDdTdWxtaHVyMmxUYmVfQ1lHOFQ2UGRaQTVzSzFvZmUzNTA2ZWctX3B1UjA4VVlQc2JhWGN3RnQyWXlxZGFCcURwSFVNXzFhYW84?oc=5",
-        "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yQTc0Q2ZXeTdiaDdTdWxtaHVyMmxUYmVfQ1lHOFQ2UGRaQTVzSzFvZmUzNTA2ZWctX3B1UjA4VVlQc2JhWGN3RnQyWXlxZGFCcURwSFVNXzFhYW84?oc=5\" target=\"_blank\">（けいざい＋）鴻海ＥＶ「黒衣」の実像：上 お客様は自動車メーカー</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-        "site_name": "朝日新聞",
-        "primary_category": "Strategy",
-        "reason": "EMSモデルの受託製造の構造分析として非常に重要。",
+        "reason": "業界紙の社説であり、提言として重要。",
         "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
     },
     {
         "id": 797046,
@@ -174,10 +138,10 @@
         "published": "Thu, 03 Dec 2026 01:26:41 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9KbFdSVlo4THFaaVluOWEyOXNnbVJMQU1GS3FHNWwwcjVsbWktYi1TMGZsOHRsdWozcDhSLVE2N3BONXAwc04zeGpieG9ZNnEtbjZHakR0V2Q3R0g5QXhyQ3RTWlltNjlacXVBNjRVV1JINkR1N3NOc0pucXVhZXM?oc=5\" target=\"_blank\">テスラの中国製ＥＶ販売、11月は前年比1.1％減 連続増途切れる（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
         "site_name": "Yahoo!ニュース",
-        "primary_category": "Performance",
-        "reason": "テスラの月次販売動向は市場の先行指標。",
-        "score": 75,
-        "is_highly_important": true
+        "primary_category": "Market",
+        "reason": "テスラの販売減は重要指標。",
+        "score": 70,
+        "is_highly_important": false
     },
     {
         "id": 997497,
@@ -187,20 +151,8 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE93RWpveFQ0MFh0eEdjckFTS0xZM3NmNkcxV3NITmdpMm01VGlVd0R6WFcyZ1ZISDdOcmkxRHl2dW1nVWw3dzFlSWFUNERZS1hkdEF0TGtXaUNvOHVBdzhxUlJrR3NjMmxwZWRNVWhyNA?oc=5\" target=\"_blank\">ＥＶ優遇、ＥＵで協議へ 日本懸念受けドイツ首相</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
         "site_name": "山陽新聞",
         "primary_category": "Policy",
-        "reason": "外交交渉に関わるEV優遇問題のため重要。",
+        "reason": "国際的な通商協議に関わる重要案件。",
         "score": 85,
-        "is_highly_important": true
-    },
-    {
-        "id": 243270,
-        "title": "インドにEV投入 ホンダ、来年度国内にも - 日刊工業新聞",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80UkkzWWRuVkswYU9LTXlsOG1UQXlnVWw1NUk5SGdzeEtOcjRPMXFtMTZVWFVTWm5SZEdqTVhXSzRYUHktaGY2SzBodzdCTzBRQXBwZVhuLVo?oc=5",
-        "published": "Wed, 02 Dec 2026 20:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE80UkkzWWRuVkswYU9LTXlsOG1UQXlnVWw1NUk5SGdzeEtOcjRPMXFtMTZVWFVTWm5SZEdqTVhXSzRYUHktaGY2SzBodzdCTzBRQXBwZVhuLVo?oc=5\" target=\"_blank\">インドにEV投入 ホンダ、来年度国内にも</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊工業新聞</font>",
-        "site_name": "日刊工業新聞",
-        "primary_category": "Strategy",
-        "reason": "ホンダの地域別EV生産計画のアップデート。",
-        "score": 75,
         "is_highly_important": true
     },
     {
@@ -211,21 +163,9 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5uekE4TnV1ME5hYTdkSnc5bnVDOVY4NHVKa0hpR0dlR1MyWDdvWTlDSWhyTFRyeEQzaFNjNUlRZXV0aF83d1BjYzVJODdVdzI3NjhvVEdvRUdJeHlmTTlXNm0yeTNhZ0pETmZCcHBpR0NqbmFYbFVr?oc=5\" target=\"_blank\">ホンダ、米国計画断念しEV成長でインド注力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
         "site_name": "TradingView",
         "primary_category": "Strategy",
-        "reason": "米計画の断念とインド集中は経営資源配分として重要。",
+        "reason": "戦略の大きな転換は重要。",
         "score": 80,
         "is_highly_important": true
-    },
-    {
-        "id": 827729,
-        "title": "英国の自動車メーカー、EV義務達成に向け順調―テスラが最大の余剰 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tbkRVbkxCZEpSRHdmU2w0aHVENlZxLVpRYUJsOFhZalpNRzZXSWVyTzNWRnkyQ1pOS25YSnRBZ05lSWtMOTNubXR1Z0p0OVFQSzhITzhTZHpJTDdIR0ZyN19qYmw0dVV6VjdWT2pIM0xQN2R0Z1JR?oc=5",
-        "published": "Thu, 03 Dec 2026 07:10:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1tbkRVbkxCZEpSRHdmU2w0aHVENlZxLVpRYUJsOFhZalpNRzZXSWVyTzNWRnkyQ1pOS25YSnRBZ05lSWtMOTNubXR1Z0p0OVFQSzhITzhTZHpJTDdIR0ZyN19qYmw0dVV6VjdWT2pIM0xQN2R0Z1JR?oc=5\" target=\"_blank\">英国の自動車メーカー、EV義務達成に向け順調―テスラが最大の余剰</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</font>",
-        "site_name": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-        "primary_category": "Market",
-        "reason": "英市場の規制遵守状況を示すデータとして重要。",
-        "score": 70,
-        "is_highly_important": false
     },
     {
         "id": 205844,
@@ -234,33 +174,9 @@
         "published": "Wed, 02 Dec 2026 20:00:00 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5xdkFGNldrMFVIRXpxUjg4eDdneV90cHF2MWh5UHRkTkZJS2ZmS2IybHJRS1Vpd184YUgxaDdzZFJHZ1cyeF9jTXhJYkE4bTRYa1hkZThtQnRLbWNLaVRhNzFpRXZIUXo2ZVdrdw?oc=5\" target=\"_blank\">ホンダ、インド生産のEV「アルファ」発売 LFP電池はCATLのインドネシア産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経クロステック</font>",
         "site_name": "日経クロステック",
-        "primary_category": "Strategy",
-        "reason": "サプライチェーンのグローバル調達に関する重要な詳細情報。",
+        "primary_category": "Supply Chain",
+        "reason": "電池サプライチェーンの多角化。",
         "score": 75,
-        "is_highly_important": true
-    },
-    {
-        "id": 249935,
-        "title": "【独自】万博のＥＶバス補助金、返還半分 - 福井新聞社",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yX01IaWstWklaNnQxbEpCVEs2ZWdQbFlDbGNvLWhZMDlJQjZRZnJJNXV0RjNoLXJSczROd3B3WndhaTRoS25HZ2c4T2gxOURpcDZ1UXFfNER5N3dzY2c0dkJ5eHBfLUtKOFFXMg?oc=5",
-        "published": "Thu, 03 Dec 2026 07:44:30 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE0yX01IaWstWklaNnQxbEpCVEs2ZWdQbFlDbGNvLWhZMDlJQjZRZnJJNXV0RjNoLXJSczROd3B3WndhaTRoS25HZ2c4T2gxOURpcDZ1UXFfNER5N3dzY2c0dkJ5eHBfLUtKOFFXMg?oc=5\" target=\"_blank\">【独自】万博のＥＶバス補助金、返還半分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">福井新聞社</font>",
-        "site_name": "福井新聞社",
-        "primary_category": "Policy",
-        "reason": "公的補助金の返還問題は行政と業界の関わりとして重要。",
-        "score": 70,
-        "is_highly_important": true
-    },
-    {
-        "id": 69722,
-        "title": "BYD、11月販売が50万台の大台回復 EVは36％増、PHEVは28％減 - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2t4UllhVm9vY3hlZUVkZnI4X0h3NVJ5OWNzLXY2MmZSSVdKWHJtdmZfbUFXa29BVjJJVDdEMXIzMHkyQmx4bWNpVVN0TWtFbE5kMU1KQjg3QXFZMFY3Z0Z1dE5Qc3g3QjNqek9oM3FaWlV5aGVPNGxoS2FyWk1uSDR1QUJKQV9TTUc1LTl3?oc=5",
-        "published": "Thu, 03 Dec 2026 01:01:04 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPS2t4UllhVm9vY3hlZUVkZnI4X0h3NVJ5OWNzLXY2MmZSSVdKWHJtdmZfbUFXa29BVjJJVDdEMXIzMHkyQmx4bWNpVVN0TWtFbE5kMU1KQjg3QXFZMFY3Z0Z1dE5Qc3g3QjNqek9oM3FaWlV5aGVPNGxoS2FyWk1uSDR1QUJKQV9TTUc1LTl3?oc=5\" target=\"_blank\">BYD、11月販売が50万台の大台回復 EVは36％増、PHEVは28％減</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-        "site_name": "Yahoo!ニュース",
-        "primary_category": "Performance",
-        "reason": "BYDの販売動向はEV市場の最重要指標の一つ。",
-        "score": 85,
         "is_highly_important": true
     },
     {
@@ -270,9 +186,9 @@
         "published": "Thu, 03 Dec 2026 10:40:00 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FRWtaSThYeG5pdzdYNnJoaWNsMVZrSy1mYXdtOHFpTEN3dEs0SjRCbmlQVGJvcERJRktEZFlRdG05ZXhqTzI1YkhUM1J3UldWaG9hanpteExWWHlx?oc=5\" target=\"_blank\">ロボットがバッテリーを装着…現代自動車、３０年ぶりに韓国国内に完成車工場建設 : 経済</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ハンギョレ新聞</font>",
         "site_name": "ハンギョレ新聞",
-        "primary_category": "Strategic",
-        "reason": "韓国工場の国内回帰とロボット化は重要指標。",
-        "score": 80,
+        "primary_category": "Supply Chain",
+        "reason": "生産インフラの構築。",
+        "score": 75,
         "is_highly_important": true
     },
     {
@@ -283,19 +199,19 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVjFwSWM2RkF2SEVOV1hLUDJsSGE4SEk5dldMWTF4TXR6ZmlsS1hvQWpHZGsyeC1ob0J1bUhYYW93Z3ZiR040bzd0ZjVhUWRrbkZ3QnBoV1ZxVjZ6dXJNNHB1SUpjaXhoUGI5YzdNYjIzQXNK?oc=5\" target=\"_blank\">ホンダ、米EV計画断念後にインドへ軸足、初のインド製電動SUVを日本・欧州へ輸出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
         "site_name": "BigGo ファイナンス",
         "primary_category": "Strategy",
-        "reason": "ホンダのインド生産輸出モデルに関する重要情報。",
-        "score": 75,
-        "is_highly_important": true
+        "reason": "ホンダの地域軸足変更。",
+        "score": 70,
+        "is_highly_important": false
     },
     {
-        "id": 507547,
-        "title": "中国勢の台頭と日系メーカーのEVシフト - ps.nikkei.com",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zY0RobUFQcmJXTjlWMHFIQmQxY2lHMnhTc3F2QU5wVGZnWUYzVy1xbTJHaTJyZERfeUJ4TEZLdjBBOVM0LURuTWlNOTQ2WUZILVF3WUdmM2wyYXJwSmhTRA?oc=5",
-        "published": "Thu, 03 Dec 2026 15:11:15 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zY0RobUFQcmJXTjlWMHFIQmQxY2lHMnhTc3F2QU5wVGZnWUYzVy1xbTJHaTJyZERfeUJ4TEZLdjBBOVM0LURuTWlNOTQ2WUZILVF3WUdmM2wyYXJwSmhTRA?oc=5\" target=\"_blank\">中国勢の台頭と日系メーカーのEVシフト</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ps.nikkei.com</font>",
-        "site_name": "ps.nikkei.com",
-        "primary_category": "Strategy",
-        "reason": "日本のメーカーの今後の方向性を示す論説。",
+        "id": 672497,
+        "title": "現代エンジニア、ＥＶ充電器25万基目標 - NNAアジア",
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wS0U0VFNPWnhvWDlmRjZDaHE2cjRkM2tPRENvYnItcXVsWUJwRzZPUzVJT21ScjBiX0p2LU9GbUtDUFViNmc?oc=5",
+        "published": "Thu, 03 Dec 2026 15:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wS0U0VFNPWnhvWDlmRjZDaHE2cjRkM2tPRENvYnItcXVsWUJwRzZPUzVJT21ScjBiX0p2LU9GbUtDUFViNmc?oc=5\" target=\"_blank\">現代エンジニア、ＥＶ充電器25万基目標</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NNAアジア</font>",
+        "site_name": "NNAアジア",
+        "primary_category": "Infrastructure",
+        "reason": "充電インフラ整備の数値目標。",
         "score": 70,
         "is_highly_important": false
     },
@@ -307,8 +223,8 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE80ZkpKTXJjM19LMjNvX0dfVEZaaXdXN3hrSk5aT0x6MHhzZzhIaE1kY0NTazlURlo3MHNfc0djbUJGV04wYTNPUm9VWlR1akE4Q3FHVktJUmVWZkhNNDhxaTZmOElTczNyc3E4S091aEFteXRqNE92dDFScWYyTG8?oc=5\" target=\"_blank\">日本製鉄社長、EU法案の見直しに期待 域内産EV優遇巡り（毎日新聞）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
         "site_name": "Yahoo!ニュース",
         "primary_category": "Policy",
-        "reason": "EUの保護政策に対する産業界の懸念。外交的にも重要。",
-        "score": 85,
+        "reason": "鉄鋼業界からの政策批判。",
+        "score": 75,
         "is_highly_important": true
     },
     {
@@ -318,22 +234,10 @@
         "published": "Thu, 03 Dec 2026 20:00:00 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE42OXFZeXZnUm9CMWctZUg5Nk5QZGpwY2Q5TGxSOWxpX05XYUU3QVFsTDk5dGxSLWpqbWV1Ti1WY0NtcjVhZE4xWFhyR3BtdXNLazhpWXF0UzRVaGh3UWdWdkpPN3A4T2RmX2pIdm5ybUhqazZLME4yNVVsUHpNS1E?oc=5\" target=\"_blank\">ウーバー､現代自系のロボタクシー配車開始 提携先拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
         "site_name": "日本経済新聞",
-        "primary_category": "Strategic",
-        "reason": "現代自系のロボタクシー事業拡大。",
-        "score": 75,
-        "is_highly_important": true
-    },
-    {
-        "id": 604220,
-        "title": "現代自が30年ぶり国内新工場 - NNAアジア",
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kMGtSUXFPdW9pWkd4cjdzT2NOd294ZEVBNV9uNnZfYnVrWXVkaGllbmc3RVBLYWJHZHFvMjBvelJqWEZKc2c?oc=5",
-        "published": "Thu, 03 Dec 2026 15:00:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kMGtSUXFPdW9pWkd4cjdzT2NOd294ZEVBNV9uNnZfYnVrWXVkaGllbmc3RVBLYWJHZHFvMjBvelJqWEZKc2c?oc=5\" target=\"_blank\">現代自が30年ぶり国内新工場</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NNAアジア</font>",
-        "site_name": "NNAアジア",
-        "primary_category": "Strategic",
-        "reason": "30年ぶりの新工場稼働。",
-        "score": 75,
-        "is_highly_important": true
+        "primary_category": "Strategy",
+        "reason": "ロボタクシーの提携拡大。",
+        "score": 70,
+        "is_highly_important": false
     },
     {
         "id": 352301,
@@ -343,9 +247,21 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOY1VCY1dsZmZNeWI5R2JvTlVQN1NTRHczalhLT0dhRVIxaDBqRkQ0S1FMa0x1eVp5VXpPVDJ5cFBWR3FrWDAtVUQwRGkzVzMwR09odnkxejUtS0dqRW5uVi1FUm92R2FMejdKRG8tRi1oOTlKc1ZVQjZJS2Y0ZVItTTZVY29NOGFuSkdseWt3?oc=5\" target=\"_blank\">日産、中国製EV投入…中型セダン「プリメーラ」・SUV「アリゾン」 (ニュースイッチ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
         "site_name": "Yahoo!ニュース",
         "primary_category": "Strategy",
-        "reason": "日産の中国製モデル投入戦略。",
-        "score": 70,
+        "reason": "日産の中国製EV輸出戦略。",
+        "score": 75,
         "is_highly_important": true
+    },
+    {
+        "id": 12150,
+        "title": "サブスク使えば約190万円から!? ホンダ初のインド生産EV「アルファ」の衝撃コスパと気になる中身（WEB CARTOP） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZSlhwbjI0OEdDbTE1MVBrQkplUTJGQ3BkdURXZU9nVnZZSzNnRm4wREpWdG1JdVhnVV9fTmJFX2p0bnRTX0NiV1pIaGdDTGM0NFVGaWxNZnplajMwNGFUZzREb2ZwTlhJTGtONzI3amJGekRuQnhWRDRHN0FEcFU?oc=5",
+        "published": "Thu, 03 Dec 2026 03:00:16 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZSlhwbjI0OEdDbTE1MVBrQkplUTJGQ3BkdURXZU9nVnZZSzNnRm4wREpWdG1JdVhnVV9fTmJFX2p0bnRTX0NiV1pIaGdDTGM0NFVGaWxNZnplajMwNGFUZzREb2ZwTlhJTGtONzI3amJGekRuQnhWRDRHN0FEcFU?oc=5\" target=\"_blank\">サブスク使えば約190万円から!? ホンダ初のインド生産EV「アルファ」の衝撃コスパと気になる中身（WEB CARTOP）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Strategy",
+        "reason": "ホンダの低価格戦略。",
+        "score": 70,
+        "is_highly_important": false
     },
     {
         "id": 667566,
@@ -354,10 +270,22 @@
         "published": "Thu, 03 Dec 2026 15:31:00 GMT",
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXBadFhvTHNaY2hGWnp4d1RnUjRaNlA5LVZpSmwtQlpYdmFyaTNWY3FmeGNZRGJCbm95ZnN1ZUptOGh3OEhFeHR4UUZOWFQ2V2dvdk54NVVSYWRidkZnTTZabkk0NmhLd05CTC00QmI4cHhDNklRQ2dUNG5ocWV3bw?oc=5\" target=\"_blank\">現代自動車、30年ぶり韓国に新工場…EV拠点本格稼働</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
         "site_name": "조선일보",
-        "primary_category": "Strategic",
-        "reason": "現代自の国内EV拠点化。",
+        "primary_category": "Supply Chain",
+        "reason": "生産体制の刷新。",
         "score": 75,
         "is_highly_important": true
+    },
+    {
+        "id": 682302,
+        "title": "日産『プリメーラ』新型と電動SUV『アリゾン』、南米に2027年投入へ…中国から輸出 - kakaku.com",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZUF2WklxQzhRM3hkcDNrZFh6LS1QMjN1Y1QxcV9CS0ZQSG5YMHVGaHpaSnBSaXBoTWN1WlI4LUNZNm9ld1IwdnJIbXFHRkJWUnB5WFlnQ1hxdTVFUEdacHdWS09vT2xhbkV5NEFFOA?oc=5",
+        "published": "Thu, 03 Dec 2026 03:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8wZUF2WklxQzhRM3hkcDNrZFh6LS1QMjN1Y1QxcV9CS0ZQSG5YMHVGaHpaSnBSaXBoTWN1WlI4LUNZNm9ld1IwdnJIbXFHRkJWUnB5WFlnQ1hxdTVFUEdacHdWS09vT2xhbkV5NEFFOA?oc=5\" target=\"_blank\">日産『プリメーラ』新型と電動SUV『アリゾン』、南米に2027年投入へ…中国から輸出</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kakaku.com</font>",
+        "site_name": "kakaku.com",
+        "primary_category": "Strategy",
+        "reason": "グローバル輸出戦略。",
+        "score": 70,
+        "is_highly_important": false
     },
     {
         "id": 445060,
@@ -367,21 +295,9 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9NdFVvdmRvVkVWWFFJRFdXQmhBSXcwX0dzT3J1d2VLNVo1UkJOOGRvZE1zMWJ1Q1p1eVJz?oc=5\" target=\"_blank\">「中国勢とのコスト差は30％」 現代自動車、3年で縮小目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr Japan</font>",
         "site_name": "36Kr Japan",
         "primary_category": "Strategy",
-        "reason": "現代自動車の対中国コスト戦略。",
-        "score": 75,
-        "is_highly_important": true
-    },
-    {
-        "id": 687214,
-        "title": "GM、Chevrolet Bolt EVの生産終了を前倒し 2027年1月15日に打ち切りへ - 디지털투데이",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUFsZkRteDBSZkVyRnNaSmZ0YVlpR0xka0NpN040V19YREZnWEFxdUNzQTFfNXJYMVRKXzJnNVR3Mzd5VlVQbmlBQ3o3LURPUnJVZTVLTDV0cDhudk5JZEtZZFJucS1UQXJ6Vk1EMFB3T2ZkMkEwdS04bEFXVWxuc21zM2F5NzN0bFV2eTgxSjhWT1hRSzhUYjBJNXBLcGpLX1dfTUZYVDZKbzc2SnlURmRhS2ZPZw?oc=5",
-        "published": "Thu, 03 Dec 2026 07:30:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNcUFsZkRteDBSZkVyRnNaSmZ0YVlpR0xka0NpN040V19YREZnWEFxdUNzQTFfNXJYMVRKXzJnNVR3Mzd5VlVQbmlBQ3o3LURPUnJVZTVLTDV0cDhudk5JZEtZZFJucS1UQXJ6Vk1EMFB3T2ZkMkEwdS04bEFXVWxuc21zM2F5NzN0bFV2eTgxSjhWT1hRSzhUYjBJNXBLcGpLX1dfTUZYVDZKbzc2SnlURmRhS2ZPZw?oc=5\" target=\"_blank\">GM、Chevrolet Bolt EVの生産終了を前倒し 2027年1月15日に打ち切りへ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털투데이</font>",
-        "site_name": "디지털투데이",
-        "primary_category": "Strategy",
-        "reason": "GMのモデル終了計画。",
+        "reason": "現代自動車のコスト競争力。",
         "score": 70,
-        "is_highly_important": true
+        "is_highly_important": false
     },
     {
         "id": 321057,
@@ -391,20 +307,236 @@
         "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUM3ZzSWhUNkNwNUZfZFRpdDRpUlExY01ObEVjRVFMZFNteXM4RTJMQ1NPNEx3bUJwaTVveVFjRGhMbllpcW10TDQ0WW1JZHdfNm5yNw?oc=5\" target=\"_blank\">【日本の技術、世界の主役へ】第３回 全固体電池、量産への挑戦、トヨタと素材企業が拓く次世代ＥＶ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://kabu-ir.com/</font>",
         "site_name": "https://kabu-ir.com/",
         "primary_category": "Technology",
-        "reason": "全固体電池の量産挑戦は次世代EV競争の肝。",
+        "reason": "全固体電池の量産挑戦。",
         "score": 90,
         "is_highly_important": true
     },
     {
-        "id": 54619,
-        "title": "新型『ジープ・レネゲード』は2030年までに発売 新プラットフォームで内燃機関とEV展開 先月発表新戦略の目玉に - Yahoo!ニュース",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1cDVzWjhFODRvamxKZjBMSDNQVjRSYmc4Y3huN1Rfa3ZIaUE5aWlJc0oxbmZDcnQ2ZDFvOWR3SUJfZ1IwX0V5bGIyTHc0YTB4d0xTcU1GVFVMRmZMTFNXcjdrMDBiNnpZMEstRmU1THJpSFNST2NBM1NyTHZjRkE?oc=5",
-        "published": "Wed, 02 Dec 2026 22:25:00 GMT",
-        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFA1cDVzWjhFODRvamxKZjBMSDNQVjRSYmc4Y3huN1Rfa3ZIaUE5aWlJc0oxbmZDcnQ2ZDFvOWR3SUJfZ1IwX0V5bGIyTHc0YTB4d0xTcU1GVFVMRmZMTFNXcjdrMDBiNnpZMEstRmU1THJpSFNST2NBM1NyTHZjRkE?oc=5\" target=\"_blank\">新型『ジープ・レネゲード』は2030年までに発売 新プラットフォームで内燃機関とEV展開 先月発表新戦略の目玉に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "id": 601620,
+        "title": "自民税制調査会 EVの自動車重量税 道路負荷踏まえ税額検討急ぐ - NHKニュース",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01MmJIN3ZIclNxQ0RCbTJ1YnFSVFFtZ2JsN2lJZVEyRHNqMTZsYWxILV85elpianVuYUozMEZQdHZoRjlxdUM5NEREWC1pRTIxY3l0TG0yZlFwYnExYzJV?oc=5",
+        "published": "Fri, 04 Dec 2026 09:34:54 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE01MmJIN3ZIclNxQ0RCbTJ1YnFSVFFtZ2JsN2lJZVEyRHNqMTZsYWxILV85elpianVuYUozMEZQdHZoRjlxdUM5NEREWC1pRTIxY3l0TG0yZlFwYnExYzJV?oc=5\" target=\"_blank\">自民税制調査会 EVの自動車重量税 道路負荷踏まえ税額検討急ぐ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NHKニュース</font>",
+        "site_name": "NHKニュース",
+        "primary_category": "Policy",
+        "reason": "課税に関する政治決定。",
+        "score": 85,
+        "is_highly_important": true
+    },
+    {
+        "id": 271629,
+        "title": "【独自】2027年1月以降の新車登録で補助を検討 11月終了のEV購入補助金 額は最大130万円から最大70万円程度に減額する案を軸に調整（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVDNERDh1dlM4eVp4b2x5UVIyMzk3SVV3M0FYekxKZ2wtSXc2VjJHd3A0MnR5TVpuemVzMzNaMFBzbWRMMzhWd1lZSEJQSWFPcUlwMnh0Wk5BRjN2cFpDVFVXLW9PTExiR3M3NkQtZ3UxazNZRnN5MlFZUmhqX2c?oc=5",
+        "published": "Fri, 04 Dec 2026 03:32:37 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9NVDNERDh1dlM4eVp4b2x5UVIyMzk3SVV3M0FYekxKZ2wtSXc2VjJHd3A0MnR5TVpuemVzMzNaMFBzbWRMMzhWd1lZSEJQSWFPcUlwMnh0Wk5BRjN2cFpDVFVXLW9PTExiR3M3NkQtZ3UxazNZRnN5MlFZUmhqX2c?oc=5\" target=\"_blank\">【独自】2027年1月以降の新車登録で補助を検討 11月終了のEV購入補助金 額は最大130万円から最大70万円程度に減額する案を軸に調整（TBS NEWS DIG Powered by JNN）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Policy",
+        "reason": "補助金制度の変更。",
+        "score": 85,
+        "is_highly_important": true
+    },
+    {
+        "id": 543076,
+        "title": "BYDハンガリーEV工場、27年に稼働 年間30万台生産 - 日本経済新聞",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV3F5Qk92emdyblpGcGQ1Q1NKNXpSdG12Q2pSZ3pfUWU4LVJDbnNVMXM4d0NOS0VQYm1WS29IT2JzVG54QTFRNEdDT096YmJnbjNHUjVrNHhWT1QyVkJXTlhOOFV5Qmhpc2w4Qw?oc=5",
+        "published": "Fri, 04 Dec 2026 08:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9FV3F5Qk92emdyblpGcGQ1Q1NKNXpSdG12Q2pSZ3pfUWU4LVJDbnNVMXM4d0NOS0VQYm1WS29IT2JzVG54QTFRNEdDT096YmJnbjNHUjVrNHhWT1QyVkJXTlhOOFV5Qmhpc2w4Qw?oc=5\" target=\"_blank\">BYDハンガリーEV工場、27年に稼働 年間30万台生産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+        "site_name": "日本経済新聞",
+        "primary_category": "Supply Chain",
+        "reason": "海外生産拠点の稼働。",
+        "score": 75,
+        "is_highly_important": true
+    },
+    {
+        "id": 588349,
+        "title": "0シリーズから生き残ったホンダの新型EV「アルファ」がインドで登場 約330万円のSUVは2027年に日本発売か（ベストカーWeb） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNFRKcmU0RmxkY0RrcU1FYU1pNTBYTlQ1R1NyeUxiLTRtYnhYZzhnN0d0WWMzZjVGZm95bFowRVdPRklxRi1Kd2pGZUpReTlwS2RZdDdqVDhiWElLRXNyLWE1Ql9OaUItRjZGRkhYTFRXalZWSHFDd2xoamFlTDQ?oc=5",
+        "published": "Fri, 04 Dec 2026 08:01:04 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1UNFRKcmU0RmxkY0RrcU1FYU1pNTBYTlQ1R1NyeUxiLTRtYnhYZzhnN0d0WWMzZjVGZm95bFowRVdPRklxRi1Kd2pGZUpReTlwS2RZdDdqVDhiWElLRXNyLWE1Ql9OaUItRjZGRkhYTFRXalZWSHFDd2xoamFlTDQ?oc=5\" target=\"_blank\">0シリーズから生き残ったホンダの新型EV「アルファ」がインドで登場 約330万円のSUVは2027年に日本発売か（ベストカーWeb）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
         "site_name": "Yahoo!ニュース",
         "primary_category": "Strategy",
-        "reason": "ジープのEV展開戦略のアップデート。",
-        "score": 70,
+        "reason": "ホンダの戦略転換。",
+        "score": 75,
+        "is_highly_important": false
+    },
+    {
+        "id": 811082,
+        "title": "中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設（ロイター） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY2w5a25sS2NLWXk4eENBOUtLY2ppd2NSM3N5TlNhN1Q0YWN2bTZackxYaUZHaHRiNEhobFloU3ZiVjJIRVZzRkdhSUdmdEp2Z3lxUVJITTZqeVlaNzVSa3ZVZlV3c2VqemJ2aksxRUZ3WEQ2czdtNDl6TWRjWmc?oc=5",
+        "published": "Fri, 04 Dec 2026 05:04:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9DY2w5a25sS2NLWXk4eENBOUtLY2ppd2NSM3N5TlNhN1Q0YWN2bTZackxYaUZHaHRiNEhobFloU3ZiVjJIRVZzRkdhSUdmdEp2Z3lxUVJITTZqeVlaNzVSa3ZVZlV3c2VqemJ2aksxRUZ3WEQ2czdtNDl6TWRjWmc?oc=5\" target=\"_blank\">中国ＥＶ大手ＢＹＤ、ハンガリーへの投資拡大へ バス工場増設（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Supply Chain",
+        "reason": "海外投資の拡大。",
+        "score": 75,
         "is_highly_important": true
+    },
+    {
+        "id": 643638,
+        "title": "中国BYD、ハンガリーEV工場の稼働を27年に延期 年産30万台体制へ - 電波新聞デジタル",
+        "link": "https://news.google.com/rss/articles/CBMivARBVV95cUxQajV6VllkVTN0cHJnUGdxZExzWDVuRGg3UV9vWTJRN2xsQ1VGLUdxSmZ5YkJiaUZwZnpBMHVHNFVyTEg3b2w2bHJDTkVlNW9CclR5TVJyQUhWMXJNRktXZDRJNElYYmJKRW1RSmRTNm1GMHNzRXNNcHJObUlSOVd3eWozM3pVODhZYU1OaDRBdnlrdWJNVFMyajVTaE5mZjJrN3hMX2N3MUxJNGpuSnBiS1ZRS3piOV92R3VodTg3Wk5yMk1aY0dZaFdGOWZYZWRNUmpkV0hhQkc1ZE9JU2pNcXFrOHJwQ2czcnZ1LU5JWkF6dnQyU3JHcFhTVEJ4WjVqQTFOZXJYeHJOUkVaaGY3N2d4UjkteC0yRFdqWUZsLUVlRTZ2MDNEUnpzTUViMHNCNUhSZEtVWXktR2pXcDdlRWRNdU5sT0x0bXRXWkNFeHJOZGl0bGZDblFpam1KRVpJcDlDTWg5NVRKbV9UUEd6Q0VXUlJReS1SZllRZElBSDVnQlU3VWkyY1BLQkJkbkY2X0s3NjZKZnR2Um1KSzF6SC01TndyRDdvNjg4cGRiSXBpOTYwOVNIcV9HTTBiZmF6ZndrdzdyMk15V2R6V0pxTVc2czNRRU45ZDUwZ0xDUGxBRS1iNDBfUVUyWFpyYmo5MGlGNEM4QlpkT0xjamhJM0RoeFlRSldTcEpiOTJYSWkweDBxemFfd3gtczdWWGNqRnBrY3lxakNuOEEwSkhLSFN5SEVXcUxDNUNuTw?oc=5",
+        "published": "Fri, 04 Dec 2026 09:19:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivARBVV95cUxQajV6VllkVTN0cHJnUGdxZExzWDVuRGg3UV9vWTJRN2xsQ1VGLUdxSmZ5YkJiaUZwZnpBMHVHNFVyTEg3b2w2bHJDTkVlNW9CclR5TVJyQUhWMXJNRktXZDRJNElYYmJKRW1RSmRTNm1GMHNzRXNNcHJObUlSOVd3eWozM3pVODhZYU1OaDRBdnlrdWJNVFMyajVTaE5mZjJrN3hMX2N3MUxJNGpuSnBiS1ZRS3piOV92R3VodTg3Wk5yMk1aY0dZaFdGOWZYZWRNUmpkV0hhQkc1ZE9JU2pNcXFrOHJwQ2czcnZ1LU5JWkF6dnQyU3JHcFhTVEJ4WjVqQTFOZXJYeHJOUkVaaGY3N2d4UjkteC0yRFdqWUZsLUVlRTZ2MDNEUnpzTUViMHNCNUhSZEtVWXktR2pXcDdlRWRNdU5sT0x0bXRXWkNFeHJOZGl0bGZDblFpam1KRVpJcDlDTWg5NVRKbV9UUEd6Q0VXUlJReS1SZllRZElBSDVnQlU3VWkyY1BLQkJkbkY2X0s3NjZKZnR2Um1KSzF6SC01TndyRDdvNjg4cGRiSXBpOTYwOVNIcV9HTTBiZmF6ZndrdzdyMk15V2R6V0pxTVc2czNRRU45ZDUwZ0xDUGxBRS1iNDBfUVUyWFpyYmo5MGlGNEM4QlpkT0xjamhJM0RoeFlRSldTcEpiOTJYSWkweDBxemFfd3gtczdWWGNqRnBrY3lxakNuOEEwSkhLSFN5SEVXcUxDNUNuTw?oc=5\" target=\"_blank\">中国BYD、ハンガリーEV工場の稼働を27年に延期 年産30万台体制へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波新聞デジタル</font>",
+        "site_name": "電波新聞デジタル",
+        "primary_category": "Supply Chain",
+        "reason": "稼働延期の戦略判断。",
+        "score": 70,
+        "is_highly_important": false
+    },
+    {
+        "id": 465293,
+        "title": "EV全振りから現実路線へ、ホンダはHV「アヴァンシア」で再起を図る（マイナビニュース） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNWVBVHdjSE9zVTJaQ052UnlwbUE2WnMzbDlycmRCZnJ3Tmk2Z1FlVHFHSjd1TUJSTXFWUEYzcmI1cnl4YzhoQzl2OU5tYjFTN2YtRWhYWFozQWd5OG54X01acVlVNHJBcEdfbG53S2dsY01GTWcwdTk2Tk8td0U?oc=5",
+        "published": "Fri, 04 Dec 2026 03:11:11 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAxNWVBVHdjSE9zVTJaQ052UnlwbUE2WnMzbDlycmRCZnJ3Tmk2Z1FlVHFHSjd1TUJSTXFWUEYzcmI1cnl4YzhoQzl2OU5tYjFTN2YtRWhYWFozQWd5OG54X01acVlVNHJBcEdfbG53S2dsY01GTWcwdTk2Tk8td0U?oc=5\" target=\"_blank\">EV全振りから現実路線へ、ホンダはHV「アヴァンシア」で再起を図る（マイナビニュース）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Strategy",
+        "reason": "メーカーのEV戦略方針の転換。",
+        "score": 75,
+        "is_highly_important": true
+    },
+    {
+        "id": 794872,
+        "title": "ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか（Merkmal） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3bHNqVWtGUDRud0pCcVVKSXhFMXFrT2VHZndWTk1rTFJTQksyV0FBUmgtbXQ1azVHTV9XTkppUC03bXlTUGhzdl9NYUhLTmE2NVRHR2FhT2xaZXY4UFpqcVo5Q3RwS2llNjBDa2FxNi1QMjU1dnNNOGhfYWFCcUE?oc=5",
+        "published": "Thu, 03 Dec 2026 21:21:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB3bHNqVWtGUDRud0pCcVVKSXhFMXFrT2VHZndWTk1rTFJTQksyV0FBUmgtbXQ1azVHTV9XTkppUC03bXlTUGhzdl9NYUhLTmE2NVRHR2FhT2xaZXY4UFpqcVo5Q3RwS2llNjBDa2FxNi1QMjU1dnNNOGhfYWFCcUE?oc=5\" target=\"_blank\">ホンダ「全車EV」事実上撤回 中国生産6割減の正念場、HV15車種と北米投資で世界市場に逆襲できるか（Merkmal）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Strategy",
+        "reason": "EV戦略の実質的な撤回・修正。",
+        "score": 85,
+        "is_highly_important": true
+    },
+    {
+        "id": 707795,
+        "title": "世界初、窒化ガリウムを用いたEVの走行実験に成功 名古屋大学・天野浩特別教授らの研究グループ - 中日新聞Web",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtdzcxNnpDam80aTZuTEJRZlctNTFycmJXdTZ3bXhTZjJGa19IRVRZSlFwNWhUYlRTTW01REhZRUJDdlUtaTlFazd1XzFZRUdhaU5wcw?oc=5",
+        "published": "Thu, 03 Dec 2026 21:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtdzcxNnpDam80aTZuTEJRZlctNTFycmJXdTZ3bXhTZjJGa19IRVRZSlFwNWhUYlRTTW01REhZRUJDdlUtaTlFazd1XzFZRUdhaU5wcw?oc=5\" target=\"_blank\">世界初、窒化ガリウムを用いたEVの走行実験に成功 名古屋大学・天野浩特別教授らの研究グループ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中日新聞Web</font>",
+        "site_name": "中日新聞Web",
+        "primary_category": "Technology",
+        "reason": "次世代半導体の実験成功。",
+        "score": 80,
+        "is_highly_important": true
+    },
+    {
+        "id": 992540,
+        "title": "トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxzcWdHc1NjZk5vc0ZHaXMzWnZYdWZDNG5GTmQ2Q2lCYWFFaHlfM0VZTngyY0dUaGF5RDVIaFg1QnJIM3BwQk9USU5HbnUzekFHZEZtU1ZLUy1DOHJJN2hZaW9kRzZPbGV4dlFwOTY1Ui1sdFo2UzVEVGZrTXZaaG50dFNhYWtE?oc=5",
+        "published": "Fri, 04 Dec 2026 02:04:16 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUGxzcWdHc1NjZk5vc0ZHaXMzWnZYdWZDNG5GTmQ2Q2lCYWFFaHlfM0VZTngyY0dUaGF5RDVIaFg1QnJIM3BwQk9USU5HbnUzekFHZEZtU1ZLUy1DOHJJN2hZaW9kRzZPbGV4dlFwOTY1Ui1sdFo2UzVEVGZrTXZaaG50dFNhYWtE?oc=5\" target=\"_blank\">トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+        "site_name": "山陽新聞",
+        "primary_category": "Strategy",
+        "reason": "自動運転タクシーの商業化計画。",
+        "score": 80,
+        "is_highly_important": true
+    },
+    {
+        "id": 515584,
+        "title": "EUのEV優遇策、仏独伊が対象絞り込み要求 日本製に厳しい視線 - BigGo ファイナンス",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0akxrXzF0bjRhVm85X2pNTkpORHY5OEhYN1A0RnRVeUx2SGtmUWNVYlBBdG1kYjhrdEVzcjVjZll0OXBGcUZxS19fVzRsUU91TnhONGczYTRadk9GaVkyRW94U3FVVzRxRnE4MmZEd1RNRGVo?oc=5",
+        "published": "Thu, 03 Dec 2026 21:25:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFB0akxrXzF0bjRhVm85X2pNTkpORHY5OEhYN1A0RnRVeUx2SGtmUWNVYlBBdG1kYjhrdEVzcjVjZll0OXBGcUZxS19fVzRsUU91TnhONGczYTRadk9GaVkyRW94U3FVVzRxRnE4MmZEd1RNRGVo?oc=5\" target=\"_blank\">EUのEV優遇策、仏独伊が対象絞り込み要求 日本製に厳しい視線</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+        "site_name": "BigGo ファイナンス",
+        "primary_category": "Policy",
+        "reason": "欧州の通商政策課題。",
+        "score": 80,
+        "is_highly_important": true
+    },
+    {
+        "id": 240998,
+        "title": "ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か（ロイター） - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTm4weU1qb1JYLThobWs5eEg5aHVRMzZNQ2JBbXc4aEhRTXdWSVEtMjlwLWh6aktpb1F4M2xFQzlBTUQ0b2JMajR3Q1dZWVZhM2VpaHliQll2ZWVfVTE3S1VseG1qUHBRM3I2U3ZLbmhPcVkyNGh0eGJQbHJBNVk?oc=5",
+        "published": "Thu, 03 Dec 2026 23:51:59 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBGTm4weU1qb1JYLThobWs5eEg5aHVRMzZNQ2JBbXc4aEhRTXdWSVEtMjlwLWh6aktpb1F4M2xFQzlBTUQ0b2JMajR3Q1dZWVZhM2VpaHliQll2ZWVfVTE3S1VseG1qUHBRM3I2U3ZLbmhPcVkyNGh0eGJQbHJBNVk?oc=5\" target=\"_blank\">ＥＵ各国、ＥＶ優遇案で意見相違 メード「イン」か「ウィズ」か（ロイター）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Policy",
+        "reason": "欧州の政策不一致。",
+        "score": 75,
+        "is_highly_important": true
+    },
+    {
+        "id": 135451,
+        "title": "EV電池向け「デンカブラック」製造設備、タイで完工…年産約1万1000トン - レスポンス（Response.jp）",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1heTRpZXdmdmU1TGhHSXV1UFRrRTlXTHQyMHBwT1NjVFlUYjFhMVRiUEZKTXVYMG5pUjAtY2NVTWNDLUhhX3dfbEtqbVZPSnloZlZGUFRBdHNNQVgzSmI0?oc=5",
+        "published": "Fri, 04 Dec 2026 02:15:02 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1heTRpZXdmdmU1TGhHSXV1UFRrRTlXTHQyMHBwT1NjVFlUYjFhMVRiUEZKTXVYMG5pUjAtY2NVTWNDLUhhX3dfbEtqbVZPSnloZlZGUFRBdHNNQVgzSmI0?oc=5\" target=\"_blank\">EV電池向け「デンカブラック」製造設備、タイで完工…年産約1万1000トン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+        "site_name": "レスポンス（Response.jp）",
+        "primary_category": "Supply Chain",
+        "reason": "素材サプライチェーンの増産。",
+        "score": 70,
+        "is_highly_important": false
+    },
+    {
+        "id": 442840,
+        "title": "画像 | 2188万円スタート､2027年中日本導入予定…EV専業化を決断した新生ジャガーの第1号車｢タイプ01｣に見る改革の是非 - 東洋経済オンライン",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sX0RIQlNRQ2pXNXBpSzhENkR1Y1BDNHQtZWhjZXRIc09oOFhqZTFVM1FYaEstRFVyUEh4ZUhoZTBGLXNNUG44OXdjNkl0WkFIQXlNcS1tTmpXeDRRcWkw?oc=5",
+        "published": "Fri, 04 Dec 2026 07:00:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sX0RIQlNRQ2pXNXBpSzhENkR1Y1BDNHQtZWhjZXRIc09oOFhqZTFVM1FYaEstRFVyUEh4ZUhoZTBGLXNNUG44OXdjNkl0WkFIQXlNcS1tTmpXeDRRcWkw?oc=5\" target=\"_blank\">画像 | 2188万円スタート､2027年中日本導入予定…EV専業化を決断した新生ジャガーの第1号車｢タイプ01｣に見る改革の是非</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
+        "site_name": "東洋経済オンライン",
+        "primary_category": "Strategy",
+        "reason": "高級車のEV専業化戦略。",
+        "score": 70,
+        "is_highly_important": false
+    },
+    {
+        "id": 53116,
+        "title": "欧州産優遇策、ＥＶなどの７割が対象外か - Economic Media Bulletin Limited (EMB)",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTEhvbEt6Wm9zMVVNaExycVlsZkl4Tlc3X1pDVGxScmNvM01xZDJUbGtwREU4WFFfQlZodDNOZ2V1QWRrTnBJLTdQV2JWbW5feTctMW1pSXR6djA?oc=5",
+        "published": "Fri, 04 Dec 2026 00:04:26 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTEhvbEt6Wm9zMVVNaExycVlsZkl4Tlc3X1pDVGxScmNvM01xZDJUbGtwREU4WFFfQlZodDNOZ2V1QWRrTnBJLTdQV2JWbW5feTctMW1pSXR6djA?oc=5\" target=\"_blank\">欧州産優遇策、ＥＶなどの７割が対象外か</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Economic Media Bulletin Limited (EMB)</font>",
+        "site_name": "Economic Media Bulletin Limited (EMB)",
+        "primary_category": "Policy",
+        "reason": "政策の影響分析。",
+        "score": 75,
+        "is_highly_important": true
+    },
+    {
+        "id": 512148,
+        "title": "欧州ＥＶ優遇、加盟国二分 - OANDA証券",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LbkVLTlpsWDZlU0ZvbTV2bkYyLVluUEthZG1mcmo5VjhhZXN5aEowUVR4d3R5eHdpMm13SVhhdFp3eENmNUxzOUloR1lqamx5US11S3pzWTB4YTBzTnF5M3NEUEhEUzBNUElsTmprQ3VzOVdCSEE?oc=5",
+        "published": "Thu, 03 Dec 2026 20:59:55 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9LbkVLTlpsWDZlU0ZvbTV2bkYyLVluUEthZG1mcmo5VjhhZXN5aEowUVR4d3R5eHdpMm13SVhhdFp3eENmNUxzOUloR1lqamx5US11S3pzWTB4YTBzTnF5M3NEUEhEUzBNUElsTmprQ3VzOVdCSEE?oc=5\" target=\"_blank\">欧州ＥＶ優遇、加盟国二分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">OANDA証券</font>",
+        "site_name": "OANDA証券",
+        "primary_category": "Policy",
+        "reason": "国際政治動向。",
+        "score": 70,
+        "is_highly_important": false
+    },
+    {
+        "id": 68079,
+        "title": "欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく (共同通信) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUc0UDFIVGxrQ0pIS1lGbkZGTnpuekMxdUxtWkEycUlOcEw2aW95bWMtXzhCNUp3MW5tWGNkeDFMWUVfWHZ1V0x3c1I3bS0tS1ZXRnh3SGtkcE5EaTY2SzdVYVhtSkl0UURHZG55cHlMb2R0cmN3VlBNVlViT2JhXzFkODAxdmZOX1ExQ3hn?oc=5",
+        "published": "Thu, 03 Dec 2026 20:59:53 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUc0UDFIVGxrQ0pIS1lGbkZGTnpuekMxdUxtWkEycUlOcEw2aW95bWMtXzhCNUp3MW5tWGNkeDFMWUVfWHZ1V0x3c1I3bS0tS1ZXRnh3SGtkcE5EaTY2SzdVYVhtSkl0UURHZG55cHlMb2R0cmN3VlBNVlViT2JhXzFkODAxdmZOX1ExQ3hn?oc=5\" target=\"_blank\">欧州EV優遇、加盟国二分 仏独伊は日本製に厳しく (共同通信)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Policy",
+        "reason": "国際政治の不一致。",
+        "score": 80,
+        "is_highly_important": true
+    },
+    {
+        "id": 621740,
+        "title": "航続距離502kmのEV「アルファ」、ホンダが来年度国内投入…インドで世界初公開 (ニュースイッチ) - Yahoo!ニュース",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHZfbzVvamhVWWQwY1VYWnNXdlNoSFlSSHg5V1FlYVZqb2s0Tlk0SUhrdGVoWXVETUZlcnZ4QWxyOGNZUnExQkd4M2U4NllYOExfb2hYME52Y2JJNmpDUFBvZThrZGFSalEzdjVzOEFWMG14bW9CVUZiRFUyWXN6UzVJaEt6MXhsYlh5SkRR?oc=5",
+        "published": "Fri, 04 Dec 2026 00:10:00 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQOHZfbzVvamhVWWQwY1VYWnNXdlNoSFlSSHg5V1FlYVZqb2s0Tlk0SUhrdGVoWXVETUZlcnZ4QWxyOGNZUnExQkd4M2U4NllYOExfb2hYME52Y2JJNmpDUFBvZThrZGFSalEzdjVzOEFWMG14bW9CVUZiRFUyWXN6UzVJaEt6MXhsYlh5SkRR?oc=5\" target=\"_blank\">航続距離502kmのEV「アルファ」、ホンダが来年度国内投入…インドで世界初公開 (ニュースイッチ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+        "site_name": "Yahoo!ニュース",
+        "primary_category": "Strategy",
+        "reason": "ホンダのグローバルモデル。",
+        "score": 70,
+        "is_highly_important": false
+    },
+    {
+        "id": 82066,
+        "title": "米テスラ、ＥＶトラック生産縮小 来年半ばに - 山陽新聞",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ySGZzYUR1SjRnOHNxMTdVMjVRaVJ5dFdwaGVkb1A5MDVUUFBvNDNVQlhjZUp0ak9tWkEtYm5qTENTZklxSGZqWFcxVWVRV0pqS18zaHFtMDNqcnpHV0dLMUdhZw?oc=5",
+        "published": "Thu, 03 Dec 2026 16:24:42 GMT",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ySGZzYUR1SjRnOHNxMTdVMjVRaVJ5dFdwaGVkb1A5MDVUUFBvNDNVQlhjZUp0ak9tWkEtYm5qTENTZklxSGZqWFcxVWVRV0pqS18zaHFtMDNqcnpHV0dLMUdhZw?oc=5\" target=\"_blank\">米テスラ、ＥＶトラック生産縮小 来年半ばに</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+        "site_name": "山陽新聞",
+        "primary_category": "Strategy",
+        "reason": "生産縮小の意思決定。",
+        "score": 70,
+        "is_highly_important": false
     }
 ]
