@@ -1,0 +1,61 @@
+[
+    {
+        "topic_name": "EUのEV優遇策における日本製EV除外案",
+        "article_ids": [
+            944259,
+            144715,
+            481044,
+            2708
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "ホンダの次期社長への四竈氏起用",
+        "article_ids": [
+            625835,
+            79672,
+            581110,
+            409116
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "中国車メーカーの海外展開とシェア拡大",
+        "article_ids": [
+            359913,
+            312190,
+            38529,
+            573158,
+            816063,
+            517306
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "日本自動車メーカーの中国事業の低迷",
+        "article_ids": [
+            990847,
+            493686
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "自動車産業の拠点再編と工場撤退",
+        "article_ids": [
+            835495,
+            66632
+        ],
+        "is_grouped": false
+    },
+    {
+        "topic_name": "その他",
+        "article_ids": [
+            833512,
+            537657,
+            811967,
+            917464,
+            858924
+        ],
+        "is_grouped": false
+    }
+]
