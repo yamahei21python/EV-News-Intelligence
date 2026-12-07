@@ -1,253 +1,80 @@
 [
     {
-        "topic_name": "EUのEV優遇策における日本製EV除外案",
+        "topic_name": "EUの日本製EV優遇対象外措置",
         "article_ids": [
-            944259,
-            144715,
-            481044,
-            2708
+            473774,
+            399922,
+            513319,
+            817450
         ],
         "articles": [
             {
-                "id": 944259,
-                "title": "EU加盟国、日本製除外でとりまとめへ EV優遇法案で仏が強硬姿勢 - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QT3pobHFoV0RsQk1WbW5qQnIzRUh4NFVUY3AwcTdoTUVHamRKUTBiUUIyc3EtLTkzV05LdmJMUi1Pd2hmQ0htRkRXQzdlT3lsRXhlMTBaM3dJRXphVHBhN1UwdXhYZEZMckZrSQ?oc=5",
-                "published": "Sat, 05 Dec 2026 17:11:50 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9QT3pobHFoV0RsQk1WbW5qQnIzRUh4NFVUY3AwcTdoTUVHamRKUTBiUUIyc3EtLTkzV05LdmJMUi1Pd2hmQ0htRkRXQzdlT3lsRXhlMTBaM3dJRXphVHBhN1UwdXhYZEZMckZrSQ?oc=5\" target=\"_blank\">EU加盟国、日本製除外でとりまとめへ EV優遇法案で仏が強硬姿勢</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
+                "id": 473774,
+                "title": "欧州ＥＶ優遇で二分、仏独伊は日本製に厳しく - NNAアジア",
+                "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE10VG1lMzNHWDR6WW8wNHpyMXQ1cWZ6bFBNWUNUWE9zUWtqUTRkdWtEeW1qcTg4dVQ2eTZ2Tl9xOUllM1RHWnc?oc=5",
+                "published": "Sun, 06 Dec 2026 15:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE10VG1lMzNHWDR6WW8wNHpyMXQ1cWZ6bFBNWUNUWE9zUWtqUTRkdWtEeW1qcTg4dVQ2eTZ2Tl9xOUllM1RHWnc?oc=5\" target=\"_blank\">欧州ＥＶ優遇で二分、仏独伊は日本製に厳しく</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NNAアジア</font>",
+                "site_name": "NNAアジア",
                 "primary_category": "Policy",
-                "reason": "EUのEV優遇策における日本車除外方針は通商・市場競争上の重要事項。",
+                "reason": "欧州の対日EV関税リスクを示す重要情報",
                 "score": 90,
                 "is_highly_important": true
             },
             {
-                "id": 144715,
-                "title": "ＥＵ、日本製ＥＶは対象外を維持 - 沖縄タイムス社",
-                "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ydUM3VkRFdWgyN09wSGpycG9tRW1tTGQ3S0ZwZXRPbFlBYWVzX0hzMWp0aWtZVVdZZ3BaZVlzQm8ybkZHSGJtMElmeW9QQk5aTERyeWtIWnFwd1BqcGc?oc=5",
-                "published": "Sat, 05 Dec 2026 16:31:27 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ydUM3VkRFdWgyN09wSGpycG9tRW1tTGQ3S0ZwZXRPbFlBYWVzX0hzMWp0aWtZVVdZZ3BaZVlzQm8ybkZHSGJtMElmeW9QQk5aTERyeWtIWnFwd1BqcGc?oc=5\" target=\"_blank\">ＥＵ、日本製ＥＶは対象外を維持</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">沖縄タイムス社</font>",
-                "site_name": "沖縄タイムス社",
+                "id": 399922,
+                "title": "日本製ＥＶは「対象外」維持 ＥＵ優遇策、議長国修正案 - 岩手日報",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5LVVVVTZWVlhoM0NpaDhKMG1IenVLZ2ZGZnFycDI2UDVWUDJWWVN5Q09QZHFOQ0NHdmd4elQzTlRpUGhRVmhaQTBWOGxRbjRZclJ4aTUtVnlaYWFwUmlQU0ZJM2tQU3FpVGFmM3ZsMldadjdZ?oc=5",
+                "published": "Sun, 06 Dec 2026 10:23:14 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFA5LVVVVTZWVlhoM0NpaDhKMG1IenVLZ2ZGZnFycDI2UDVWUDJWWVN5Q09QZHFOQ0NHdmd4elQzTlRpUGhRVmhaQTBWOGxRbjRZclJ4aTUtVnlaYWFwUmlQU0ZJM2tQU3FpVGFmM3ZsMldadjdZ?oc=5\" target=\"_blank\">日本製ＥＶは「対象外」維持 ＥＵ優遇策、議長国修正案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">岩手日報</font>",
+                "site_name": "岩手日報",
                 "primary_category": "Policy",
-                "reason": "EUによる日本製EV除外の継続に関する重要な経済ニュース。",
+                "reason": "EUの対日政策に関わる重要ニュース",
                 "score": 85,
                 "is_highly_important": true
             },
             {
-                "id": 481044,
-                "title": "欧州産優遇策、ＥＶなどの７割が対象外か - Economic Media Bulletin Limited (EMB)",
-                "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lcmx2RVkyS1kwekFhZnlhTEtmRVc1U2VJQWx2c3FYV2I3R1drZTF4aDdvcWJGVU5iYmpnOE5laFdqb1Exbm0zX2l3ZUkwTmc?oc=5",
-                "published": "Sat, 05 Dec 2026 04:40:30 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lcmx2RVkyS1kwekFhZnlhTEtmRVc1U2VJQWx2c3FYV2I3R1drZTF4aDdvcWJGVU5iYmpnOE5laFdqb1Exbm0zX2l3ZUkwTmc?oc=5\" target=\"_blank\">欧州産優遇策、ＥＶなどの７割が対象外か</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Economic Media Bulletin Limited (EMB)</font>",
-                "site_name": "Economic Media Bulletin Limited (EMB)",
+                "id": 513319,
+                "title": "日本製ＥＶは「対象外」維持 - 下野新聞社",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwV1lrcWFzQkx1dGtadXV4T3BabzE4aXNKSTVvOTVXRzhhQWNuYjdSTXNlNUY1U3FLTUlSYXViZ2tRa2FoYlhlTGtmS1B4OU1IWktkVEtINTM1OTg?oc=5",
+                "published": "Sat, 05 Dec 2026 20:14:11 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwV1lrcWFzQkx1dGtadXV4T3BabzE4aXNKSTVvOTVXRzhhQWNuYjdSTXNlNUY1U3FLTUlSYXViZ2tRa2FoYlhlTGtmS1B4OU1IWktkVEtINTM1OTg?oc=5\" target=\"_blank\">日本製ＥＶは「対象外」維持</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">下野新聞社</font>",
+                "site_name": "下野新聞社",
                 "primary_category": "Policy",
-                "reason": "欧州の優遇策の影響範囲に関する分析。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 2708,
-                "title": "日本製EVは「対象外」維持 EU優遇策、議長国修正案 - 西日本新聞me",
-                "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UTluZ092ZzZuOE1BSmwxa0hSMHpXSVYtZEtiQ3diUjJ0OC1HamlCb2daU1pleE9qaWR2RmtUd3pUZzJkVGVrNzVlRkxxM3BjX3pEMjdn?oc=5",
-                "published": "Sat, 05 Dec 2026 20:04:32 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE84UTluZ092ZzZuOE1BSmwxa0hSMHpXSVYtZEtiQ3diUjJ0OC1HamlCb2daU1pleE9qaWR2RmtUd3pUZzJkVGVrNzVlRkxxM3BjX3pEMjdn?oc=5\" target=\"_blank\">日本製EVは「対象外」維持 EU優遇策、議長国修正案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
-                "site_name": "西日本新聞me",
-                "primary_category": "Policy",
-                "reason": "通商政策に関する重要な進捗。",
-                "score": 85,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "EUの産業促進法案（IAA）において、日本製EVを優遇措置から除外する方針が最新案でも維持された",
-                "フランスが強硬姿勢を崩しておらず、域内生産品を優先する『メード・イン・ヨーロッパ』の保護主義的色彩が濃厚",
-                "現状のEU域内EV市場の約7割が対象外となる可能性が指摘されており、サプライチェーンの再編と地産地消の強制が加速している"
-            ],
-            "insight": "EUの今回の措置は、単なる環境政策ではなく、域内産業を守るための戦略的な経済安全保障です。フランス主導の保護主義は、EVの競争力が中国や日本勢に押される中、欧州メーカーの延命を図る苦肉の策と言えます。この『域内囲い込み』は投資の強制を意味し、日系メーカーは現地生産の再検討や生産基盤の抜本的な見直しを迫られる、極めて厳しい局面を迎えています。"
-        }
-    },
-    {
-        "topic_name": "ホンダの次期社長への四竈氏起用",
-        "article_ids": [
-            625835,
-            79672,
-            581110,
-            409116
-        ],
-        "articles": [
-            {
-                "id": 625835,
-                "title": "ホンダ次期社長に49歳・四竈取締役 三部体制6年で交代、SDV開発の旗手が経営立て直しへ - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEdXlKSXNUbWkyb0dEZUFqMDRqaWhLSTYtX0xMbVBtUzJBVkZhZldEeXRacnNGSF9OOHhoNUNNSHZzeUZNc3FGZWE4ZU8wYlh0WHI5UXBQdXVjNHluZG5aRmthdFY5ZGFUZlJXcVhlNE1fRU9o?oc=5",
-                "published": "Sat, 05 Dec 2026 03:25:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBEdXlKSXNUbWkyb0dEZUFqMDRqaWhLSTYtX0xMbVBtUzJBVkZhZldEeXRacnNGSF9OOHhoNUNNSHZzeUZNc3FGZWE4ZU8wYlh0WHI5UXBQdXVjNHluZG5aRmthdFY5ZGFUZlJXcVhlNE1fRU9o?oc=5\" target=\"_blank\">ホンダ次期社長に49歳・四竈取締役 三部体制6年で交代、SDV開発の旗手が経営立て直しへ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
-                "primary_category": "Strategic Alliance",
-                "reason": "大手メーカーの経営刷新とEV開発体制。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 79672,
-                "title": "ホンダ、49歳の技術者を社長に起用へ 米国と中国で逆方向に読み違えたEV戦略｜ZERO ─ 科学と事業のあいだ で - note",
-                "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41TVBkWG5xME9iY0RYMmhFV245enU0YlJyV2xzYXJKQkphMV9MWXJnWE5YekdFRlRJX1ZrNUJ6YXFHSjRPU1JnTU5TcDUxem5xQm5N?oc=5",
-                "published": "Sat, 05 Dec 2026 10:32:53 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE41TVBkWG5xME9iY0RYMmhFV245enU0YlJyV2xzYXJKQkphMV9MWXJnWE5YekdFRlRJX1ZrNUJ6YXFHSjRPU1JnTU5TcDUxem5xQm5N?oc=5\" target=\"_blank\">ホンダ、49歳の技術者を社長に起用へ 米国と中国で逆方向に読み違えたEV戦略｜ZERO ─ 科学と事業のあいだ で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">note</font>",
-                "site_name": "note",
-                "primary_category": "Strategic Alliance",
-                "reason": "経営体制変更に関する鋭い洞察。",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 581110,
-                "title": "ホンダ社長に四竈取締役が昇格へ 49歳、先端技術の開発をリード - 朝日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12bkFaZUVPUXF6Z085aFIzWFVFTXBNSV9rSlN5d1ZtelZITkUyaXVaMWhVa2xiNnhMUU9XTjFSd0VtVURoUl84ZGg0ZWRPTmNHYm9KQ3pIbXVHdnRHZjA1THNpSnE5UQ?oc=5",
-                "published": "Sat, 05 Dec 2026 04:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE12bkFaZUVPUXF6Z085aFIzWFVFTXBNSV9rSlN5d1ZtelZITkUyaXVaMWhVa2xiNnhMUU9XTjFSd0VtVURoUl84ZGg0ZWRPTmNHYm9KQ3pIbXVHdnRHZjA1THNpSnE5UQ?oc=5\" target=\"_blank\">ホンダ社長に四竈取締役が昇格へ 49歳、先端技術の開発をリード</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-                "site_name": "朝日新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "経営体制刷新。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 409116,
-                "title": "ホンダ社長に四竈氏昇格へ 49歳、経営立て直し 三部氏は会長で調整（時事通信） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85MWYza0N6cWVoWGVJbUJFY29WclluNHVvQ015NGtpRGRtTWk3VWpMQmRGeFR2LU5OSXdNa3c1SFk5SUJMUVhxLTNHTXA3OVM2eGJfOExmdWp0aFRXTUZodjR5cUVKWlBXbnBObm5rN2Q0bjFUaTE4NGE1aDkxbWc?oc=5",
-                "published": "Sat, 05 Dec 2026 03:12:41 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE85MWYza0N6cWVoWGVJbUJFY29WclluNHVvQ015NGtpRGRtTWk3VWpMQmRGeFR2LU5OSXdNa3c1SFk5SUJMUVhxLTNHTXA3OVM2eGJfOExmdWp0aFRXTUZodjR5cUVKWlBXbnBObm5rN2Q0bjFUaTE4NGE1aDkxbWc?oc=5\" target=\"_blank\">ホンダ社長に四竈氏昇格へ 49歳、経営立て直し 三部氏は会長で調整（時事通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Strategic Alliance",
-                "reason": "経営体制刷新。",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "49歳の若手技術者・四竈真氏の次期社長登用による急進的な経営若返りと開発体制の刷新",
-                "EV戦略の読み違えと上場来初の赤字転落という深刻な経営危機からの構造改革",
-                "SDV（ソフトウェア定義車両）領域での開発力強化と、日産との協業深化による開発効率化の断行"
-            ],
-            "insight": "四竈氏の起用は、従来の垂直統合型開発モデルの破綻を象徴する「ソフトウエアドリブンへの強制転換」の号令だ。技術系幹部へのトップ交代は、EV販売台数という数字の追随から、SDVを基軸とした開発の「トリプルハーフ（費・期間・工数半減）」実現という、生存を賭けた経営基盤の再設計を意味する。ホンダのDNAである「エンジニアリングの尊重」を、機動力と外部連携にシフトできるかが、同社がレガシーメーカーの罠から脱出できるかの試金石となる。"
-        }
-    },
-    {
-        "topic_name": "中国車メーカーの海外展開とシェア拡大",
-        "article_ids": [
-            359913,
-            312190,
-            38529,
-            573158,
-            816063,
-            517306
-        ],
-        "articles": [
-            {
-                "id": 359913,
-                "title": "“100年に一度の大変革”中国EV日本投入の最前線…分解で判明した「完全に日本を追い越しているところも」BYD軽「RACCO」の実力【報道特集】（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTXZFX1JCalNOOWFRYTV6cVlzSWQtRVJWb1pqSHg0NUhrMS1nenlieWNYYXlVQms4RXhUel9Ca09keHBtM1hEZUdoNnNHSHVNZmh4LS0xaHljb0dJQmJaNThqYmpMb2laMUR5YTcxeEF5T0N1Wkw0YkN6X2RoZGM?oc=5",
-                "published": "Fri, 04 Dec 2026 21:30:34 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTXZFX1JCalNOOWFRYTV6cVlzSWQtRVJWb1pqSHg0NUhrMS1nenlieWNYYXlVQms4RXhUel9Ca09keHBtM1hEZUdoNnNHSHVNZmh4LS0xaHljb0dJQmJaNThqYmpMb2laMUR5YTcxeEF5T0N1Wkw0YkN6X2RoZGM?oc=5\" target=\"_blank\">“100年に一度の大変革”中国EV日本投入の最前線…分解で判明した「完全に日本を追い越しているところも」BYD軽「RACCO」の実力【報道特集】（TBS NEWS DIG Powered by JNN）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Analysis",
-                "reason": "中国製EVの競争力と市場浸透に関する深い分析。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 312190,
-                "title": "中国BYD、ハンガリーEV工場の稼働を27年に延期 年産30万台体制へ - 電波新聞デジタル",
-                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wYjdBTWdiYVNwT3F2emJYbDlWMVg3UXdOeTBac0M4LWVnX2M4VG5xcFN3NU84c3lqWUhseHJPSmgtYV8xVHFteXh0Vl9RMzQzUnc?oc=5",
-                "published": "Sat, 05 Dec 2026 01:19:18 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wYjdBTWdiYVNwT3F2emJYbDlWMVg3UXdOeTBac0M4LWVnX2M4VG5xcFN3NU84c3lqWUhseHJPSmgtYV8xVHFteXh0Vl9RMzQzUnc?oc=5\" target=\"_blank\">中国BYD、ハンガリーEV工場の稼働を27年に延期 年産30万台体制へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波新聞デジタル</font>",
-                "site_name": "電波新聞デジタル",
-                "primary_category": "Strategic Alliance",
-                "reason": "大手EVメーカーの生産計画変更はサプライチェーンに影響する。",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 38529,
-                "title": "韓国市場で中国製EVが価格帯全域に浸食、韓国車シェア48.7%に急落 - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1STF9fanVYdmRiNmxIZVYtUTl0bGE3TlJNZlNvNGtUdHpUSjlGbVNIMHJ1cTZKT3ljNWNCOEFsUTZMWERWS2taNTg3aEwwLWptbVRHdmNYbEhldVZta0daM2sxYUdCWWI4R0w0a25VRTctQmVZ?oc=5",
-                "published": "Sat, 05 Dec 2026 20:55:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1STF9fanVYdmRiNmxIZVYtUTl0bGE3TlJNZlNvNGtUdHpUSjlGbVNIMHJ1cTZKT3ljNWNCOEFsUTZMWERWS2taNTg3aEwwLWptbVRHdmNYbEhldVZta0daM2sxYUdCWWI4R0w0a25VRTctQmVZ?oc=5\" target=\"_blank\">韓国市場で中国製EVが価格帯全域に浸食、韓国車シェア48.7%に急落</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
-                "primary_category": "Market Analysis",
-                "reason": "市場シェアの急変に関する重要報道。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 816063,
-                "title": "「トヨタが世界一だから大丈夫」では済まない…中国車が39か国で日本車シェアを逆転、それでも自動車産業に眠る「反撃の切り札」（Merkmal） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVdiRllWZi1RVjFYR29ZSzlrS1J2LVRxWGZJQnN2ZU9SMmZWVVJldHcxWjE1ejM0UnFrVi1mZDAtU2tzdGJsbGF6Q0RpZ2lGc1lRdXprbVI3NVExcFlxNnZvOGZjYzFSX1hNUXBKTXNxb01EOXZBczZybHRaQkRuaXQzSEt6aERO?oc=5",
-                "published": "Sun, 06 Dec 2026 01:33:34 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxONVdiRllWZi1RVjFYR29ZSzlrS1J2LVRxWGZJQnN2ZU9SMmZWVVJldHcxWjE1ejM0UnFrVi1mZDAtU2tzdGJsbGF6Q0RpZ2lGc1lRdXprbVI3NVExcFlxNnZvOGZjYzFSX1hNUXBKTXNxb01EOXZBczZybHRaQkRuaXQzSEt6aERO?oc=5\" target=\"_blank\">「トヨタが世界一だから大丈夫」では済まない…中国車が39か国で日本車シェアを逆転、それでも自動車産業に眠る「反撃の切り札」（Merkmal）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Analysis",
-                "reason": "国際競争力の低下と産業への影響分析。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 573158,
-                "title": "中国製EV、韓国市場でシェア43.5％に拡大。世界都市ランキング、東京8位・香港がアジア最高⋯【中国テック＆ビジネス最前線】 - https://connec2.jp/",
-                "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5CeDdpU3ZMbE9BN1REX29nQXJ5YTVFUTl4dVVsMHh5cjRLMzdIUUlpcmtmb2J1WnZCV2JlV3lB?oc=5",
-                "published": "Sun, 06 Dec 2026 02:00:16 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiPkFVX3lxTE5CeDdpU3ZMbE9BN1REX29nQXJ5YTVFUTl4dVVsMHh5cjRLMzdIUUlpcmtmb2J1WnZCV2JlV3lB?oc=5\" target=\"_blank\">中国製EV、韓国市場でシェア43.5％に拡大。世界都市ランキング、東京8位・香港がアジア最高⋯【中国テック＆ビジネス最前線】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://connec2.jp/</font>",
-                "site_name": "https://connec2.jp/",
-                "primary_category": "Market Analysis",
-                "reason": "市場シェア推移に関する重要データ。",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 517306,
-                "title": "中国車が39か国で日本車超え…日本の部品産業に迫る「年間3兆円」の減収危機、それでも町工場が挑む「逆襲の一手」 - merkmal-biz.jp",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFJ2WkgteXZPOHI4V1RfdFdCc1k4bnVIYzlHbUd3RjFjY3JYTEhMLVJESGZranlPSlJWZjc0QVNIX1pQR19NSFVRMTNMcERxWEoxOE1SanplQXo0YWhKNkpINlQ5Snl6aXM5Y2NGMUdYejV2SU4zblhELVJsQ3RINVlCQW1EWl9jUE9OVVpR?oc=5",
-                "published": "Sat, 05 Dec 2026 20:20:17 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxObFJ2WkgteXZPOHI4V1RfdFdCc1k4bnVIYzlHbUd3RjFjY3JYTEhMLVJESGZranlPSlJWZjc0QVNIX1pQR19NSFVRMTNMcERxWEoxOE1SanplQXo0YWhKNkpINlQ5Snl6aXM5Y2NGMUdYejV2SU4zblhELVJsQ3RINVlCQW1EWl9jUE9OVVpR?oc=5\" target=\"_blank\">中国車が39か国で日本車超え…日本の部品産業に迫る「年間3兆円」の減収危機、それでも町工場が挑む「逆襲の一手」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">merkmal-biz.jp</font>",
-                "site_name": "merkmal-biz.jp",
-                "primary_category": "Supply Chain",
-                "reason": "部品産業への甚大な経済的影響と課題。",
-                "score": 85,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "日本市場へのBYD「軽EV」投入による、軽自動車セグメントの聖域化の崩壊。",
-                "EV化による部品点数の削減とモジュール化が、既存の系列サプライヤーの収益基盤を根本から揺るがしている。",
-                "単なる低価格競争ではなく、設計・生産工程の標準化と垂直統合による、中国勢の構造的なイノベーションの進展。"
-            ],
-            "insight": "中国勢の攻勢は、価格競争を超えた「生産プロセスの再定義」に本質があります。日本メーカーが守り続けてきた「すり合わせ」の価値は、EVの構造簡素化によりコモディティ化が進み、その聖域である軽自動車市場でさえ包囲網が完成しつつあります。もはや単一企業の努力で抗える段階ではなく、産業全体が既存の系列・下請け構造からの脱却と、ソフトウェア定義型自動車への適応をいかに高速化できるか、その生存スピードが問われています。"
-        }
-    },
-    {
-        "topic_name": "日本自動車メーカーの中国事業の低迷",
-        "article_ids": [
-            990847,
-            493686
-        ],
-        "articles": [
-            {
-                "id": 990847,
-                "title": "日本車、中国での生産６割減 ２０年のピークから急低下 | | 全国のニュース - 佐賀新聞",
-                "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaSUNkQTN4Z2FFYnd1WXBIWXM0VzQ4UGxTTVQ3VGZ0WW1YVHlRZ2hzZzg1VWdaNFU5ZWxUYVI5a3ItS1k1aDVUaGJBdVl2Qk5JTTQzWVZn?oc=5",
-                "published": "Sat, 05 Dec 2026 07:16:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaSUNkQTN4Z2FFYnd1WXBIWXM0VzQ4UGxTTVQ3VGZ0WW1YVHlRZ2hzZzg1VWdaNFU5ZWxUYVI5a3ItS1k1aDVUaGJBdVl2Qk5JTTQzWVZn?oc=5\" target=\"_blank\">日本車、中国での生産６割減 ２０年のピークから急低下 | | 全国のニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">佐賀新聞</font>",
-                "site_name": "佐賀新聞",
-                "primary_category": "Market Analysis",
-                "reason": "日本車の中国事業縮小という産業の重大局面。",
+                "reason": "EU優遇策の除外リスク",
                 "score": 80,
                 "is_highly_important": true
             },
+            {
+                "id": 817450,
+                "title": "EUの旗＝ブリュッセル（ロイター＝共同） - 日本製EVは「対象外」維持 EU優遇策、議長国修正案 - 写真・画像(1/1) - 西日本新聞me",
+                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01cjR6QTBnYnFsZGJxdWRDcmtMY3FQSHpYcUZMN3RNZE1fQzFKSUVJeHhaMGMyMnBjNWYxQk1DUjU2SS1QTHFKS29iejliUl9raVA4M3lHWQ?oc=5",
+                "published": "Sat, 05 Dec 2026 20:28:08 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE01cjR6QTBnYnFsZGJxdWRDcmtMY3FQSHpYcUZMN3RNZE1fQzFKSUVJeHhaMGMyMnBjNWYxQk1DUjU2SS1QTHFKS29iejliUl9raVA4M3lHWQ?oc=5\" target=\"_blank\">EUの旗＝ブリュッセル（ロイター＝共同） - 日本製EVは「対象外」維持 EU優遇策、議長国修正案 - 写真・画像(1/1)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+                "site_name": "西日本新聞me",
+                "primary_category": "Policy",
+                "reason": "EU優遇策と日本車の影響",
+                "score": 85,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "EUのEV購入優遇策において、域外生産である日本製EVを対象外とする方針が議長国修正案でも維持された。",
+                "欧州主要国（仏・独・伊）の間で日本車排除に対する強固な合意形成がなされており、保護主義的な姿勢が鮮明化している。",
+                "日本政府の修正要請にもかかわらず方針が撤回されないことは、欧州市場における地産地消戦略の加速を迫る強力な外圧となっている。"
+            ],
+            "insight": "本件は単なる税優遇の議論に留まりません。欧州は炭素国境調整措置（CBAM）等と同様、環境政策を『非関税障壁』として高度に戦略化しています。高付加価値EVの域内生産を強制することで、日系メーカーのサプライチェーン再編を実質的に強いています。今後、日本勢は「輸出モデル」の限界を認め、欧州現地生産の抜本的強化か、中国勢を凌駕するコスト競争力への転換という二者択一を迫られる過酷なフェーズに入りました。"
+        }
+    },
+    {
+        "topic_name": "日本メーカーの中国市場でのEV苦戦",
+        "article_ids": [
+            493686,
+            501995,
+            607965
+        ],
+        "articles": [
             {
                 "id": 493686,
                 "title": "現地勢台頭、ＥＶ対応遅れ… 日本車、中国で苦境 世界最大市場、外資低迷続く - 琉球新報デジタル",
@@ -255,8 +82,32 @@
                 "published": "Sat, 05 Dec 2026 20:00:00 GMT",
                 "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5WSmdZaEg3QkZWTlRiMFVhdXl0cnlqUWdqaFVmTzR5X0kwbTlxVXZ0VlgwNkROeDJmdDduWnB0clVRQW9KR0hjM1NFaFdEV3VYNXhFaWxCaWtvN3JqVzBBcXhR?oc=5\" target=\"_blank\">現地勢台頭、ＥＶ対応遅れ… 日本車、中国で苦境 世界最大市場、外資低迷続く</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">琉球新報デジタル</font>",
                 "site_name": "琉球新報デジタル",
-                "primary_category": "Market Analysis",
-                "reason": "日本勢の中国市場での苦戦という構造的問題。",
+                "primary_category": "Market",
+                "reason": "中国市場での日本車苦境の要因分析",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 501995,
+                "title": "日本車苦境、中国での生産６割減 ２０２０年のピークから急低下 現地勢台頭、ＥＶ対応遅れ - 山陰中央新報デジタル",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zSzBmbnFTWktwOVo4UGVnOXlaVGVrbnFrTFozeTFKcXRjSUJPQzJrTlVKSXVIbVNWaFptSGZpRTlHLU4ybzE0NXl0Rkp4eWFtOF9hb2JpUXpiaEE?oc=5",
+                "published": "Sat, 05 Dec 2026 19:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zSzBmbnFTWktwOVo4UGVnOXlaVGVrbnFrTFozeTFKcXRjSUJPQzJrTlVKSXVIbVNWaFptSGZpRTlHLU4ybzE0NXl0Rkp4eWFtOF9hb2JpUXpiaEE?oc=5\" target=\"_blank\">日本車苦境、中国での生産６割減 ２０２０年のピークから急低下 現地勢台頭、ＥＶ対応遅れ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陰中央新報デジタル</font>",
+                "site_name": "山陰中央新報デジタル",
+                "primary_category": "Market",
+                "reason": "中国市場の構造的縮小",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 607965,
+                "title": "日本車の牙城、なぜ崩れたのか。中国車、世界39市場でシェア逆転 - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53NjRBaW9vLW82NDBQRkZZQlJ3YlNWVXlIRHJkc0hOTU1GWTJQaXNNM2VkU0RfMG51WXVLeGNqZnpPeWtScGNyWEZWX2lrNHhtZFU1eWVOdERmWnZ1YVV5VGJVdmZrb1N2eUZ4dW5xRHVYeDRfZ2lvNkRJekprQkk?oc=5",
+                "published": "Sun, 06 Dec 2026 23:00:01 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE53NjRBaW9vLW82NDBQRkZZQlJ3YlNWVXlIRHJkc0hOTU1GWTJQaXNNM2VkU0RfMG51WXVLeGNqZnpPeWtScGNyWEZWX2lrNHhtZFU1eWVOdERmWnZ1YVV5VGJVdmZrb1N2eUZ4dW5xRHVYeDRfZ2lvNkRJekprQkk?oc=5\" target=\"_blank\">日本車の牙城、なぜ崩れたのか。中国車、世界39市場でシェア逆転</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Market",
+                "reason": "グローバル市場でのシェア逆転の要約",
                 "score": 80,
                 "is_highly_important": true
             }
@@ -264,134 +115,205 @@
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "日本メーカーの中国現地生産がピーク比で6割減と急激に凋落",
-                "中国ローカルメーカーの急速な台頭によるシェア喪失",
-                "電気自動車(EV)への移行期における対応の遅れが致命傷に"
+                "中国市場での主要日本メーカー現地生産がピーク比6割減と壊滅的な減少傾向",
+                "中国勢のEV・PHEV攻勢により、タイ等の伝統的な日本車の牙城までもが逆転されている",
+                "製品競争力、投入スピード、ソフト面でのデジタル対応で日本勢の遅れが鮮明"
             ],
-            "insight": "日本勢の苦境は単なる一時的な販売不振ではなく、中国市場のゲームチェンジに対する『構造的敗北』です。内燃機関の優位性が消失する中、ソフトウェア定義車両（SDV）とバッテリーサプライチェーンで先行する現地勢に、従来の製造品質や信頼性といったブランド価値で対抗できていません。もはや中国は、再起を狙う市場から『投資引き揚げと事業最適化』を迫られる撤退戦フェーズへと移行しています。"
+            "insight": "日本車が陥っているのは、単なる一時的な苦境ではなく、パラダイムシフトへの適応不全です。内燃機関の優位性に固執するあまり、市場が求める「ソフトウェア定義型車両（SDV）」や低価格EVのスピード感に完敗しています。もはやハイブリッド技術という「過去の遺産」だけでは、激変する世界市場のシェアを維持することは困難な段階にあります。"
         }
     },
     {
-        "topic_name": "自動車各社の工場再編と売却",
+        "topic_name": "中国車の世界39市場シェア拡大",
         "article_ids": [
-            835495,
-            66632
+            535539,
+            895731,
+            585540
         ],
         "articles": [
             {
-                "id": 835495,
-                "title": "【激震】フォード 約100年続いたドイツでの乗用車生産に幕 ルノー・吉利との協業へ - Auto Prove",
-                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5dUttWDNOQzJIcnh6VkdnTFc0TDRYNno5cmxNRmR3R2ZUSXotNjFSM3BSM2RyUzlmRU9kRWs4Unl0WGNNdXlBYVRZQjBXUWw3UXFLZWxzMHlLRW8?oc=5",
-                "published": "Sat, 05 Dec 2026 01:18:34 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5dUttWDNOQzJIcnh6VkdnTFc0TDRYNno5cmxNRmR3R2ZUSXotNjFSM3BSM2RyUzlmRU9kRWs4Unl0WGNNdXlBYVRZQjBXUWw3UXFLZWxzMHlLRW8?oc=5\" target=\"_blank\">【激震】フォード 約100年続いたドイツでの乗用車生産に幕 ルノー・吉利との協業へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Auto Prove</font>",
-                "site_name": "Auto Prove",
-                "primary_category": "Strategic Alliance",
-                "reason": "欧州での伝統的拠点の閉鎖と戦略的協業は構造変化を意味する。",
+                "id": 895731,
+                "title": "米フォードの赤字２千億円超 ＥＶ戦略見直しで損失計上 - 山陽新聞",
+                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fNG8xUXRwSW92R0tnemxaQkNKcy1DZFRMTmt5TTJNcGJrQVdrVjdmRXlTSUxib0djSW43X0lUTkZ4MERsNHh6VDlONWpodWRkWm1jc3dlMVBvTGllNTZyUXliWQ?oc=5",
+                "published": "Sun, 06 Dec 2026 10:10:53 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fNG8xUXRwSW92R0tnemxaQkNKcy1DZFRMTmt5TTJNcGJrQVdrVjdmRXlTSUxib0djSW43X0lUTkZ4MERsNHh6VDlONWpodWRkWm1jc3dlMVBvTGllNTZyUXliWQ?oc=5\" target=\"_blank\">米フォードの赤字２千億円超 ＥＶ戦略見直しで損失計上</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+                "site_name": "山陽新聞",
+                "primary_category": "Financial",
+                "reason": "米大手メーカーのEV戦略転換による損失",
+                "score": 75,
+                "is_highly_important": true
+            },
+            {
+                "id": 535539,
+                "title": "「トヨタが世界一だから大丈夫」では済まない…中国車が39か国で日本車シェアを逆転、それでも自動車産業に眠る「反撃の切り札」 (Merkmal) - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmZMZDBIWlBmSm5TYWIyVVVjOW5lRndvTFc3VzIzZ2ZZNVl5dm1WZGRoMjJVZURpb3FqLUY2SFNvcW1wUGhieWZkVUYteDhVUFo2TnhnTkZRZnhNZktQekotcDd4VnNFV2xHcDZsempuTkZCZ0ZPR0pRUUV5X09TT1JMOUxCZkg5clA5QTZn?oc=5",
+                "published": "Sat, 05 Dec 2026 20:51:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOZmZMZDBIWlBmSm5TYWIyVVVjOW5lRndvTFc3VzIzZ2ZZNVl5dm1WZGRoMjJVZURpb3FqLUY2SFNvcW1wUGhieWZkVUYteDhVUFo2TnhnTkZRZnhNZktQekotcDd4VnNFV2xHcDZsempuTkZCZ0ZPR0pRUUV5X09TT1JMOUxCZkg5clA5QTZn?oc=5\" target=\"_blank\">「トヨタが世界一だから大丈夫」では済まない…中国車が39か国で日本車シェアを逆転、それでも自動車産業に眠る「反撃の切り札」 (Merkmal)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Market",
+                "reason": "中国車のシェア拡大と日本車産業への影響",
                 "score": 85,
                 "is_highly_important": true
             },
             {
-                "id": 66632,
-                "title": "日産・ベンツの工場、ベトナムEVメーカーが590億円で買収 - ニュースイッチ by 日刊工業新聞社",
-                "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5abHBITzV4Um0yeHIwcHBXcVNQQ1hsNEZPRXVXUnE5aS1oRUpwYXZlZWRkcmZwbVRDbmhleXdpdXZXdw?oc=5",
-                "published": "Sat, 05 Dec 2026 21:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE5abHBITzV4Um0yeHIwcHBXcVNQQ1hsNEZPRXVXUnE5aS1oRUpwYXZlZWRkcmZwbVRDbmhleXdpdXZXdw?oc=5\" target=\"_blank\">日産・ベンツの工場、ベトナムEVメーカーが590億円で買収</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースイッチ by 日刊工業新聞社</font>",
-                "site_name": "ニュースイッチ by 日刊工業新聞社",
-                "primary_category": "Strategic Alliance",
-                "reason": "日欧メーカーの工場買収という産業再編ニュース。",
-                "score": 70,
+                "id": 585540,
+                "title": "中国車が39か国で日本車超え…日本の部品産業に迫る「年間3兆円」の減収危機、それでも町工場が挑む「逆襲の一手」 - merkmal-biz.jp",
+                "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vUjNodl8xOWNQNjlfUl92enhpYUdvWENGUW1xY0JSbnMtOUU2QnlQVGtmdG5iZTh1VkZKVjRJRks1UzZ2czdWTHgwdnM?oc=5",
+                "published": "Sat, 05 Dec 2026 20:24:15 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5vUjNodl8xOWNQNjlfUl92enhpYUdvWENGUW1xY0JSbnMtOUU2QnlQVGtmdG5iZTh1VkZKVjRJRks1UzZ2czdWTHgwdnM?oc=5\" target=\"_blank\">中国車が39か国で日本車超え…日本の部品産業に迫る「年間3兆円」の減収危機、それでも町工場が挑む「逆襲の一手」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">merkmal-biz.jp</font>",
+                "site_name": "merkmal-biz.jp",
+                "primary_category": "Market",
+                "reason": "自動車産業への経済的インパクト",
+                "score": 80,
                 "is_highly_important": true
             }
         ],
-        "is_grouped": false,
+        "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "日産・メルセデス合弁の旧COMPAS工場をベトナムのビンファストが買収",
-                "約590億円の投資でメキシコにEV生産拠点を確保し、中南米市場へ本格参入",
-                "既存の先端設備を活用したスピード重視の生産再編戦略"
+                "中国車の世界シェア拡大とエンジン関連部品の需要減少により、国内サプライヤーに年間3兆円規模の売上消失リスクが顕在化。",
+                "完成車メーカーの内製化（ギガキャスト等）とEVの部品点数削減が、伝統的な系列構造と町工場の受注基盤を同時に揺るがしている。",
+                "技術の横展開による高付加価値化や脱下請けへの模索が進む一方、自動車産業に代わる大規模な収益源の確立は極めて困難な状況。"
             ],
-            "insight": "日独の提携が生んだ遺産を新興勢力が吸収するこの構図は、自動車産業の構造転換を象徴しています。既存メーカーはEVシフトに伴う効率化で「所有」から「撤退・資産処分」へと舵を切る一方、ビンファストは完成されたインフラを買い叩くことで、ゼロからの工場建設という巨額リスクを回避。製造能力のコモディティ化と、新興勢力によるレガシー資産の有効活用が加速しています。"
+            "insight": "自動車産業の本質が「すり合わせ技術の積み上げ」から「モジュール化とソフト定義」へ転換する中で、日本の強みである部品品質が皮肉にもコスト競争力の足枷となりつつある。部品メーカーの生存には、単なる技術転用を超えた『価格決定権を持つビジネスモデルへの脱皮』が必須だが、自動車に匹敵する巨大市場を見出すことは極めて険しい道だ。"
         }
     },
     {
-        "topic_name": "EV市場の現状と課題",
+        "topic_name": "11月の国内EV販売駆け込み需要",
         "article_ids": [
-            833512,
-            537657,
-            811967,
-            917464,
-            858924
+            642617,
+            521511,
+            891611
         ],
         "articles": [
             {
-                "id": 833512,
-                "title": "（けいざい＋）鴻海ＥＶ「黒衣」の実像：下 冷え込む市場、でも普及へ種をまく - 朝日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE81RnNMeHRqSWM4eFJxMHVrREh0U3hwdnJpSU9WTzdQNHBIR0VZNjVuRW9QOHI5SU1VVkdMWkJiRmpoUFpYZ1JHUF9vR2d2V1Nwc2NuZkZPRGpkZnpz?oc=5",
-                "published": "Fri, 04 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE81RnNMeHRqSWM4eFJxMHVrREh0U3hwdnJpSU9WTzdQNHBIR0VZNjVuRW9QOHI5SU1VVkdMWkJiRmpoUFpYZ1JHUF9vR2d2V1Nwc2NuZkZPRGpkZnpz?oc=5\" target=\"_blank\">（けいざい＋）鴻海ＥＶ「黒衣」の実像：下 冷え込む市場、でも普及へ種をまく</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-                "site_name": "朝日新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "鴻海のEV戦略と市場動向に関する構造的な分析。",
-                "score": 70,
+                "id": 642617,
+                "title": "国内EVシェア初の5%超え 11月、補助金切れで駆け込み - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA3bnB4Q1h6Y3RnUVY4bXBRbE41VmdiaWN5enJfblp5QTI4REtjaGprVkFoaUlYdGJ3M243WW94OWhtcWN3ZFlWQTY5U3BrdUluSU1jc0VCYWVScUpIWWw3UUJtTjQxeGpEQ3owQk5DUEFqSlEtbkltcGpnb0dpZ0k?oc=5",
+                "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFA3bnB4Q1h6Y3RnUVY4bXBRbE41VmdiaWN5enJfblp5QTI4REtjaGprVkFoaUlYdGJ3M243WW94OWhtcWN3ZFlWQTY5U3BrdUluSU1jc0VCYWVScUpIWWw3UUJtTjQxeGpEQ3owQk5DUEFqSlEtbkltcGpnb0dpZ0k?oc=5\" target=\"_blank\">国内EVシェア初の5%超え 11月、補助金切れで駆け込み</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "site_name": "日本経済新聞",
+                "primary_category": "Market",
+                "reason": "国内EVシェアの重要な統計",
+                "score": 90,
                 "is_highly_important": true
             },
             {
-                "id": 537657,
-                "title": "トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ - 山陽新聞",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IZTlJWHR6V3kycVRmTWVIaHlwaVNicWFwYVNMeEtHUWpDUWc5S0JEMEtfbDlRc3V4VzZLYXB4SGFXSHVoV09ncDVOQkxUWDFiMnNRcXpraUhwU2s5b1ZlcWpKeWpMYURfT1dmc05jVjJaXzl2?oc=5",
-                "published": "Fri, 04 Dec 2026 20:48:45 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5IZTlJWHR6V3kycVRmTWVIaHlwaVNicWFwYVNMeEtHUWpDUWc5S0JEMEtfbDlRc3V4VzZLYXB4SGFXSHVoV09ncDVOQkxUWDFiMnNRcXpraUhwU2s5b1ZlcWpKeWpMYURfT1dmc05jVjJaXzl2?oc=5\" target=\"_blank\">トヨタが２７年自動運転タクシー 国内でＥＶ運行、早期の商用化へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-                "site_name": "山陽新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "トヨタの自動運転EVタクシー事業化に向けた方針転換は重要。",
+                "id": 521511,
+                "title": "11月の乗用車新車販売、EV販売比率過去最高に 補助金終了で駆け込み - 日刊工業新聞",
+                "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jeTJ2YnoxWWxHUUhMWDl3YTdQa0dxdXhVeDVXQ3QybnVoUnNlaTVFNFBqWWVadzkxdGR4eEw2am5kZUxKajJwR2Ribmc4OXBPVFF4YWNfa3Y?oc=5",
+                "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jeTJ2YnoxWWxHUUhMWDl3YTdQa0dxdXhVeDVXQ3QybnVoUnNlaTVFNFBqWWVadzkxdGR4eEw2am5kZUxKajJwR2Ribmc4OXBPVFF4YWNfa3Y?oc=5\" target=\"_blank\">11月の乗用車新車販売、EV販売比率過去最高に 補助金終了で駆け込み</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊工業新聞</font>",
+                "site_name": "日刊工業新聞",
+                "primary_category": "Market",
+                "reason": "販売統計の重要指標",
                 "score": 80,
                 "is_highly_important": true
             },
             {
-                "id": 811967,
-                "title": "テスラとスペースＸ　月内にも統合発表か　史上最大、時価総額５８０兆円｜四国新聞WEB朝刊 - 四国新聞",
-                "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHTlFiVTJUWHJTeGJ2Q3VQcWpPVEd4bHFFQ242QWpUWUtTOXZuanFGY29KM3pPMmVFeWNQeDVIc0dIb0hVOXM3MnZIcmgzY2dIdjI4VTF5MC1yQlktNndJTWQyX3FmSDlQQ2p0TnBLRnBBQS1pRHlR0gF8QVVfeXFMT3dWemZveG9GQjU5Tjl1OFNIQmhEVmdvVXlsbFducmYwTjVkRDNrbjc1czBoaVRNR3ZNV29ScFFhRXV0d2tnbU1YaW5PS2QzMG56SkVSR0dIamUySUlJY1pxYnFPYjA3Q2JpN1ZwWFhrckRoOEM4N3VzUjFlbA?oc=5",
-                "published": "Sat, 05 Dec 2026 13:25:49 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBHTlFiVTJUWHJTeGJ2Q3VQcWpPVEd4bHFFQ242QWpUWUtTOXZuanFGY29KM3pPMmVFeWNQeDVIc0dIb0hVOXM3MnZIcmgzY2dIdjI4VTF5MC1yQlktNndJTWQyX3FmSDlQQ2p0TnBLRnBBQS1pRHlR0gF8QVVfeXFMT3dWemZveG9GQjU5Tjl1OFNIQmhEVmdvVXlsbFducmYwTjVkRDNrbjc1czBoaVRNR3ZNV29ScFFhRXV0d2tnbU1YaW5PS2QzMG56SkVSR0dIamUySUlJY1pxYnFPYjA3Q2JpN1ZwWFhrckRoOEM4N3VzUjFlbA?oc=5\" target=\"_blank\">テスラとスペースＸ　月内にも統合発表か　史上最大、時価総額５８０兆円｜四国新聞WEB朝刊</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">四国新聞</font>",
-                "site_name": "四国新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "大手企業間連携のニュースだが情報の真偽と規模が極めて大きい。",
-                "score": 95,
+                "id": 891611,
+                "title": "11月の国内EV販売、補助金終了前の駆け込みで過去最高 12月の反動減は必至だが1月以降も不透明 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WTlUWVBfd0R4SUc1MnJMNUE0bFBIcnFaQXZycmtMWWg3WjUtSFlFd3lyOV9QV1U4MVZhVVR3OXJoQVFHYjdnWUE2TXFkVkJodnc?oc=5",
+                "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE15WTlUWVBfd0R4SUc1MnJMNUE0bFBIcnFaQXZycmtMWWg3WjUtSFlFd3lyOV9QV1U4MVZhVVR3OXJoQVFHYjdnWUE2TXFkVkJodnc?oc=5\" target=\"_blank\">11月の国内EV販売、補助金終了前の駆け込みで過去最高 12月の反動減は必至だが1月以降も不透明</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "site_name": "日刊自動車新聞",
+                "primary_category": "Market",
+                "reason": "市場の駆け込み需要の分析",
+                "score": 75,
                 "is_highly_important": true
-            },
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "11月の国内EV販売は前年比2.8倍の1万6344台、シェアは単月初の5%超えを記録",
+                "国のCEV補助金打ち切り直前の駆け込み需要が成長の主因であり、構造的な市場拡大ではない",
+                "2027年1月からの補助額減額と補助金空白期間により、2027年以降の販売動向は極めて不透明"
+            ],
+            "insight": "今回のシェア5%突破は市場の成熟ではなく、補助金という人為的刺激による一時的な急騰です。補助額の6〜8割削減が確定する中、価格競争力の弱い国産EVは、インフラ以上に経済合理性の壁に直面します。補助金に依存しない自律的な需要創造がなされない限り、国内市場のEVシフトは停滞を余儀なくされるでしょう。"
+        }
+    },
+    {
+        "topic_name": "ビンファストによる日産・メルセデス合弁工場買収",
+        "article_ids": [
+            494659,
+            739631
+        ],
+        "articles": [
             {
-                "id": 917464,
-                "title": "【独自】EV補助金 来年1月以降の新車登録を対象に4月から新たな補助金申請を可能にする方向で検討 予算の確保を前提に 政府 (2026年12月4日掲載) - ライブドアニュース",
-                "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAteVFHN1RiQnktRzA5Y01SS2RZcEt4NTUtUmJJRUZiQVBVeGJpalNRMzdzMnk2MG5NdXhkdGQ1T21IbXVOM0tJeVBnWGJrUm9PcFdqSndlN3AzckdRU0E?oc=5",
-                "published": "Sat, 05 Dec 2026 07:40:18 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFAteVFHN1RiQnktRzA5Y01SS2RZcEt4NTUtUmJJRUZiQVBVeGJpalNRMzdzMnk2MG5NdXhkdGQ1T21IbXVOM0tJeVBnWGJrUm9PcFdqSndlN3AzckdRU0E?oc=5\" target=\"_blank\">【独自】EV補助金 来年1月以降の新車登録を対象に4月から新たな補助金申請を可能にする方向で検討 予算の確保を前提に 政府 (2026年12月4日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-                "site_name": "ライブドアニュース",
-                "primary_category": "Policy",
-                "reason": "EV普及を左右する政府の補助金政策。",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 858924,
-                "title": "工場が動くのは月3日だけ？！アウディ中国EV工場の悲惨 日本勢との違いとは #エキスパートトピ(高口康太)へのコメント - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSG9KR1Y5SGN3M0s5YlBJRHMtTVp6YmFSeXRjOE5hWko1dzZVT0tzT2E4cUZnNUdoWHA4ekpxSkZOMlRQVDlhTWc4QjlFdktZRDdhRDY3NjFKLUc5ZWdPTUdZV3RnLXlyQW93bklST2VPZ29YdDk4QWdCRmUxVlFUcERTdWJqMW9LMEU3VlJ3?oc=5",
-                "published": "Sat, 05 Dec 2026 03:03:30 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOSG9KR1Y5SGN3M0s5YlBJRHMtTVp6YmFSeXRjOE5hWko1dzZVT0tzT2E4cUZnNUdoWHA4ekpxSkZOMlRQVDlhTWc4QjlFdktZRDdhRDY3NjFKLUc5ZWdPTUdZV3RnLXlyQW93bklST2VPZ29YdDk4QWdCRmUxVlFUcERTdWJqMW9LMEU3VlJ3?oc=5\" target=\"_blank\">工場が動くのは月3日だけ？！アウディ中国EV工場の悲惨 日本勢との違いとは #エキスパートトピ(高口康太)へのコメント</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "id": 494659,
+                "title": "日産・ベンツの工場、ベトナムEVメーカーが590億円で買収（ニュースイッチ） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xc201V3E0ZGR6WWRra0E1MUJuMk9fWG9NOVNkcEV2b3I0Y0QwOHRDM1JkOXF1bjRGLU14MzhUd1JPN3A4SWZLU2FuUHFzTndKWjdOcHhQT3ljdEFpWGo1MWp4N2FVeVlBSl9mc0o5SnNiRGtzeUllTlNKRm82d3M?oc=5",
+                "published": "Sun, 06 Dec 2026 07:18:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9xc201V3E0ZGR6WWRra0E1MUJuMk9fWG9NOVNkcEV2b3I0Y0QwOHRDM1JkOXF1bjRGLU14MzhUd1JPN3A4SWZLU2FuUHFzTndKWjdOcHhQT3ljdEFpWGo1MWp4N2FVeVlBSl9mc0o5SnNiRGtzeUllTlNKRm82d3M?oc=5\" target=\"_blank\">日産・ベンツの工場、ベトナムEVメーカーが590億円で買収（ニュースイッチ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
                 "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Analysis",
-                "reason": "中国EV工場の実態と欧州メーカーの経営課題。",
+                "primary_category": "Strategy",
+                "reason": "日産工場の買収案件",
+                "score": 75,
+                "is_highly_important": true
+            },
+            {
+                "id": 739631,
+                "title": "日産合弁工場、ＥＶ新興に売却 メキシコで、５９０億円 - 山陽新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LTVBDa2tGRFYzRjAxUndreFdQUVBfQzRtXzdhZzZCZDV0MmdpdVZ4ZloyTVdEaG1aNjREcHRTbXZVNkIzdzZSMVg3QjIySnNIbVE?oc=5",
+                "published": "Sun, 06 Dec 2026 07:25:59 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LTVBDa2tGRFYzRjAxUndreFdQUVBfQzRtXzdhZzZCZDV0MmdpdVZ4ZloyTVdEaG1aNjREcHRTbXZVNkIzdzZSMVg3QjIySnNIbVE?oc=5\" target=\"_blank\">日産合弁工場、ＥＶ新興に売却 メキシコで、５９０億円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+                "site_name": "山陽新聞",
+                "primary_category": "Strategy",
+                "reason": "製造拠点の売却に関する重要情報",
                 "score": 70,
                 "is_highly_important": true
             }
         ],
-        "is_grouped": false,
+        "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "EV普及速度の誤算と、中国市場での供給過多による構造的な収益悪化",
-                "ソフトウェア領域の遅れと、中華系バッテリーメーカーに対する競争力の喪失",
-                "合弁会社の主導権シフトと、グローバルブランドのブランド価値の陳腐化"
+                "日産・メルセデスの合弁工場「COMPAS」をベトナムのビンファストが買収",
+                "日産の経営合理化に伴う生産終了資産の売却で、売却額は約590億円",
+                "CPTPP加盟国間での拠点再編という物流・関税上のメリットが選定要因"
             ],
-            "insight": "アウディの稼働率低下は単なる一時的停滞ではなく、伝統的OEMが持つ『ハードウェア優位』の神話が、中国のEVエコシステムにおいて完全に崩壊した証左です。日本勢も同様に、マルチパスウェイ戦略という名の現実逃避が、ソフトウェアと電池供給コストで先行する中国勢に対する致命的な周回遅れを招いており、市場構造的な敗北は不可避のフェーズにあります。"
+            "insight": "本件は単なる工場の売却劇ではなく、EV新興勢力がレガシーメーカーの遊休資産を「安価な時間短縮」として活用する典型例です。新設投資を避けることで、巨額のCapexを抑えつつ中南米市場の足掛かりを得たビンファストの戦略は非常に合理的。一方で、日産にとっては構造改革の苦渋の決断であり、かつて提携の象徴であったCOMPASが競合の手に渡る事実は、自動車産業の勢力図が急速に塗り替わっている残酷な証左と言えます。"
+        }
+    },
+    {
+        "topic_name": "欧州のハイブリッド車に対する緊急輸入規制",
+        "article_ids": [
+            712146,
+            411526
+        ],
+        "articles": [
+            {
+                "id": 712146,
+                "title": "EUがハイブリッド車の緊急輸入規制…中国製は19万台強まで、日本も対象 域内メーカー圧迫に対応 （東洋経済オンライン） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVG5IajFQUFp4dFhwbV9nOHhaQWFFU1NaSWI5OUs3REp0RkhHUGd0ckNGN2FLZkJaZGdOelBJQ1Njby11OFlUM01UZGNTNlZjaHpzNzh2Sk9DMDdTQnFGbEhCYWo2UVpuYl9hdDFjTHY3STVMVkNycl81NzFjMGFGMm4zZE51Z3JT?oc=5",
+                "published": "Sun, 06 Dec 2026 21:00:40 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVG5IajFQUFp4dFhwbV9nOHhaQWFFU1NaSWI5OUs3REp0RkhHUGd0ckNGN2FLZkJaZGdOelBJQ1Njby11OFlUM01UZGNTNlZjaHpzNzh2Sk9DMDdTQnFGbEhCYWo2UVpuYl9hdDFjTHY3STVMVkNycl81NzFjMGFGMm4zZE51Z3JT?oc=5\" target=\"_blank\">EUがハイブリッド車の緊急輸入規制…中国製は19万台強まで、日本も対象 域内メーカー圧迫に対応 （東洋経済オンライン）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "輸入規制の影響分析",
+                "score": 90,
+                "is_highly_important": true
+            },
+            {
+                "id": 411526,
+                "title": "欧州、日本製エコカー締め出しへ圧力 セーフガード暫定発動 - 西日本新聞me",
+                "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0cVR4alkwOHpOWGV0UjllRi1xcTh3bFVkdENyak12SzJWZUNUWmJIcG5xcm5hVjNGRjBDdTJQTUtYZFNHSFJJemdSUXNBM3c3TVI3NUJn?oc=5",
+                "published": "Sun, 06 Dec 2026 21:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0cVR4alkwOHpOWGV0UjllRi1xcTh3bFVkdENyak12SzJWZUNUWmJIcG5xcm5hVjNGRjBDdTJQTUtYZFNHSFJJemdSUXNBM3c3TVI3NUJn?oc=5\" target=\"_blank\">欧州、日本製エコカー締め出しへ圧力 セーフガード暫定発動</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+                "site_name": "西日本新聞me",
+                "primary_category": "Policy",
+                "reason": "欧州の対日貿易圧力",
+                "score": 90,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "EUがPHV・HVに対し輸入数量制限（セーフガード）を発動、中国製および日本車も規制対象に",
+                "中国政府は報復を控え黙認の姿勢、生産過剰分を欧州へ転嫁する動きを抑制するEU側の防衛策",
+                "欧州メーカーの域内保護が目的だが、日本勢は一時しのぎのHVに依存せずEVシフトを急ぐ必要性に直面"
+            ],
+            "insight": "今回の規制は単なる貿易防衛ではなく、脱炭素戦略の「再定義」に伴う域内産業の死守です。EVへの過度な全振りから現実路線へ揺り戻した結果、HVでの攻勢が中国勢の逃げ道となりましたが、EUはこれを即座に封鎖しました。日本勢にとって、HVの需要回復は諸刃の剣であり、現地生産の深化か、次世代技術によるEVでの突破口を見出すかの「生存を賭けた高次元の交渉と開発スピード」が問われています。"
         }
     }
 ]
