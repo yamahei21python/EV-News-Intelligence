@@ -1,336 +1,196 @@
 [
     {
-        "topic_name": "EVモーターズ・ジャパン破産",
+        "topic_name": "EVモーターズ・ジャパンの事業停止と破産手続き",
         "article_ids": [
-            875066,
-            407830,
-            149833,
-            519373,
-            624416,
-            561735,
-            33474,
-            534004,
-            872787,
-            171991,
-            308789,
-            810925,
-            937155,
-            656865,
-            969814,
-            271551,
-            61826,
-            323582
+            141299,
+            560878
         ],
         "articles": [
             {
-                "id": 875066,
-                "title": "万博ＥＶバス販売元、破産へ - 朝日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SbWJZMWVIWTdmeTRMdUlXQVZ4azlZSDFld3hCTjhiRnNGdzM3Wk45bUlVbkRSQ0dWZGhKMms5bDlQWUhqYUxxeWxPa05LYmwydlZWRkJicU8wVVBq?oc=5",
-                "published": "Tue, 08 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SbWJZMWVIWTdmeTRMdUlXQVZ4azlZSDFld3hCTjhiRnNGdzM3Wk45bUlVbkRSQ0dWZGhKMms5bDlQWUhqYUxxeWxPa05LYmwydlZWRkJicU8wVVBq?oc=5\" target=\"_blank\">万博ＥＶバス販売元、破産へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-                "site_name": "朝日新聞",
+                "id": 141299,
+                "title": "EVモーターズの事業停止に地元落胆「急な拡大、無理に見えた」 北九州市は市営バスを代車に - 西日本新聞me",
+                "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42eFpERVJxOG1WaGVrVUZ3SjJ4VlRuclJRRGxYd3BSdEl2Z0N2dkpiLU5hZTY3Q2JfQm5PbjNRamxfWUpjeHhsSnBIckF2b0ZRSUg2NUxR?oc=5",
+                "published": "Fri, 11 Dec 2026 21:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE42eFpERVJxOG1WaGVrVUZ3SjJ4VlRuclJRRGxYd3BSdEl2Z0N2dkpiLU5hZTY3Q2JfQm5PbjNRamxfWUpjeHhsSnBIckF2b0ZRSUg2NUxR?oc=5\" target=\"_blank\">EVモーターズの事業停止に地元落胆「急な拡大、無理に見えた」 北九州市は市営バスを代車に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+                "site_name": "西日本新聞me",
                 "primary_category": "Corporate",
-                "reason": "EVモーターズ・ジャパンの破産による市場への影響",
+                "reason": "国内EVベンチャーの破綻は、サプライチェーンの懸念材料。",
+                "score": 70,
+                "is_highly_important": false
+            },
+            {
+                "id": 560878,
+                "title": "EVバスメーカーのEVモーターズ・ジャパンが事業停止…1月にも破産手続きへ、これまでの動き - レスポンス（Response.jp）",
+                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1peXZ3T2tsemU0NGotVjZHSG9uZlVTdWJsa3lma3oxckhYU0xmdHVtMGpxRTFFeEtpcF82d0QyZloxRUJ6U3BubEptLWtFQm5WMEFJMEtwVzJVZG9WNTlJ?oc=5",
+                "published": "Fri, 11 Dec 2026 07:30:03 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1peXZ3T2tsemU0NGotVjZHSG9uZlVTdWJsa3lma3oxckhYU0xmdHVtMGpxRTFFeEtpcF82d0QyZloxRUJ6U3BubEptLWtFQm5WMEFJMEtwVzJVZG9WNTlJ?oc=5\" target=\"_blank\">EVバスメーカーのEVモーターズ・ジャパンが事業停止…1月にも破産手続きへ、これまでの動き</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+                "site_name": "レスポンス（Response.jp）",
+                "primary_category": "Corporate",
+                "reason": "国内EVバスメーカーの破産は、業界構造の問題として重要。",
                 "score": 75,
                 "is_highly_important": true
-            },
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "EVモーターズ・ジャパンが事業譲渡失敗により民事再生を断念、破産手続きへ",
+                "裁判所による資産再評価で譲渡価格が急騰し、スポンサー企業（イクヨ）が撤退",
+                "製品不具合と品質管理への懸念に加え、拙速な事業拡大が経営破綻を招いた"
+            ],
+            "insight": "単なるスタートアップの躓きではない。公共交通という社会的インフラを担う以上、コスト競争力だけでなく、長期的な運用品質とアフターサービスの担保が絶対条件。裁判所による資産評価の乖離は、新興EVメーカーの「資産価値」と「負債（リコール等リスク）」の認識が、市場と法の論理で完全に解離していたことを示唆している。"
+        }
+    },
+    {
+        "topic_name": "欧州連合（EU）のEV優遇策からの日本車除外と事業戦略への影響",
+        "article_ids": [
+            791717,
+            477597,
+            314483,
+            664282
+        ],
+        "articles": [
             {
-                "id": 407830,
-                "title": "株式会社EVモーターズ・ジャパン - 帝国データバンク",
-                "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE40aEZkNklxWnJYdDZsbXJWbXhlaFBQaFdOS2ZLRXNqci1aVGFRMFEwT051OTU4UjZNUXgySW1jVUVQcW4zby0tUHdQLWRHRk81ZGwyYVVrbV9pXzBVNWdwMg?oc=5",
-                "published": "Mon, 07 Dec 2026 23:51:56 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE40aEZkNklxWnJYdDZsbXJWbXhlaFBQaFdOS2ZLRXNqci1aVGFRMFEwT051OTU4UjZNUXgySW1jVUVQcW4zby0tUHdQLWRHRk81ZGwyYVVrbV9pXzBVNWdwMg?oc=5\" target=\"_blank\">株式会社EVモーターズ・ジャパン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">帝国データバンク</font>",
-                "site_name": "帝国データバンク",
-                "primary_category": "Corporate",
-                "reason": "企業信用情報、事業停止の事実確認",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 149833,
-                "title": "EVモーターズ・ジャパン事業停止 破産へ 電気自動車バスで不具合 北九州市（FBS福岡放送） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUjROQ0RaNWxtQWVkLWNRdU1xeHhCMVlSeDVrelVmNWJ0WkpkQlZHdTk0V1EzSTNhTGU5N1NWZVdERWZhYVhPZVVTcm1tdk9VWGV5Z0RKYldkUzZGUDhoUnM5Ymh1S2dzTjlkZ280Mkp3NkdPSzh4VGp2TjJQSUk?oc=5",
-                "published": "Tue, 08 Dec 2026 02:59:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5LUjROQ0RaNWxtQWVkLWNRdU1xeHhCMVlSeDVrelVmNWJ0WkpkQlZHdTk0V1EzSTNhTGU5N1NWZVdERWZhYVhPZVVTcm1tdk9VWGV5Z0RKYldkUzZGUDhoUnM5Ymh1S2dzTjlkZ280Mkp3NkdPSzh4VGp2TjJQSUk?oc=5\" target=\"_blank\">EVモーターズ・ジャパン事業停止 破産へ 電気自動車バスで不具合 北九州市（FBS福岡放送）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "地方局の一次情報による破産報道",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 519373,
-                "title": "万博バスのEVモーターズが事業停止 破産手続きへ - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TYW1Ia19NZl81Sy1YVVUzZDJXRTB6b3J2ZGdiTTB0b1pjWk5WRzJZV3ZocUZPeVRmNHk5MHNwaXh5T0FOdUt5SVNnTXNFUWJMYTNsYVRDVVNBVGlvak5GOTVncFJ1M1FISU8yVThIUnJpQnBNVnczM3J4c1Q2V0k?oc=5",
-                "published": "Tue, 08 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9TYW1Ia19NZl81Sy1YVVUzZDJXRTB6b3J2ZGdiTTB0b1pjWk5WRzJZV3ZocUZPeVRmNHk5MHNwaXh5T0FOdUt5SVNnTXNFUWJMYTNsYVRDVVNBVGlvak5GOTVncFJ1M1FISU8yVThIUnJpQnBNVnczM3J4c1Q2V0k?oc=5\" target=\"_blank\">万博バスのEVモーターズが事業停止 破産手続きへ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "id": 791717,
+                "title": "トヨタ、「欧州EV優遇」除外ならHVにも逆風 30年に制裁受ける恐れ - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43ZUxBY0pucVY3NldMTnlyWE00eVVUbDdNMTVKQlRVZGF0VTNlUnliTm0zaXI5TkJXY2RLQWd6WHR2RlI2X0lNN3dyMDlrUTZsOWtIZUpuT0dzZUhjSTJKdVh0eDJtVWtDZzktUg?oc=5",
+                "published": "Sat, 12 Dec 2026 01:44:09 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE43ZUxBY0pucVY3NldMTnlyWE00eVVUbDdNMTVKQlRVZGF0VTNlUnliTm0zaXI5TkJXY2RLQWd6WHR2RlI2X0lNN3dyMDlrUTZsOWtIZUpuT0dzZUhjSTJKdVh0eDJtVWtDZzktUg?oc=5\" target=\"_blank\">トヨタ、「欧州EV優遇」除外ならHVにも逆風 30年に制裁受ける恐れ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
                 "site_name": "日本経済新聞",
-                "primary_category": "Corporate",
-                "reason": "大手紙による破産報道、業界への影響大",
+                "primary_category": "Policy",
+                "reason": "欧州のEV優遇政策と日本車の戦略的課題を示す重要なニュース。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 477597,
+                "title": "日本車、迫られる事業戦略の修正 - 下野新聞社",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0RC14T291aGJKRE1fWVpoUVBTamxkYi13Z2hYSV9PcFVrQ0RYckJNSmZDbEpRN2VMbWZpazY4aGlDU0RlUnM4ZVZKTmFQaWtIRnBqdTdmc0xDQm8?oc=5",
+                "published": "Sat, 12 Dec 2026 06:03:21 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0RC14T291aGJKRE1fWVpoUVBTamxkYi13Z2hYSV9PcFVrQ0RYckJNSmZDbEpRN2VMbWZpazY4aGlDU0RlUnM4ZVZKTmFQaWtIRnBqdTdmc0xDQm8?oc=5\" target=\"_blank\">日本車、迫られる事業戦略の修正</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">下野新聞社</font>",
+                "site_name": "下野新聞社",
+                "primary_category": "Strategy",
+                "reason": "日本車の事業戦略修正を促す警鐘的ニュース。",
                 "score": 80,
                 "is_highly_important": true
             },
             {
-                "id": 624416,
-                "title": "民事再生を断念、破産へ （株）EVモーターズ・ジャパン（福岡県）が事業停止 - 東京商工リサーチ",
-                "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vSmd5SjV1X1BsS0c3Sk1ELW9aNHlHeW16d2c4c1BzeF9MTzBvYkc4RkhwazhvRUZDVHZ6NjhaZUV1NlVGeVVldWtQbEF3X2Q5aklyMXFPZ2wtaFR6SHJCSC1BNGU2VDYwTVRn?oc=5",
-                "published": "Tue, 08 Dec 2026 04:32:09 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9vSmd5SjV1X1BsS0c3Sk1ELW9aNHlHeW16d2c4c1BzeF9MTzBvYkc4RkhwazhvRUZDVHZ6NjhaZUV1NlVGeVVldWtQbEF3X2Q5aklyMXFPZ2wtaFR6SHJCSC1BNGU2VDYwTVRn?oc=5\" target=\"_blank\">民事再生を断念、破産へ （株）EVモーターズ・ジャパン（福岡県）が事業停止</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東京商工リサーチ</font>",
-                "site_name": "東京商工リサーチ",
-                "primary_category": "Corporate",
-                "reason": "専門的な破産状況の詳細レポート",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 561735,
-                "title": "万博EVバスのEVMJ、破産へ 全国に330台納入、広がる動揺 [大阪・関西万博2025] - 朝日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fUUtuQW9SM1VDRTd6SHVVSEJCWlhvTjhqSm5LX3B2RG1CX0xrRGs3MGFSZDYwdG1HOFNLMkc1XzVIV2JFTmZEZkVydVA0MUlZaDNVTEpfTjgyeGVhMkFjRUZJbC1WSms?oc=5",
-                "published": "Tue, 08 Dec 2026 02:35:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fUUtuQW9SM1VDRTd6SHVVSEJCWlhvTjhqSm5LX3B2RG1CX0xrRGs3MGFSZDYwdG1HOFNLMkc1XzVIV2JFTmZEZkVydVA0MUlZaDNVTEpfTjgyeGVhMkFjRUZJbC1WSms?oc=5\" target=\"_blank\">万博EVバスのEVMJ、破産へ 全国に330台納入、広がる動揺 [大阪・関西万博2025]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-                "site_name": "朝日新聞",
-                "primary_category": "Corporate",
-                "reason": "破産が万博等に与える影響の総括",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 33474,
-                "title": "【倒産】万博で不具合相次いだEVバス 販売会社が破産手続きへ 負債総額約57億円 別企業に事業譲渡目指すも協議まとまらず… - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zUGk3QktXa3lKaWhIWkpzMkJobmNQcGNmT3hFLTFDcDN3ZGtRMXFVdHA4QkpHN0tPWXlHMWJOaGpvbWFKMlRBancwRFF5amVhTDFDTUdiVU1UX0tmVG1HUno0WUV4VUNiRnVTRkdSNzlyUjZDN2p0OGQ3T25sRTA?oc=5",
-                "published": "Tue, 08 Dec 2026 03:31:13 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1zUGk3QktXa3lKaWhIWkpzMkJobmNQcGNmT3hFLTFDcDN3ZGtRMXFVdHA4QkpHN0tPWXlHMWJOaGpvbWFKMlRBancwRFF5amVhTDFDTUdiVU1UX0tmVG1HUno0WUV4VUNiRnVTRkdSNzlyUjZDN2p0OGQ3T25sRTA?oc=5\" target=\"_blank\">【倒産】万博で不具合相次いだEVバス 販売会社が破産手続きへ 負債総額約57億円 別企業に事業譲渡目指すも協議まとまらず…</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "id": 314483,
+                "title": "日本車、迫られる事業戦略の修正 欧州EV優遇策除外の公算 (共同通信) - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2hVU0lQUFdjT1pEeEVzcy0weGFuSTFRQzdCdjd1aldvU2xSUjREY0JFY01HSEViRTk5cGs4OUlKaGhEaTh5eElwMk1qUDlZMWtDVGctQ21zTUFGMjZCQXJyTklSWUpaaW1namM5ckZjWkRSeUZiT3o2b19FTUZ3RlAydTdKUWE0MTJjb2Fn?oc=5",
+                "published": "Sat, 12 Dec 2026 05:56:37 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOS2hVU0lQUFdjT1pEeEVzcy0weGFuSTFRQzdCdjd1aldvU2xSUjREY0JFY01HSEViRTk5cGs4OUlKaGhEaTh5eElwMk1qUDlZMWtDVGctQ21zTUFGMjZCQXJyTklSWUpaaW1namM5ckZjWkRSeUZiT3o2b19FTUZ3RlAydTdKUWE0MTJjb2Fn?oc=5\" target=\"_blank\">日本車、迫られる事業戦略の修正 欧州EV優遇策除外の公算 (共同通信)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
                 "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "事業停止の詳細と負債額",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 534004,
-                "title": "万博EVバス販売の「EVモーターズ・ジャパン」が事業停止・破産へ…21台導入の伊予鉄バス（あいテレビ） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DS2VTaXFmLUFxS2IyMmRiVEtPdUtwTHBELVJMV1RXbXpBZnJicm9wb3Qwb2MtdHJHbjM0VlpBdUdpUE9fcTdBaG1tTGRIXzFBNnUybmdxU3I5YnRxOXB5UFZvY1ZvTXl2cF9SM2NVeFVidDJpMU1NMXZudjM5ZUk?oc=5",
-                "published": "Tue, 08 Dec 2026 09:17:42 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5DS2VTaXFmLUFxS2IyMmRiVEtPdUtwTHBELVJMV1RXbXpBZnJicm9wb3Qwb2MtdHJHbjM0VlpBdUdpUE9fcTdBaG1tTGRIXzFBNnUybmdxU3I5YnRxOXB5UFZvY1ZvTXl2cF9SM2NVeFVidDJpMU1NMXZudjM5ZUk?oc=5\" target=\"_blank\">万博EVバス販売の「EVモーターズ・ジャパン」が事業停止・破産へ…21台導入の伊予鉄バス（あいテレビ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "納入先バス会社への実質的な影響",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 872787,
-                "title": "ＥＶモーターズ、破産手続きへ 万博バスの不具合響く：時事ドットコム - 時事ドットコム",
-                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzZ2FvRXdyVFEzUk9yY1ZYbVRzQllPbk9hRjY3RzN4LU9fdVpOUHB4emYtaXg1UTMyWXZqUWhDeXc3RmQ4SGhWLV9ZV0EyQ2dodjRSNjNBaGpLemRIY1VBQ3hQZw?oc=5",
-                "published": "Tue, 08 Dec 2026 02:02:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzZ2FvRXdyVFEzUk9yY1ZYbVRzQllPbk9hRjY3RzN4LU9fdVpOUHB4emYtaXg1UTMyWXZqUWhDeXc3RmQ4SGhWLV9ZV0EyQ2dodjRSNjNBaGpLemRIY1VBQ3hQZw?oc=5\" target=\"_blank\">ＥＶモーターズ、破産手続きへ 万博バスの不具合響く：時事ドットコム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
-                "site_name": "時事ドットコム",
-                "primary_category": "Corporate",
-                "reason": "万博EVバスの不具合と企業破産の因果関係",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 171991,
-                "title": "中国製EVが「バスの墓場」に…万博バスの販売元はなぜ経営破綻したのか？ (ダイヤモンド・オンライン) - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb1NoX0p6eVlSWWhaQW9Kbm5nX2RJRmVIeVpsUXBLSlZsdFBHd3NnT1ZZTHlxNkhNVEFjRVM5bi1kV2pKTjZQeE9vOUlxNS0xSFllUmY2ajFESWNIYktTdFdXMTVDRnV3QWN0Q2pZS1E1TmRmaU9OVG5aRDhDZHh6a0JDalUtNHhGQW05U2N3?oc=5",
-                "published": "Tue, 08 Dec 2026 09:34:03 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQb1NoX0p6eVlSWWhaQW9Kbm5nX2RJRmVIeVpsUXBLSlZsdFBHd3NnT1ZZTHlxNkhNVEFjRVM5bi1kV2pKTjZQeE9vOUlxNS0xSFllUmY2ajFESWNIYktTdFdXMTVDRnV3QWN0Q2pZS1E1TmRmaU9OVG5aRDhDZHh6a0JDalUtNHhGQW05U2N3?oc=5\" target=\"_blank\">中国製EVが「バスの墓場」に…万博バスの販売元はなぜ経営破綻したのか？ (ダイヤモンド・オンライン)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "破綻の原因についての深掘り解説",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 308789,
-                "title": "中国製「万博バス」ついに破産…67億円の巨額損失は誰が穴埋め？問われる選定責任の所在 - MSRweb",
-                "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DSGNEcy1tNUNVZnp5UlMxWUFHWUhvdzVJTlRHZS1hNV9idDQycWYtNjN6X2FGS0lxc3lXcjdDWlMwdExTQzZN?oc=5",
-                "published": "Tue, 08 Dec 2026 00:48:58 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DSGNEcy1tNUNVZnp5UlMxWUFHWUhvdzVJTlRHZS1hNV9idDQycWYtNjN6X2FGS0lxc3lXcjdDWlMwdExTQzZN?oc=5\" target=\"_blank\">中国製「万博バス」ついに破産…67億円の巨額損失は誰が穴埋め？問われる選定責任の所在</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MSRweb</font>",
-                "site_name": "MSRweb",
-                "primary_category": "Corporate",
-                "reason": "万博EVバス事業の責任論・解説",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 810925,
-                "title": "万博EVバス販売元が破産へ 負債総額約57億円、大阪メトロが導入も不具合相次ぐ - 産経ニュース",
-                "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VGxLVW1LY1lINEVWRUs2U1VvVHhmTk8zcHNELUsyTlhFRWF6YTcxT2tQVFdPSHRDWXNGSGkzeW91dk5QbnhQMlJmWVU2SXQ4ZnBVTXYxZEFFcXk4dkZSMjZkVHQ0NlA1RWJUVjN3bHlxTUJYa0E?oc=5",
-                "published": "Tue, 08 Dec 2026 01:45:18 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFA4VGxLVW1LY1lINEVWRUs2U1VvVHhmTk8zcHNELUsyTlhFRWF6YTcxT2tQVFdPSHRDWXNGSGkzeW91dk5QbnhQMlJmWVU2SXQ4ZnBVTXYxZEFFcXk4dkZSMjZkVHQ0NlA1RWJUVjN3bHlxTUJYa0E?oc=5\" target=\"_blank\">万博EVバス販売元が破産へ 負債総額約57億円、大阪メトロが導入も不具合相次ぐ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">産経ニュース</font>",
-                "site_name": "産経ニュース",
-                "primary_category": "Corporate",
-                "reason": "大手報道機関による破産報道",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 937155,
-                "title": "EVモーターズ・ジャパンが事業停止、スポンサー候補撤退で民事再生が困難に 品質問題で経営悪化 - carview!",
-                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1UweE82Q0VkSVU1TEZFUkZnUDU5SzdIM3BVdVBrUnBBYmw4NUl4SXJzX1liclJ4bDUzN3RqcE5pYmJrb3RkT1JnNU1zcTh4WFdfRXJVcWw3UHU4STZGRHhUSE9DbXdJUDBrQ1BqSWNJbHJuOWlnT2UxRkRwWWg0em5vX2RWenhX?oc=5",
-                "published": "Tue, 08 Dec 2026 23:18:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1UweE82Q0VkSVU1TEZFUkZnUDU5SzdIM3BVdVBrUnBBYmw4NUl4SXJzX1liclJ4bDUzN3RqcE5pYmJrb3RkT1JnNU1zcTh4WFdfRXJVcWw3UHU4STZGRHhUSE9DbXdJUDBrQ1BqSWNJbHJuOWlnT2UxRkRwWWg0em5vX2RWenhX?oc=5\" target=\"_blank\">EVモーターズ・ジャパンが事業停止、スポンサー候補撤退で民事再生が困難に 品質問題で経営悪化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-                "site_name": "carview!",
-                "primary_category": "Corporate",
-                "reason": "経営破綻の背景と品質問題",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 656865,
-                "title": "EVモーターズ・ジャパンのバス事業、イクヨが取得を見送る理由（ニュースイッチ） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YT3NjVHo3dndUTTVFTkVMTXRPQVN4LWt1d0tVRkNuRVRpNTRFOHBqclVSQ0NUdG4tM1A3aWdSdlJTQU12WEdfZVhkNXFNT0dCTE9EQzJVWnYtNEdGbHRSTzhaNG1wSnYwR0Uycm41Y3lOU25fVl83VzM5X3o2Zm8?oc=5",
-                "published": "Wed, 09 Dec 2026 00:45:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5YT3NjVHo3dndUTTVFTkVMTXRPQVN4LWt1d0tVRkNuRVRpNTRFOHBqclVSQ0NUdG4tM1A3aWdSdlJTQU12WEdfZVhkNXFNT0dCTE9EQzJVWnYtNEdGbHRSTzhaNG1wSnYwR0Uycm41Y3lOU25fVl83VzM5X3o2Zm8?oc=5\" target=\"_blank\">EVモーターズ・ジャパンのバス事業、イクヨが取得を見送る理由（ニュースイッチ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "事業譲渡不成立の要因分析",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 969814,
-                "title": "EVモーターズ・ジャパン 破産手続きへ 大阪・関西万博でEVバス不具合など（テレビ朝日系（ANN）） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05c1hKeDQzUUFoZHk3cjZNRWYzOXhReVFKWXcwYjNSSmlJZnhBdWlxNnFVZ0VaTXdMZ005ZXUzbEk5bXNhZ3FER2x5ZjVNeDl2cllLNlU5LVJqRU5CMVgyWTBKS1BhRWkydWFZTWRHN1pwR3lPMVh2cnVvRGNSaVE?oc=5",
-                "published": "Tue, 08 Dec 2026 21:15:35 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE05c1hKeDQzUUFoZHk3cjZNRWYzOXhReVFKWXcwYjNSSmlJZnhBdWlxNnFVZ0VaTXdMZ005ZXUzbEk5bXNhZ3FER2x5ZjVNeDl2cllLNlU5LVJqRU5CMVgyWTBKS1BhRWkydWFZTWRHN1pwR3lPMVh2cnVvRGNSaVE?oc=5\" target=\"_blank\">EVモーターズ・ジャパン 破産手続きへ 大阪・関西万博でEVバス不具合など（テレビ朝日系（ANN））</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "メディアによる破産報道",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 271551,
-                "title": "大阪メトロ「100億円調達」の代償 EVバス190台の大量導入はなぜ止められなかったのか？ メーカー破産で問われる調達責任 - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTk1QYkpnWDVmcFZ5VXFfaThIbTE1bUY2enNYSVliYzUxbU93b1pRbDdQY1JYOUFTOWtqSjJ2MlFBWWdHSkczT3EzTW1TYmNodndJNVJkbmlYSTRyNHpvTnBUaUR2NWs3SzY5TWpfeGJKNExRa01HTkkycXRmUkVfR2hhb2dkMUxO?oc=5",
-                "published": "Wed, 09 Dec 2026 00:13:49 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTk1QYkpnWDVmcFZ5VXFfaThIbTE1bUY2enNYSVliYzUxbU93b1pRbDdQY1JYOUFTOWtqSjJ2MlFBWWdHSkczT3EzTW1TYmNodndJNVJkbmlYSTRyNHpvTnBUaUR2NWs3SzY5TWpfeGJKNExRa01HTkkycXRmUkVfR2hhb2dkMUxO?oc=5\" target=\"_blank\">大阪メトロ「100億円調達」の代償 EVバス190台の大量導入はなぜ止められなかったのか？ メーカー破産で問われる調達責任</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate",
-                "reason": "公共調達と企業リスクの分析",
-                "score": 80,
-                "is_highly_important": true
-            },
-            {
-                "id": 61826,
-                "title": "万博EVバスの販売元が破産手続きに移行へ 大阪メトロは損害金の回収などが困難に - TVer",
-                "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCdlBiLXJvQ1NLNjVmWEFqWjlqZW5FWmlBUEZKZEppTkQ2bkdpdVd4S0tLNGM3MXppWlFOSmVTSXBEaW9aaDJZclB2TQ?oc=5",
-                "published": "Wed, 09 Dec 2026 00:35:10 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCdlBiLXJvQ1NLNjVmWEFqWjlqZW5FWmlBUEZKZEppTkQ2bkdpdVd4S0tLNGM3MXppWlFOSmVTSXBEaW9aaDJZclB2TQ?oc=5\" target=\"_blank\">万博EVバスの販売元が破産手続きに移行へ 大阪メトロは損害金の回収などが困難に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVer</font>",
-                "site_name": "TVer",
-                "primary_category": "Corporate",
-                "reason": "公共機関への損害影響",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 323582,
-                "title": "EVバス190台の失敗から何を学ぶか――大阪メトロが見直す新技術の導入ルール - merkmal-biz.jp",
-                "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNanNpcVAxTkpPdWlvT0pCT0RXcmJrZEVCX013a1RHdnByV2k3S0V3emZXOXFCdUVZa2ZqSkFfcV9IanVFb1cxenFn?oc=5",
-                "published": "Tue, 08 Dec 2026 20:16:58 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNanNpcVAxTkpPdWlvT0pCT0RXcmJrZEVCX013a1RHdnByV2k3S0V3emZXOXFCdUVZa2ZqSkFfcV9IanVFb1cxenFn?oc=5\" target=\"_blank\">EVバス190台の失敗から何を学ぶか――大阪メトロが見直す新技術の導入ルール</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">merkmal-biz.jp</font>",
-                "site_name": "merkmal-biz.jp",
                 "primary_category": "Policy",
-                "reason": "調達ルールの見直し事例",
-                "score": 75,
+                "reason": "欧州政策除外という日本車への打撃を報じる重要速報。",
+                "score": 90,
+                "is_highly_important": true
+            },
+            {
+                "id": 664282,
+                "title": "トヨタ自動車のEV「bZ4X」（共同） - 日本車、迫られる事業戦略の修正 欧州EV優遇策除外の公算 - 写真・画像(1/1) - 西日本新聞me",
+                "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qelpNdkwwd0l0OFlmQ3JURzJEc0ZaZTltUWh1bVRTTDFhNGx4TGJ1S1I3cEF6RXlkMmxWemFfdlRmMlFHUDFzRVA3dE53OUh4d1JMNklBOA?oc=5",
+                "published": "Sat, 12 Dec 2026 06:25:15 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qelpNdkwwd0l0OFlmQ3JURzJEc0ZaZTltUWh1bVRTTDFhNGx4TGJ1S1I3cEF6RXlkMmxWemFfdlRmMlFHUDFzRVA3dE53OUh4d1JMNklBOA?oc=5\" target=\"_blank\">トヨタ自動車のEV「bZ4X」（共同） - 日本車、迫られる事業戦略の修正 欧州EV優遇策除外の公算 - 写真・画像(1/1)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">西日本新聞me</font>",
+                "site_name": "西日本新聞me",
+                "primary_category": "Policy",
+                "reason": "日本車の戦略修正を報じる重要ニュース（写真版）。",
+                "score": 85,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "不具合多発によるブランド毀損と社会的信用の失墜が事業停止の決定打",
-                "スポンサー選定における資産評価の乖離と交渉決裂が再生の道を閉ざした",
-                "万博案件での大量納入と技術的トラブルが経営の脆弱性を露呈させ、負債が拡大した"
+                "EUの産業促進法案において、域外生産の日本車がEV優遇措置から除外される公算が大きく、販売競争で著しく不利な状況となる。",
+                "HV販売の依存度が高い日本メーカーにとって、現地の厳しい排出規制をクリアできず、30年以降に制裁金が課されるリスクが浮上している。",
+                "欧州市場での生き残りをかけ、現地生産体制の再構築や電動化戦略の抜本的な修正を迫られるという構造的な課題に直面している。"
             ],
-            "insight": "本件は、単なるスタートアップの失敗ではない。補助金頼みの需要予測と中国OEM調達への過度な依存が招いた『品質管理の真空地帯』が露呈した典型例だ。特にインフラとして信頼性が最優先される公共交通市場において、不具合への対応スピードとガバナンスの甘さが致命的な信用リスクを生んだ。今後の商用EV普及において、製造責任の所在と供給網の質的担保が最重要課題となるだろう。"
+            "insight": "これは単なる貿易障壁の問題ではなく、欧州が『環境政策』を盾に『産業回帰』を強行する生存戦略の一環です。日本勢の強みであるHVを間接的に規制し、地場産業のEVへ市場転換を強いる構造的な罠に嵌まりつつあります。生産拠点の現地化だけでは不十分であり、供給網全体での「欧州化」か、あるいはEV以外の脱炭素技術（e-fuel等）への執拗なロビー活動によるルール再定義という、極めて高度な外交・事業戦略が今まさに問われています。"
         }
     },
     {
-        "topic_name": "EV関連技術の輸出管理強化",
+        "topic_name": "英国による中国製EVへの輸入関税引き上げ検討",
         "article_ids": [
-            568108,
-            693047
+            70153,
+            238755
         ],
         "articles": [
             {
-                "id": 568108,
-                "title": "軍民技術 輸出管理強化へ ＥＶ電池や半導体製造 政府、１月末開始 - 琉球新報デジタル",
-                "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UTXMtMVdOcUQ4SmkyWDJwRmowcERjb3BtUlVFWldWUHgtT1dxTXlwOHB0aWo0TkpvRm5BTVBLMzNaZUZXVjZ3ZXRtRk1QLUxxQnpPb1VnUXRKYmp3NS1nUQ?oc=5",
-                "published": "Tue, 08 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UTXMtMVdOcUQ4SmkyWDJwRmowcERjb3BtUlVFWldWUHgtT1dxTXlwOHB0aWo0TkpvRm5BTVBLMzNaZUZXVjZ3ZXRtRk1QLUxxQnpPb1VnUXRKYmp3NS1nUQ?oc=5\" target=\"_blank\">軍民技術 輸出管理強化へ ＥＶ電池や半導体製造 政府、１月末開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">琉球新報デジタル</font>",
-                "site_name": "琉球新報デジタル",
+                "id": 70153,
+                "title": "英国が中国製ＥＶ関税引き上げへ、ＥＵ産業保護政策に足並み(サーチナ) - Yahoo!ファイナンス",
+                "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWlIMzFWYkJCc0JycndqOVlVb1NYVk1zZlgwX1JpT2llYW5BWndkOXU1ekc3aG1OTGJ4Qm5XTEpWY2VhMW1oclpDaGFxMlhFRUNmdWs5WHdqX2d1bk4ya2lYb242c2FXYzFDSHNkRFA1N1E3eG5OdXFOM2NZZzQ3U0pKdl8yUkE?oc=5",
+                "published": "Fri, 11 Dec 2026 09:30:20 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWlIMzFWYkJCc0JycndqOVlVb1NYVk1zZlgwX1JpT2llYW5BWndkOXU1ekc3aG1OTGJ4Qm5XTEpWY2VhMW1oclpDaGFxMlhFRUNmdWs5WHdqX2d1bk4ya2lYb242c2FXYzFDSHNkRFA1N1E3eG5OdXFOM2NZZzQ3U0pKdl8yUkE?oc=5\" target=\"_blank\">英国が中国製ＥＶ関税引き上げへ、ＥＵ産業保護政策に足並み(サーチナ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ファイナンス</font>",
+                "site_name": "Yahoo!ファイナンス",
                 "primary_category": "Policy",
-                "reason": "電池技術の輸出管理強化、経済安全保障",
+                "reason": "英国の対中EV関税引き上げは世界的な貿易障壁動向として重要。",
                 "score": 90,
                 "is_highly_important": true
             },
             {
-                "id": 693047,
-                "title": "政府、EV電池など6技術の輸出管理を強化 中国のレアアース規制に対応 - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeHFQSFJTcG8wV253Tk9OcmFZY2NVUlhHVHg4UXZPUWkxckc0ZzhHSTBXM18zel84WGI0cWFCOFFKSDRZNEJrOFZTX1d2Wno5SXl0VWNtTTk0U2NMbk1SQmFFX3hHOE5GbFBEWUFGd0pERDBN?oc=5",
-                "published": "Tue, 08 Dec 2026 06:35:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeHFQSFJTcG8wV253Tk9OcmFZY2NVUlhHVHg4UXZPUWkxckc0ZzhHSTBXM18zel84WGI0cWFCOFFKSDRZNEJrOFZTX1d2Wno5SXl0VWNtTTk0U2NMbk1SQmFFX3hHOE5GbFBEWUFGd0pERDBN?oc=5\" target=\"_blank\">政府、EV電池など6技術の輸出管理を強化 中国のレアアース規制に対応</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
+                "id": 238755,
+                "title": "英政府、中国製EVの輸入関税引き上げを検討 EUとの連携視野 - TradingView",
+                "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VbDlhS1B5UFFPMDltRVZlc1VlSDVFbks4cVBOVzByazVfVV9Hc2ZpQ1FwSmRqMXRmX0lEeGdkUmdzdUdmWVRLWWVGQU9PY3NVcFloYk1iZ2JLZVpWaG1Pdk5GQmFyMUc5TElZdVA5WXU?oc=5",
+                "published": "Fri, 11 Dec 2026 06:25:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5VbDlhS1B5UFFPMDltRVZlc1VlSDVFbks4cVBOVzByazVfVV9Hc2ZpQ1FwSmRqMXRmX0lEeGdkUmdzdUdmWVRLWWVGQU9PY3NVcFloYk1iZ2JLZVpWaG1Pdk5GQmFyMUc5TElZdVA5WXU?oc=5\" target=\"_blank\">英政府、中国製EVの輸入関税引き上げを検討 EUとの連携視野</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+                "site_name": "TradingView",
                 "primary_category": "Policy",
-                "reason": "輸出管理強化とレアアース規制対応",
-                "score": 90,
+                "reason": "国際的なEV関税引き上げ検討。貿易政策として重要。",
+                "score": 85,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "外為法に基づき、EV電池や半導体製造装置関連の6技術を輸出管理の事前報告対象に追加（1月30日施行）",
-                "米国・韓国など27カ国を除く国・地域（中国・ロシア等）への技術移転を厳格に監視・把握する枠組みを強化",
-                "中国のレアアース輸出規制に対する経済安全保障上の防衛策であり、ロシアへの迂回輸出阻止も視野に入れた措置"
+                "英国政府による中国製EVへの追加関税検討の浮上",
+                "EUの対中EV保護政策との足並み揃えによる市場分断の回避",
+                "地政学的リスクの高まりに伴う英国自動車産業の防衛戦略へのシフト"
             ],
-            "insight": "単なる輸出管理の枠組み追加に留まらず、日本企業がサプライチェーン再編を迫られる『地政学リスクの顕在化』を意味します。特に中国への依存度が高いEV・半導体分野での技術移転が厳格化されることで、企業のグローバル戦略は「効率化」から「リスク極小化」への転換を余儀なくされ、調達網や生産拠点のデカップリングが加速するでしょう。"
+            "insight": "英国のこの動きは、ポストEUにおける経済的自律性の維持と、対中強硬姿勢を強める西側諸国のサプライチェーン包囲網への帰順を示唆しています。単なる関税引き上げに留まらず、中国メーカーの現地生産化（ローカライゼーション）を強制する圧力が強まり、欧州市場全体での中国製EVに対する非関税障壁の構築が加速する予兆と捉えるべきです。"
         }
     },
     {
-        "topic_name": "EUのEV優遇策からの日本企業除外",
+        "topic_name": "ホンダ新社長就任と日産連携",
         "article_ids": [
-            297589,
-            884374
+            46718,
+            149616
         ],
         "articles": [
             {
-                "id": 297589,
-                "title": "日本製EV「優遇対象外」合意 欧州議会、部品は余地（共同通信） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZW5Nd2ROTmlQdTN4TWNtUm9KbjYxZnlsRW9NZXhKZWVfV2ptZDFDWVBMUXlCOG5ucHBsZVBOcFRCbjg5bzEyWl9SZ3VXUHFHQlhKV1lpZ0VGUUFKbVlDVU9HRDlFZ1ZjZ2IzcDhpUkd3VjRzSzNBREFvdlBDdWs?oc=5",
-                "published": "Tue, 08 Dec 2026 20:51:41 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9xZW5Nd2ROTmlQdTN4TWNtUm9KbjYxZnlsRW9NZXhKZWVfV2ptZDFDWVBMUXlCOG5ucHBsZVBOcFRCbjg5bzEyWl9SZ3VXUHFHQlhKV1lpZ0VGUUFKbVlDVU9HRDlFZ1ZjZ2IzcDhpUkd3VjRzSzNBREFvdlBDdWs?oc=5\" target=\"_blank\">日本製EV「優遇対象外」合意 欧州議会、部品は余地（共同通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "EUの対日EV政策・貿易摩擦リスク",
-                "score": 90,
+                "id": 46718,
+                "title": "49歳新社長に託された「ホンダの逆襲」 破談後も日産と「車の頭脳」を分け合うワケ（1/4 ページ） - ITmedia",
+                "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EUHU0ZXB0OFROb0J3VGh0TFMzU0dUMGRHVFBmek5Ibkw5WXdaWEd4YnprMFh2enVkSkFEUVhVb1BRU1I5cTBOX3VXVlBXU1RMS0RISExCeEtiLVRYaEttQ1h3VUM5Zm0yWEFNUjBlWUdOUQ?oc=5",
+                "published": "Fri, 11 Dec 2026 23:15:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5EUHU0ZXB0OFROb0J3VGh0TFMzU0dUMGRHVFBmek5Ibkw5WXdaWEd4YnprMFh2enVkSkFEUVhVb1BRU1I5cTBOX3VXVlBXU1RMS0RISExCeEtiLVRYaEttQ1h3VUM5Zm0yWEFNUjBlWUdOUQ?oc=5\" target=\"_blank\">49歳新社長に託された「ホンダの逆襲」 破談後も日産と「車の頭脳」を分け合うワケ（1/4 ページ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ITmedia</font>",
+                "site_name": "ITmedia",
+                "primary_category": "Corporate",
+                "reason": "ホンダの経営戦略転換と日産との提携に関する中核情報。",
+                "score": 95,
                 "is_highly_important": true
             },
             {
-                "id": 884374,
-                "title": "EUのEV優遇法案、欧州議会も日本製除外案 年明け以降に最終協議 - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWHBRM1VZd0NGTEJHaTc1MnhYUGFFVFljN0gtdy1CVkNlOXY4M0hvN0x6eHlKNHlzanJkbXAwd3ZnZDRoX09nUXY2UUVoUWdndllXUlRYRV9sT01oQ1dXTXdHU0tTM3E3QzJFNA?oc=5",
-                "published": "Tue, 08 Dec 2026 21:25:15 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWHBRM1VZd0NGTEJHaTc1MnhYUGFFVFljN0gtdy1CVkNlOXY4M0hvN0x6eHlKNHlzanJkbXAwd3ZnZDRoX09nUXY2UUVoUWdndllXUlRYRV9sT01oQ1dXTXdHU0tTM3E3QzJFNA?oc=5\" target=\"_blank\">EUのEV優遇法案、欧州議会も日本製除外案 年明け以降に最終協議</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Policy",
-                "reason": "国際間のEV貿易政策交渉",
-                "score": 90,
+                "id": 149616,
+                "title": "ホンダ次期社長に49歳の四竈 真人氏が就任へ。目標はただひとつ、「ワクワクするホンダの復活」。技術畑出身だけに画期的な製品づくりが期待される - https://intensive911.com/",
+                "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wWlllWnFPNkxZdnRYTzViakdhdUJJdFlsUnFhZy1aM3pWZFV5SGhCNGFIQzhVWkpoWHE0UnRJTWh5SEUxb18xalVEdXNINGVVbTRYUk1sSnBGWFRDd3hPS2FoZ1ZWZm5JMmVSaVhzYw?oc=5",
+                "published": "Fri, 11 Dec 2026 11:40:41 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE8wWlllWnFPNkxZdnRYTzViakdhdUJJdFlsUnFhZy1aM3pWZFV5SGhCNGFIQzhVWkpoWHE0UnRJTWh5SEUxb18xalVEdXNINGVVbTRYUk1sSnBGWFRDd3hPS2FoZ1ZWZm5JMmVSaVhzYw?oc=5\" target=\"_blank\">ホンダ次期社長に49歳の四竈 真人氏が就任へ。目標はただひとつ、「ワクワクするホンダの復活」。技術畑出身だけに画期的な製品づくりが期待される</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://intensive911.com/</font>",
+                "site_name": "https://intensive911.com/",
+                "primary_category": "Corporate",
+                "reason": "ホンダの経営体制変更に伴う戦略的方向性の確認。",
+                "score": 85,
                 "is_highly_important": true
             }
         ],
-        "is_grouped": true,
+        "is_grouped": false,
         "analysis": {
             "summary_points": [
-                "EU産業促進法（IAA）における日本製EVの優遇除外が欧州議会で合意",
-                "域内生産車両への優先権確立を狙う保護主義的姿勢の明確化",
-                "一方で部品供給については一定の柔軟性を維持し、域内産業への実利を考慮"
+                "49歳の技術系リーダー四竈真人氏を次期社長に抜擢し、意思決定の迅速化と開発現場主導の体制へ転換",
+                "EV戦略の急進的な失敗を認め、当面はハイブリッド車（HV）を軸とした現実的な収益基盤の再構築を優先",
+                "SDV（ソフトウェア定義型車両）や自動運転の知見を活かしつつ、組織内の官僚主義を排した「ワクワクするホンダ」の復活を掲げる"
             ],
-            "insight": "本件は単なる貿易障壁ではなく、EVのコモディティ化とソフト・電池競争を見据えた欧州の『産業防衛戦』です。日欧が市場を囲い込み、無駄な重複投資を重ねれば、巨大市場を持つ中国勢を利するだけ。個別の補助金論争を超え、SDV基盤や標準化で日欧が戦略的提携を図らなければ、自動車産業における中長期的な欧州の競争力維持すら危うい状況です。"
+            "insight": "ホンダのトップ交代は単なる若返りではない。急激なEVシフトがもたらした巨額赤字という「技術的敗北」に対する組織的回答だ。エンジニアリング原点回帰とHVへの回帰は、市場の現実を直視した生存戦略に他ならない。課題は、複雑化したグローバル事業体制を整理し、SDV開発で遅れをとるテスラや中国勢に対し、いかに機動力を取り戻せるかにある。"
         }
     }
 ]

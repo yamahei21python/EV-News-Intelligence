@@ -1,0 +1,36 @@
+[
+    {
+        "topic_name": "EVモーターズ・ジャパンの事業停止と破産手続き",
+        "article_ids": [
+            141299,
+            560878
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "欧州連合（EU）のEV優遇策からの日本車除外と事業戦略への影響",
+        "article_ids": [
+            791717,
+            477597,
+            314483,
+            664282
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "英国による中国製EVへの輸入関税引き上げ検討",
+        "article_ids": [
+            70153,
+            238755
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "ホンダの次期社長交代と日産との提携関係",
+        "article_ids": [
+            46718,
+            149616
+        ],
+        "is_grouped": false
+    }
+]
