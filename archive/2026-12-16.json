@@ -1,0 +1,416 @@
+[
+    {
+        "topic_name": "EVへの重量税加算導入",
+        "article_ids": [
+            37255,
+            740912,
+            870307,
+            429093,
+            410208,
+            865191,
+            610952,
+            485522,
+            547037,
+            222915,
+            489026,
+            71731,
+            777971,
+            860098
+        ],
+        "articles": [
+            {
+                "id": 37255,
+                "title": "EV車の重さに応じ税負担増 方針 - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MbHVud2ZqQVJLY0lmOGxiMWFsNENieWVkcEdvVy1jNUFfUTZaSG1qREg2bVRmVDBQQ1k5d2pDdTM4OGd4TEhGZTluOTd1Ujl6?oc=5",
+                "published": "Wed, 16 Dec 2026 06:14:27 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MbHVud2ZqQVJLY0lmOGxiMWFsNENieWVkcEdvVy1jNUFfUTZaSG1qREg2bVRmVDBQQ1k5d2pDdTM4OGd4TEhGZTluOTd1Ujl6?oc=5\" target=\"_blank\">EV車の重さに応じ税負担増 方針</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "EV重量税に関する重要な政策動向のため。",
+                "score": 90,
+                "is_highly_important": true
+            },
+            {
+                "id": 740912,
+                "title": "EVに最大年9400円税金上乗せへ 重量に応じて加算 軽は3千円 [予算・税制] - 朝日新聞",
+                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weFFZY1ZyQW9rd082R3JVTUZncEhzalNnTThxSFBwQ1lJNEVPalpweUIxSUpQNUVybS1HNHVuSUVzeG9MaWhmREZBMFdwMy1VLWppNGtpNnJSZThYYmdMQXNRNF9lZ3c?oc=5",
+                "published": "Wed, 16 Dec 2026 06:34:11 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5weFFZY1ZyQW9rd082R3JVTUZncEhzalNnTThxSFBwQ1lJNEVPalpweUIxSUpQNUVybS1HNHVuSUVzeG9MaWhmREZBMFdwMy1VLWppNGtpNnJSZThYYmdMQXNRNF9lZ3c?oc=5\" target=\"_blank\">EVに最大年9400円税金上乗せへ 重量に応じて加算 軽は3千円 [予算・税制]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
+                "site_name": "朝日新聞",
+                "primary_category": "Policy",
+                "reason": "EV重量税の具体的増税額が明確化されたため。",
+                "score": 90,
+                "is_highly_important": true
+            },
+            {
+                "id": 870307,
+                "title": "【最大年9,400円増】EV・PHVに「重さに応じた新税」導入へ。2028年5月からの車検で適用 - MSRweb",
+                "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9EZkVVbjRfSUE4QXVQOWkzVXRzSWZpTXRYTXRHaUVYaG84WXlFZThpVVR1X1VTQV9xY3lnV2J1WG5tYUNxVjlR?oc=5",
+                "published": "Wed, 16 Dec 2026 05:57:57 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9EZkVVbjRfSUE4QXVQOWkzVXRzSWZpTXRYTXRHaUVYaG84WXlFZThpVVR1X1VTQV9xY3lnV2J1WG5tYUNxVjlR?oc=5\" target=\"_blank\">【最大年9,400円増】EV・PHVに「重さに応じた新税」導入へ。2028年5月からの車検で適用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MSRweb</font>",
+                "site_name": "MSRweb",
+                "primary_category": "Policy",
+                "reason": "新税導入時期等の詳細情報が含まれるため。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 429093,
+                "title": "【速報】EV新税、最大9400円 - 47NEWS",
+                "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QVHN5bUFDN1JrYkROdS1GSnJibnpvdHRROFZhMVM2NktwZE9PcjR1UjFmTFRoaHlTZDdsM003UHF6TmhpTDhBdGRkRQ?oc=5",
+                "published": "Wed, 16 Dec 2026 04:46:02 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QVHN5bUFDN1JrYkROdS1GSnJibnpvdHRROFZhMVM2NktwZE9PcjR1UjFmTFRoaHlTZDdsM003UHF6TmhpTDhBdGRkRQ?oc=5\" target=\"_blank\">【速報】EV新税、最大9400円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
+                "site_name": "47NEWS",
+                "primary_category": "Policy",
+                "reason": "新税に関する速報。重要。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 410208,
+                "title": "EV重量税加算、最大年9400円 28年5月開始、軽は一律3000円 政府・与党（時事通信） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44MDdSRTN2cHBVdEdIbHREMGk4dkJaZWlvMjltc3hwd1h1OGthUEsyU2ZSeVp6WmsxNjNfajRZMHdjZkJKQjluSjRtNFpTRmlsSXVNUFdPUm9FRmdyamc2blJYX3UyYU5YajA3NmhWLU9WQjBYUGE5ODNkNDN6QTQ?oc=5",
+                "published": "Wed, 16 Dec 2026 02:33:45 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE44MDdSRTN2cHBVdEdIbHREMGk4dkJaZWlvMjltc3hwd1h1OGthUEsyU2ZSeVp6WmsxNjNfajRZMHdjZkJKQjluSjRtNFpTRmlsSXVNUFdPUm9FRmdyamc2blJYX3UyYU5YajA3NmhWLU9WQjBYUGE5ODNkNDN6QTQ?oc=5\" target=\"_blank\">EV重量税加算、最大年9400円 28年5月開始、軽は一律3000円 政府・与党（時事通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "新税に関する主要な報道のため重要。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 865191,
+                "title": "自動車重量税のEV特例加算、登録車は4200～9400円 軽は3000円 2028年5月以降の車検から（日刊自動車新聞） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LOVhBRlgwaU5vUE9oRDd3WHdsbFlGNjhTWVlFT2J0eVJGRXpJRXk3UUVIekd6Qm9ZTGgxemlHYTRLTV9KRXI0eHh3eTJlb09FMVYzNmdRdzQ5dmRYTXBOSHVSeXhXSUlLMEQ2bFh6Y0VISDhSWXZ6R18tUUlCa00?oc=5",
+                "published": "Wed, 16 Dec 2026 06:37:12 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9LOVhBRlgwaU5vUE9oRDd3WHdsbFlGNjhTWVlFT2J0eVJGRXpJRXk3UUVIekd6Qm9ZTGgxemlHYTRLTV9KRXI0eHh3eTJlb09FMVYzNmdRdzQ5dmRYTXBOSHVSeXhXSUlLMEQ2bFh6Y0VISDhSWXZ6R18tUUlCa00?oc=5\" target=\"_blank\">自動車重量税のEV特例加算、登録車は4200～9400円 軽は3000円 2028年5月以降の車検から（日刊自動車新聞）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "日刊自動車新聞による精緻な報道。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 610952,
+                "title": "EVに年3000～9400円の税加算へ 重量に応じ 政府・与党（テレビ朝日系（ANN）） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pSnFqTU94aFM2R0Q3X0RmajBVMzU1cTVuMldRcGhidFJKYnRlNEtkTFh6TjJkZzMwQ0ZSN3dsVnZpLTJsb0Y2bUVHeGlxY1hWWmxjM1dvdk04RWZMS3k1ZnRXbVBPM0tSbDNXYkVKYTBpbVhNU2NyVFhEckQwdmc?oc=5",
+                "published": "Wed, 16 Dec 2026 04:54:36 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9pSnFqTU94aFM2R0Q3X0RmajBVMzU1cTVuMldRcGhidFJKYnRlNEtkTFh6TjJkZzMwQ0ZSN3dsVnZpLTJsb0Y2bUVHeGlxY1hWWmxjM1dvdk04RWZMS3k1ZnRXbVBPM0tSbDNXYkVKYTBpbVhNU2NyVFhEckQwdmc?oc=5\" target=\"_blank\">EVに年3000～9400円の税加算へ 重量に応じ 政府・与党（テレビ朝日系（ANN））</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "政府方針の報道であり重要。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 485522,
+                "title": "EV重量税最大9400円上乗せ、28年5月車検から ガソリン車との公平性重視 - BigGo ファイナンス",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTEdvbTNqdDJjM1o3RW1lQTNQdkd2dTBxSUR4SEhKdHpySUtKSDhDWWlYZVgxUnQtWGZXNWphV0lsaklSN0hzVGkwVFdNeEFvUjg1WUlGdUlTTjBhbFdiOVhSMkFDWnVzcG40TGo2UWlmRkZJ?oc=5",
+                "published": "Wed, 16 Dec 2026 04:55:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBtTEdvbTNqdDJjM1o3RW1lQTNQdkd2dTBxSUR4SEhKdHpySUtKSDhDWWlYZVgxUnQtWGZXNWphV0lsaklSN0hzVGkwVFdNeEFvUjg1WUlGdUlTTjBhbFdiOVhSMkFDWnVzcG40TGo2UWlmRkZJ?oc=5\" target=\"_blank\">EV重量税最大9400円上乗せ、28年5月車検から ガソリン車との公平性重視</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+                "site_name": "BigGo ファイナンス",
+                "primary_category": "Policy",
+                "reason": "税制変更の社会的影響を説明する報道。",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 547037,
+                "title": "【速報】政府・与党は、重さに応じた電気自動車（ＥＶ）に対する新税について、最大年９４００円とする方針を固めた - 時事ドットコム",
+                "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0ZW1zWW5kUGt0bi1nMXpQUnVYcjhaZW5VTV9wMldGMlRVV2w5ME8wYWNuTjloTTNqcFhmSFJQQTRhbjVzYVlWNXl5bWRMVFBqVWNRS0dWeWZrQ2NudEdRTUFpOERzUQ?oc=5",
+                "published": "Wed, 16 Dec 2026 02:29:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0ZW1zWW5kUGt0bi1nMXpQUnVYcjhaZW5VTV9wMldGMlRVV2w5ME8wYWNuTjloTTNqcFhmSFJQQTRhbjVzYVlWNXl5bWRMVFBqVWNRS0dWeWZrQ2NudEdRTUFpOERzUQ?oc=5\" target=\"_blank\">【速報】政府・与党は、重さに応じた電気自動車（ＥＶ）に対する新税について、最大年９４００円とする方針を固めた</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
+                "site_name": "時事ドットコム",
+                "primary_category": "Policy",
+                "reason": "政府方針の速報。重要。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 222915,
+                "title": "○ＥＶ重量税加算、最大年９４００円 - 時事通信ニュース",
+                "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DSFNzUXgxY24yQXc5bGxuZlpNTHV2M3R2NDRxeTEzM2p1NGJybnZGSElZSWRqSmNQWk53TVQ2ZlppY0xacUtBRG5HaDdHZkhDa29aag?oc=5",
+                "published": "Wed, 16 Dec 2026 02:50:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DSFNzUXgxY24yQXc5bGxuZlpNTHV2M3R2NDRxeTEzM2p1NGJybnZGSElZSWRqSmNQWk53TVQ2ZlppY0xacUtBRG5HaDdHZkhDa29aag?oc=5\" target=\"_blank\">○ＥＶ重量税加算、最大年９４００円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事通信ニュース</font>",
+                "site_name": "時事通信ニュース",
+                "primary_category": "Policy",
+                "reason": "重量税加算の重要速報。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 489026,
+                "title": "EVに追加の税負担導入へ 重量により年3000～9400円 - Howl.Link",
+                "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZeHg5RW5LNDd0YlJSc1E5SjhFdkpjX051bl82cENRa2hqZE8yOWFKNktvX2pXb0FDVkZj?oc=5",
+                "published": "Wed, 16 Dec 2026 09:17:49 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZeHg5RW5LNDd0YlJSc1E5SjhFdkpjX051bl82cENRa2hqZE8yOWFKNktvX2pXb0FDVkZj?oc=5\" target=\"_blank\">EVに追加の税負担導入へ 重量により年3000～9400円</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+                "site_name": "Howl.Link",
+                "primary_category": "Policy",
+                "reason": "税制動向のまとめ報道。",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 71731,
+                "title": "EV新税、最大9400円に 28年5月、重量税に上乗せ - NEWSjp",
+                "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DT2lFRFprX3JlQ2JOcEJkRTduYWpzaTRCQjJSUHBuRDgtZkFidVQ1bkJybjVLMDA3YV80eHJqYnpyYk1uTzNmNDlCRGlhZw?oc=5",
+                "published": "Wed, 16 Dec 2026 05:29:46 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DT2lFRFprX3JlQ2JOcEJkRTduYWpzaTRCQjJSUHBuRDgtZkFidVQ1bkJybjVLMDA3YV80eHJqYnpyYk1uTzNmNDlCRGlhZw?oc=5\" target=\"_blank\">EV新税、最大9400円に 28年5月、重量税に上乗せ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NEWSjp</font>",
+                "site_name": "NEWSjp",
+                "primary_category": "Policy",
+                "reason": "EV税制の重要ニュース。",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 777971,
+                "title": "EV重量税で年4200〜9400円加算、軽は3000円 政府・与党 - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSkgxa0xRdHUta1dZYzB0cXpDUThDUWNKdFQwRm9qTzVYbTFVTGxSTGppSi03c2pOb3FHOG1jZ0lxdDZ5V3JPekVmVlNPY1lQSHJCbndlSXdlelVQMGJJbFVoOW05Yzh2a3k0OQ?oc=5",
+                "published": "Wed, 16 Dec 2026 00:26:05 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5NSkgxa0xRdHUta1dZYzB0cXpDUThDUWNKdFQwRm9qTzVYbTFVTGxSTGppSi03c2pOb3FHOG1jZ0lxdDZ5V3JPekVmVlNPY1lQSHJCbndlSXdlelVQMGJJbFVoOW05Yzh2a3k0OQ?oc=5\" target=\"_blank\">EV重量税で年4200〜9400円加算、軽は3000円 政府・与党</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "site_name": "日本経済新聞",
+                "primary_category": "Policy",
+                "reason": "日経による税制方針の確度の高い報道。",
+                "score": 90,
+                "is_highly_important": true
+            },
+            {
+                "id": 860098,
+                "title": "ＥＶは車体の重さに応じて税負担、２８年５月から最大年９４００円上乗せ…ＰＨＶはＥＶの半額に (読売新聞オンライン) - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEx5YjhXdjUyVGJ0YUhsVkltVzVnZUczX1U4Yl9JeXBnLTFQdURsRW5va2d2ZzZQaDZYdE5jSVh5SlFVcm9KdDhMY3lRdlc2bnBVVXRYQTRGUlJ1c3VsMmQzLVByYXFuWG4tOFB5VENhTWtuOVd3RlQxQnNhcGMtZmcwRXRUMzMwZFQ0T0pB?oc=5",
+                "published": "Wed, 16 Dec 2026 01:00:38 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEx5YjhXdjUyVGJ0YUhsVkltVzVnZUczX1U4Yl9JeXBnLTFQdURsRW5va2d2ZzZQaDZYdE5jSVh5SlFVcm9KdDhMY3lRdlc2bnBVVXRYQTRGUlJ1c3VsMmQzLVByYXFuWG4tOFB5VENhTWtuOVd3RlQxQnNhcGMtZmcwRXRUMzMwZFQ0T0pB?oc=5\" target=\"_blank\">ＥＶは車体の重さに応じて税負担、２８年５月から最大年９４００円上乗せ…ＰＨＶはＥＶの半額に (読売新聞オンライン)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "読売新聞による税制方針報道。重要。",
+                "score": 90,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "2028年5月よりEV/PHVに対して車両重量に応じた自動車重量税の特例加算を開始",
+                "税額は重量別に段階的加算（最大年9,400円）とし、PHVはEVの半額に設定",
+                "ガソリン税を負担しないEVへの公平性確保が目的であり、今後、自動車税（種別割）の重量課税化も視野に入れる方針"
+            ],
+            "insight": "EVの道路インフラ貢献度を重量ベースで直接徴収する『受益者負担原則』への回帰です。特筆すべきは、PHVを「ガソリン税の既負担」としてEVの半額に抑える点。これにより、BEV普及期における税収の穴埋めと同時に、既存の燃料課税エコシステムとの整合性を強引に接続する過渡期的な制度設計が見て取れます。"
+        }
+    },
+    {
+        "topic_name": "経産省EV補助金再開",
+        "article_ids": [
+            251542
+        ],
+        "articles": [
+            {
+                "id": 251542,
+                "title": "経産省がEV補助金を来年1月再開で調整（共同通信） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rc09Ddi13Z1VZYlFYcEpQMHdBUzV1ZFNSY3VRR1dzY1NZLUZOX1d2TVNqX3lSZVFpSmNiUkhkc1JKcGEzemYybHltZnR0WUY5OElRYWgzSUxNaWs3c05QbTgzdlV4Zm1XY3RGZTc1azhlY0FxcV9LUGNKTWUwTVk?oc=5",
+                "published": "Wed, 16 Dec 2026 07:50:02 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5rc09Ddi13Z1VZYlFYcEpQMHdBUzV1ZFNSY3VRR1dzY1NZLUZOX1d2TVNqX3lSZVFpSmNiUkhkc1JKcGEzemYybHltZnR0WUY5OElRYWgzSUxNaWs3c05QbTgzdlV4Zm1XY3RGZTc1azhlY0FxcV9LUGNKTWUwTVk?oc=5\" target=\"_blank\">経産省がEV補助金を来年1月再開で調整（共同通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "補助金再開の政策動向。市場に直結するため重要。",
+                "score": 85,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": false,
+        "analysis": {
+            "summary_points": [
+                "EV補助金の来年1月再開が決定、ただし支給額は最大130万円から約78万円へ大幅減額",
+                "EV新税の導入が並行して進んでおり、インセンティブと課税のバランスによる市場への冷や水が懸念される",
+                "補助金依存の販売モデルが限界を迎える中、実質的なインフラ整備や車両価格の適正化が喫緊の課題"
+            ],
+            "insight": "EV補助金の減額再開は、単なる予算調整ではなく「市場自立への強制移行」のサインです。補助金ありきの需要はもはや薄く、今後はEV新税や車両価格、燃費との経済合理性比較といった厳しい現実が販売を直撃します。メーカーは単なる電動化の旗印だけでなく、EVならではの付加価値を再定義できなければ、日本市場での生き残りは極めて困難でしょう。"
+        }
+    },
+    {
+        "topic_name": "欧州EV優遇策における日本車除外問題",
+        "article_ids": [
+            326297,
+            440219
+        ],
+        "articles": [
+            {
+                "id": 326297,
+                "title": "【欧州EV優遇策】直談判、焦り強く 国内勢の打撃深刻 - 沖縄タイムス社",
+                "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLUFIaWNKZnpnLTRuWWsyNGJuZ3VCZTk5cmRIXzlISHU0OWZUcWJld2JXYVVSWDktRzlhb0x1a3B2UUZVSzFOX2tQTUZUbnVuZjFwUnRDcmNfNVZPNEE?oc=5",
+                "published": "Wed, 16 Dec 2026 01:17:50 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TLUFIaWNKZnpnLTRuWWsyNGJuZ3VCZTk5cmRIXzlISHU0OWZUcWJld2JXYVVSWDktRzlhb0x1a3B2UUZVSzFOX2tQTUZUbnVuZjFwUnRDcmNfNVZPNEE?oc=5\" target=\"_blank\">【欧州EV優遇策】直談判、焦り強く 国内勢の打撃深刻</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">沖縄タイムス社</font>",
+                "site_name": "沖縄タイムス社",
+                "primary_category": "Strategy",
+                "reason": "欧州の貿易摩擦と国内メーカーへの影響。",
+                "score": 75,
+                "is_highly_important": true
+            },
+            {
+                "id": 440219,
+                "title": "首相、EU首脳に日本製除外「懸念」伝える EV優遇策で対話継続：ニュース - 中日BIZナビ",
+                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyMF9qSlJPOVdXRkdBQld6TllSV1pSeGxJcEN1a0hoakcyYW5tUWV3X2NXZTFNVGdwSkViWEZDdTdPUV8wMU1jVFh2ekRncFM5M21DR1hxNk92bEJIdmJr?oc=5",
+                "published": "Wed, 16 Dec 2026 01:37:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyMF9qSlJPOVdXRkdBQld6TllSV1pSeGxJcEN1a0hoakcyYW5tUWV3X2NXZTFNVGdwSkViWEZDdTdPUV8wMU1jVFh2ekRncFM5M21DR1hxNk92bEJIdmJr?oc=5\" target=\"_blank\">首相、EU首脳に日本製除外「懸念」伝える EV優遇策で対話継続：ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中日BIZナビ</font>",
+                "site_name": "中日BIZナビ",
+                "primary_category": "Policy",
+                "reason": "政府間外交と関税/優遇策の交渉。重要。",
+                "score": 80,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "欧州のEV優遇策における日本車排除の動きが顕在化し、日本政府がトップ外交で対応へ",
+                "現地生産網を持たない日本メーカーにとって、域内優遇は競争力低下に直結する深刻な障壁",
+                "環境対応を名目とした実質的な「欧州内産業保護主義」の加速"
+            ],
+            "insight": "これは単純な補助金問題ではなく、欧州による『グリーン・プロテクトニズム（環境的保護主義）』の先鋭化です。欧州は域内サプライチェーンの囲い込みを狙っており、日本車を『黒船』として排除し域内メーカーの再起を待つ戦略。日本勢には現地生産比率の再考か、非EV領域を含む戦略的譲歩の引き出しが急務です。"
+        }
+    },
+    {
+        "topic_name": "東京大学とデンソーによる走行中充電技術の共同研究",
+        "article_ids": [
+            581470
+        ],
+        "articles": [
+            {
+                "id": 581470,
+                "title": "赤信号で止まるたび、バッテリーEVが充電される交通社会の実現へ ― 東京大学×デンソーが描く「走るほど、満ちる社会」― - carview!",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2VzYWJDWi1IZkpzbWNkY0dwdHFDbVF3MmVJeThrOFZpbWZVWXNNNDZUSExJcDRPSk0tbEwtUWVqeEIyVlBzV0RZTHpOOFJDc3VZRUJXYnpPR0k3ZmhmcENYNlo3M05ueHFxblJmNXBaUFZyWTZhdzlpT1NDNFIwQl9jTVN0X1ZQ?oc=5",
+                "published": "Wed, 16 Dec 2026 07:18:03 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2VzYWJDWi1IZkpzbWNkY0dwdHFDbVF3MmVJeThrOFZpbWZVWXNNNDZUSExJcDRPSk0tbEwtUWVqeEIyVlBzV0RZTHpOOFJDc3VZRUJXYnpPR0k3ZmhmcENYNlo3M05ueHFxblJmNXBaUFZyWTZhdzlpT1NDNFIwQl9jTVN0X1ZQ?oc=5\" target=\"_blank\">赤信号で止まるたび、バッテリーEVが充電される交通社会の実現へ ― 東京大学×デンソーが描く「走るほど、満ちる社会」―</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+                "site_name": "carview!",
+                "primary_category": "Strategy",
+                "reason": "産学連携の次世代インフラ技術。戦略的価値あり。",
+                "score": 70,
+                "is_highly_important": false
+            }
+        ],
+        "is_grouped": false,
+        "analysis": {
+            "summary_points": [
+                "道路全体のわずか1.5%へのコイル設置で、BEVのバッテリー容量を大幅に削減できる社会を実現する",
+                "「赤信号」をエネルギー供給源に転換する、都市部でのインフラ効率性を重視した現実的解の提示",
+                "技術的ハードル以上に高い「公道実証の壁」に対し、産学連携による社会受容性と制度設計の融合で挑む"
+            ],
+            "insight": "本プロジェクトの真価は、EVの「大容量バッテリー依存」からの脱却をインフラ側で解決する点にある。都市のボトルネック（交差点）を「充電スポット」化する発想は、単なる給電技術を超えた都市設計の転換だ。鍵は技術効率ではなく、誰がインフラコストを負担し、維持・更新の責任を負うかという合意形成。日本特有の「石橋を叩く」慎重な合意形成プロセスを、産学官連携でいかに迅速な実用化へ昇華できるかが試金石となる。"
+        }
+    },
+    {
+        "topic_name": "Hyundai Motor GroupのEV充電事業統合",
+        "article_ids": [
+            352527
+        ],
+        "articles": [
+            {
+                "id": 352527,
+                "title": "Hyundai Motor Group、2035年までにEV充電器25万台へ…充電事業「E-pit」を統合 - BigGo ファイナンス",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYjRVWnpSMHJlUjJaVFhXVE5QY2tMNEkwNWdSU0tNVmRfbDAwYzVqUnAtbGFlWVo3bFBpNWxpRE0wUG5ZRTB1OG90R1h3R3Y4Qm9FeWh2bWpiYzFQSndlaHRNZjVDTnZndFFFQjhzUXlpME00?oc=5",
+                "published": "Wed, 16 Dec 2026 01:07:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9DYjRVWnpSMHJlUjJaVFhXVE5QY2tMNEkwNWdSU0tNVmRfbDAwYzVqUnAtbGFlWVo3bFBpNWxpRE0wUG5ZRTB1OG90R1h3R3Y4Qm9FeWh2bWpiYzFQSndlaHRNZjVDTnZndFFFQjhzUXlpME00?oc=5\" target=\"_blank\">Hyundai Motor Group、2035年までにEV充電器25万台へ…充電事業「E-pit」を統合</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+                "site_name": "BigGo ファイナンス",
+                "primary_category": "Strategy",
+                "reason": "充電網拡大という戦略的投資。",
+                "score": 75,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": false,
+        "analysis": {
+            "summary_points": [
+                "グループ内3社に分散していた充電事業をHyundai Engineeringへ統合し、ブランドを「E-pit」へ一本化",
+                "2035年までに国内充電器を現在の1.6万台から25万台へ15倍以上に拡大する野心的な計画",
+                "車両と充電器の垂直統合によるPnC 2.0の商用化や、K-VASによるバッテリー状態の常時監視など、UXと安全性を核にした差別化戦略を推進"
+            ],
+            "insight": "EVのコモディティ化が進む中、現代自は『車両の売り切り』から『エネルギーインフラの囲い込み』へと競争軸を完全に転換しました。TeslaのSupercharger戦略を模倣するだけでなく、グループ内での設計から保守までを垂直統合した点は秀逸です。特に、PnC認証基盤の公共開放による「標準化」の主導権確保は、韓国市場における圧倒的シェアを背景とした極めて戦略的なロックイン策と言えます。"
+        }
+    },
+    {
+        "topic_name": "ブラジルBYD工場における中国人労働者の労働環境抗議",
+        "article_ids": [
+            193531
+        ],
+        "articles": [
+            {
+                "id": 193531,
+                "title": "ブラジル》BYD工場で中国人労働者が抗議＝残業代なしで週81時間労働＝クリーンEV急成長の暗部（ブラジル日報 - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBjWlFFa3BqX0lLOTlsOUtLaTB5TmFvV0pVTldDWjVha0JWZl85ZndQSnlBV3M1RVcta2hZeXhtRVRzSmZSblQ5SUQ3WEhzVTY1UzIwZU1QMjQ3TVdOaGRYMnBlX0J3OWZOSEQ5bnp2WVJjY3Q4S3hDMm1VVnYwdU0?oc=5",
+                "published": "Tue, 15 Dec 2026 22:16:56 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBjWlFFa3BqX0lLOTlsOUtLaTB5TmFvV0pVTldDWjVha0JWZl85ZndQSnlBV3M1RVcta2hZeXhtRVRzSmZSblQ5SUQ3WEhzVTY1UzIwZU1QMjQ3TVdOaGRYMnBlX0J3OWZOSEQ5bnp2WVJjY3Q4S3hDMm1VVnYwdU0?oc=5\" target=\"_blank\">ブラジル》BYD工場で中国人労働者が抗議＝残業代なしで週81時間労働＝クリーンEV急成長の暗部（ブラジル日報</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Strategy",
+                "reason": "サプライチェーン上のESGリスク。",
+                "score": 70,
+                "is_highly_important": false
+            }
+        ],
+        "is_grouped": false,
+        "analysis": {
+            "summary_points": [
+                "BYDブラジル工場における、下請け企業による組織的な労働搾取（週81時間労働、賃金未払い、過酷な安全環境）の露呈",
+                "建設現場での死亡事故や奴隷労働に近い環境が常態化しており、親会社BYDのガバナンス欠如が深刻なリスクとなっている",
+                "新興国での急速な市場拡大を優先するあまり、ESG（環境・社会・ガバナンス）の根幹である人権デューデリジェンスが形骸化している"
+            ],
+            "insight": "BYDのブラジルでの成功モデルは、極端なコストカットを強いる下請け構造という「負のレバレッジ」で支えられていたことが明確です。中国式生産効率の輸出は、現地の法規制や労働尊厳との衝突を招き、国際的なブランド毀損リスクを急上昇させています。単なる労使対立ではなく、グローバルサプライチェーンにおけるガバナンスの崩壊が、同社の海外戦略を揺るがす最大の足枷となるでしょう。"
+        }
+    },
+    {
+        "topic_name": "マセラティとファーウェイの高級EV共同開発",
+        "article_ids": [
+            566239
+        ],
+        "articles": [
+            {
+                "id": 566239,
+                "title": "マセラティ、ファーウェイ陣営と高級EV開発 中国では「尊界」ブランドで販売へ - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3B6V1hpaGEtRHZvOTNKRzZVQmpncDllSVBaNzN3QW9NSEMtTExZTnU5U3FvbmNOV3l2Sk9NU2o0TTNVTHRBWlRUTnpjWGJXa3djMzdoNkxSVVFHVVFnTjY0WHh2RnpURW5mei14MmtXTm03YWZ0aW9tMWl5UHFDcnc2ZnJ1WHhIeTMxN2hn?oc=5",
+                "published": "Tue, 15 Dec 2026 23:46:08 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3B6V1hpaGEtRHZvOTNKRzZVQmpncDllSVBaNzN3QW9NSEMtTExZTnU5U3FvbmNOV3l2Sk9NU2o0TTNVTHRBWlRUTnpjWGJXa3djMzdoNkxSVVFHVVFnTjY0WHh2RnpURW5mei14MmtXTm03YWZ0aW9tMWl5UHFDcnc2ZnJ1WHhIeTMxN2hn?oc=5\" target=\"_blank\">マセラティ、ファーウェイ陣営と高級EV開発 中国では「尊界」ブランドで販売へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Strategy",
+                "reason": "ブランド提携とグローバル展開戦略。",
+                "score": 75,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": false,
+        "analysis": {
+            "summary_points": [
+                "ステランティス傘下のマセラティが中国市場での生き残りを賭け、ファーウェイ（華為技術）のスマートEVソリューション陣営と提携",
+                "共同開発車は中国独自の超高級EVブランド「尊界（Maextro）」から販売される戦略的転換",
+                "欧州ブランドのアイデンティティよりも、中国市場のソフトウエア優位性を取り込むことを優先した現実路線"
+            ],
+            "insight": "マセラティによるファーウェイ陣営への接近は、欧州プレミアムブランドが中国市場で直面する技術的敗北を象徴しています。自社開発のソフトウエアやデジタル体験で中国勢に太刀打ちできない現状を認め、ハードの意匠に留まり、知能化技術をアウトソースする『ブランドの受託生産化』を意味します。これは伝統的な高級車ビジネスモデルの完全な終焉を告げる警鐘と言えます。"
+        }
+    },
+    {
+        "topic_name": "BYDとBe.EVによる英国向け急速充電ネットワーク拡大",
+        "article_ids": [
+            581072
+        ],
+        "articles": [
+            {
+                "id": 581072,
+                "title": "BYDとBe.EV、最大1,500kWの急速充電を英国へ―マンチェスターを皮切りに2027年4月までに12拠点 - 財経新聞",
+                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvVGFQYmxQUlJVRXNmRmsya1dBSXVKQ1l5TjZabnk0OGt1ZFBtTnJCVHZZeGhBVjZfMXhWd1hxaFNfczVXTzFUNDlPSFJ0VGlQaEZsQ1BuREN5N0l0ay0zUGVFONIBaEFVX3lxTE4xLS1ZMTZMR0hHM1RMaWpiQVhEcDY2V2lxeEhxUk92VEU4QmE0UUpxRHZqM3FsNkoyZFp0cHRFX1NuZVNxd0xKaWstSjg3SGMwVWV1YktOSFZiVEdnRTJUNUJHbktMUVUt?oc=5",
+                "published": "Wed, 16 Dec 2026 03:05:58 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvVGFQYmxQUlJVRXNmRmsya1dBSXVKQ1l5TjZabnk0OGt1ZFBtTnJCVHZZeGhBVjZfMXhWd1hxaFNfczVXTzFUNDlPSFJ0VGlQaEZsQ1BuREN5N0l0ay0zUGVFONIBaEFVX3lxTE4xLS1ZMTZMR0hHM1RMaWpiQVhEcDY2V2lxeEhxUk92VEU4QmE0UUpxRHZqM3FsNkoyZFp0cHRFX1NuZVNxd0xKaWstSjg3SGMwVWV1YktOSFZiVEdnRTJUNUJHbktMUVUt?oc=5\" target=\"_blank\">BYDとBe.EV、最大1,500kWの急速充電を英国へ―マンチェスターを皮切りに2027年4月までに12拠点</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">財経新聞</font>",
+                "site_name": "財経新聞",
+                "primary_category": "Strategy",
+                "reason": "充電インフラの国際展開。",
+                "score": 70,
+                "is_highly_important": false
+            }
+        ],
+        "is_grouped": false,
+        "analysis": {
+            "summary_points": [
+                "BYDが独自急速充電技術「FLASH Charging」を英国へ投入し、マンチェスターを皮切りに12拠点を先行整備",
+                "最大1,500kWの超高出力充電を支えるため、各充電器に370kWhの蓄電池を統合し、系統負荷を平準化",
+                "ハードウェア性能とソフトウェア制御の組み合わせで、10-70%充電を5分で完了させる圧倒的なUXを訴求"
+            ],
+            "insight": "BYDの狙いは単なる車両販売ではなく、蓄電池一体型充電インフラを通じた「充電エコシステムの支配」です。系統負荷を自律的に吸収する設計により、英国の深刻なグリッド制約を回避しつつ、独自規格の高速充電で顧客を囲い込む戦略です。ガソリンスタンド跡地の活用と合わせ、インフラ事業者としての存在感を高める布石と見るべきです。"
+        }
+    }
+]
