@@ -1,301 +1,100 @@
 [
     {
-        "topic_name": "11月欧州EV販売がHV超え",
+        "topic_name": "CEV補助金の継続と申請終了",
         "article_ids": [
-            341741,
-            128839,
-            298221,
-            362687,
-            429435,
-            321031
+            618726,
+            318453,
+            636933
         ],
         "articles": [
             {
-                "id": 341741,
-                "title": "11月欧州EV販売、HVを上回る: 中国勢が日系との差広げる - オルタナ",
-                "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JLURLcUY3d3dwRDJqc1R2YUFnVWZhZFdfcHhWT1RSNm5GSXUtbjQ3WTQ2RUdOT0g0YkJfV2tHNThSTmFOcEx5Xw?oc=5",
-                "published": "Tue, 22 Dec 2026 15:25:35 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JLURLcUY3d3dwRDJqc1R2YUFnVWZhZFdfcHhWT1RSNm5GSXUtbjQ3WTQ2RUdOT0g0YkJfV2tHNThSTmFOcEx5Xw?oc=5\" target=\"_blank\">11月欧州EV販売、HVを上回る: 中国勢が日系との差広げる</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">オルタナ</font>",
-                "site_name": "オルタナ",
-                "primary_category": "Market Analysis",
-                "reason": "欧州でのEV販売動向と市場シェア構造の変化を示す重要データ。",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 128839,
-                "title": "［集計速報］11月の欧州EV販売がHV上回る: 仏でEVシェア47％に、中国勢は日系との差広げる（オルタナ） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zcEh5QVFaRmkzNndmRGFzUFpKcTBHb09zTHVSZEp2Mk00Q3JtOEc3MEk4LWtLUk04Qi12Q2lURTF4MmR1LV9vSnZ0YllUYmIwQTFpSWZVNGpyb2dMR0luSUEyb2VaZWVVaWF1T29PR0JCeFJRRE5UZi1aN1A4ZTg?oc=5",
-                "published": "Tue, 22 Dec 2026 10:04:27 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0zcEh5QVFaRmkzNndmRGFzUFpKcTBHb09zTHVSZEp2Mk00Q3JtOEc3MEk4LWtLUk04Qi12Q2lURTF4MmR1LV9vSnZ0YllUYmIwQTFpSWZVNGpyb2dMR0luSUEyb2VaZWVVaWF1T29PR0JCeFJRRE5UZi1aN1A4ZTg?oc=5\" target=\"_blank\">［集計速報］11月の欧州EV販売がHV上回る: 仏でEVシェア47％に、中国勢は日系との差広げる（オルタナ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Analysis",
-                "reason": "欧州EV販売動向の速報、市場構造の転換点。",
-                "score": 80,
-                "is_highly_important": true
-            },
-            {
-                "id": 298221,
-                "title": "11月の欧州EV販売は53%増 23カ月プラス、中国勢の伸び堅調 - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfc1JfX2ltUzl3TG4wSjRpS3lLd29OZG5DSlNrbDVvWjRsSW1SQ3NMalpud1d1UEtQdnBJQTNyTDd6eVE0UHlqY3dIVElEdGk3Zk1GbGhERmhBWUlqc1VsYWZYRVNkTnRTQWliTA?oc=5",
-                "published": "Tue, 22 Dec 2026 09:10:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBfc1JfX2ltUzl3TG4wSjRpS3lLd29OZG5DSlNrbDVvWjRsSW1SQ3NMalpud1d1UEtQdnBJQTNyTDd6eVE0UHlqY3dIVElEdGk3Zk1GbGhERmhBWUlqc1VsYWZYRVNkTnRTQWliTA?oc=5\" target=\"_blank\">11月の欧州EV販売は53%増 23カ月プラス、中国勢の伸び堅調</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Market Analysis",
-                "reason": "日経による欧州販売動向分析。信頼性が高い。",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 362687,
-                "title": "欧州で純EV初の月間販売首位、ハイブリッドも抜く - 조선일보",
-                "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObVRZRW1HODQ3dWlnMmxIV0M4WnExQXZHOEgzRWM0cEdsSEFCbFJJekRzVlZrNUZhemR5c2o4SmkyejhNSGo4bkZTU182Qm1yZHRlUzhQdzBQeFlsQlJFOHVjZFBMb2FJc2thdUJxY2FIMEppUHQyTGRzS0lpWkxETw?oc=5",
-                "published": "Tue, 22 Dec 2026 07:47:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxObVRZRW1HODQ3dWlnMmxIV0M4WnExQXZHOEgzRWM0cEdsSEFCbFJJekRzVlZrNUZhemR5c2o4SmkyejhNSGo4bkZTU182Qm1yZHRlUzhQdzBQeFlsQlJFOHVjZFBMb2FJc2thdUJxY2FIMEppUHQyTGRzS0lpWkxETw?oc=5\" target=\"_blank\">欧州で純EV初の月間販売首位、ハイブリッドも抜く</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-                "site_name": "조선일보",
-                "primary_category": "Market Analysis",
-                "reason": "欧州でのEV販売トレンドを端的に示す。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 429435,
-                "title": "欧州EV販売、HVに肉薄 6割増、中国勢が急伸 11月 (時事通信) - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUG5aaEVEdXdDclBTM2VLUGNic0pwRlRzMmF0VGF4WWdYdVRUY2x6bTd4WUE5VkdCN0czd0g1cnpxdlRQSjZHWk9NaXdQbm1FeU51ekxWXzlTRnhiSEFoVU0zZWRGV3R4SHlBODJaYzJFQVR0aTJuNVE4UURRdlYzMjFqd3ROcWEyQkpjN1l3?oc=5",
-                "published": "Tue, 22 Dec 2026 05:16:36 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPUG5aaEVEdXdDclBTM2VLUGNic0pwRlRzMmF0VGF4WWdYdVRUY2x6bTd4WUE5VkdCN0czd0g1cnpxdlRQSjZHWk9NaXdQbm1FeU51ekxWXzlTRnhiSEFoVU0zZWRGV3R4SHlBODJaYzJFQVR0aTJuNVE4UURRdlYzMjFqd3ROcWEyQkpjN1l3?oc=5\" target=\"_blank\">欧州EV販売、HVに肉薄 6割増、中国勢が急伸 11月 (時事通信)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Analysis",
-                "reason": "欧州販売統計の分析。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 321031,
-                "title": "欧州11月のEV販売53%増 BYDなど中国車が伸長 - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmaHVNSFMyRHh6YWkxNjliSHF3RkdGSk9TQXVtc0hCcXVvaGhDZHRITGtzUWk2SU1haFFodF9mcHI2VEhjY0xCYThqZW9YU21xRTczUTg1SmZfV3FLd3hLbFRnLXBsV1pzbHNhOWVPeWU0OGdiT21GaXlBQktkYVk?oc=5",
-                "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBmaHVNSFMyRHh6YWkxNjliSHF3RkdGSk9TQXVtc0hCcXVvaGhDZHRITGtzUWk2SU1haFFodF9mcHI2VEhjY0xCYThqZW9YU21xRTczUTg1SmZfV3FLd3hLbFRnLXBsV1pzbHNhOWVPeWU0OGdiT21GaXlBQktkYVk?oc=5\" target=\"_blank\">欧州11月のEV販売53%増 BYDなど中国車が伸長</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Market Analysis",
-                "reason": "販売統計トレンド。",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "欧州11月のEV販売が約4年ぶりにHVを上回り、シェア33.5%の首位に躍進",
-                "独仏の補助金復活や低価格リース制度が需要を強烈に牽引",
-                "BYDなど中国勢が欧州市場で急伸し、日系メーカーとの販売格差を拡大"
-            ],
-            "insight": "欧州のEV回帰は、環境規制だけでなく『中国資本の浸透』という構造的変化が鍵。ルノーの中国サプライチェーン活用に見られるように、欧州メーカーは自力開発を捨て、中国の低コスト基盤に依存する道を選んだ。日系がHVで足踏みする間に、欧州市場は『中国サプライチェーンを内包したEV市場』へと急速に再編されており、日本勢の欧州戦略は根本的な再構築を迫られている。"
-        }
-    },
-    {
-        "topic_name": "EVモーターズ・ジャパンの破産手続き",
-        "article_ids": [
-            568614,
-            819042
-        ],
-        "articles": [
-            {
-                "id": 568614,
-                "title": "イクヨ、EVモーターズ・ジャパンの再建スポンサーに名乗り EVバス事業を取得 製品保証も承継 - 日刊自動車新聞",
-                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IdkUtODNzRFlRX1VjTVZYZGVEdzRhSm9lUFBnb0w2d1oybE14Y0FFc1pFQnFzUkEtT2o4Y0lOV09QSVFZQ1JBU2VUcm9MSkxfbHc?oc=5",
-                "published": "Tue, 22 Dec 2026 11:22:52 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IdkUtODNzRFlRX1VjTVZYZGVEdzRhSm9lUFBnb0w2d1oybE14Y0FFc1pFQnFzUkEtT2o4Y0lOV09QSVFZQ1JBU2VUcm9MSkxfbHc?oc=5\" target=\"_blank\">イクヨ、EVモーターズ・ジャパンの再建スポンサーに名乗り EVバス事業を取得 製品保証も承継</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "id": 618726,
+                "title": "EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5",
+                "published": "Wed, 23 Dec 2026 10:11:02 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5\" target=\"_blank\">EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
                 "site_name": "日刊自動車新聞",
-                "primary_category": "Supply Chain",
-                "reason": "EVバス事業の再建と製品保証承継に関する産業ニュース。",
-                "score": 75,
+                "primary_category": "Policy",
+                "reason": "EV補助金の継続・抑制という重要政策決定。",
+                "score": 85,
                 "is_highly_important": true
             },
             {
-                "id": 819042,
-                "title": "EVモーターズ、民事再生廃止で1月にも破産 - LOGISTICS TODAY",
-                "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PREpwSm9HYVNCY2g3YWQyRFh4S2xNRG9TMTVhQzdKcFlNUlNJVWNlWVpabGw1Skl0NUlEZWtRb0RvNEhXQ0d6QlNR?oc=5",
-                "published": "Tue, 22 Dec 2026 03:42:56 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9PREpwSm9HYVNCY2g3YWQyRFh4S2xNRG9TMTVhQzdKcFlNUlNJVWNlWVpabGw1Skl0NUlEZWtRb0RvNEhXQ0d6QlNR?oc=5\" target=\"_blank\">EVモーターズ、民事再生廃止で1月にも破産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGISTICS TODAY</font>",
-                "site_name": "LOGISTICS TODAY",
-                "primary_category": "Company",
-                "reason": "EV関連企業の破産はサプライチェーンのリスク情報。",
-                "score": 70,
+                "id": 318453,
+                "title": "CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5",
+                "published": "Wed, 23 Dec 2026 11:29:32 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5\" target=\"_blank\">CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "site_name": "日刊自動車新聞",
+                "primary_category": "Market",
+                "reason": "補助金終了に伴う市場への影響予測。",
+                "score": 60,
+                "is_highly_important": true
+            },
+            {
+                "id": 636933,
+                "title": "国のEV補助金、次はいつ？｜2027年1月以降の登録分を4月以降に受け付ける案と9車種の旧補助額 - トランスカー",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NmVWbktyNU5KNHhfbXJHVFlvYVl5OUdvTzhVVk9yWS1VbHJkUmJIMGJ2dE15a3NOSk95czdnaXg3b3N2X21rS3hpaVBvSU9lSUFjcWVZQU9BZ2s?oc=5",
+                "published": "Wed, 23 Dec 2026 15:14:49 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NmVWbktyNU5KNHhfbXJHVFlvYVl5OUdvTzhVVk9yWS1VbHJkUmJIMGJ2dE15a3NOSk95czdnaXg3b3N2X21rS3hpaVBvSU9lSUFjcWVZQU9BZ2s?oc=5\" target=\"_blank\">国のEV補助金、次はいつ？｜2027年1月以降の登録分を4月以降に受け付ける案と9車種の旧補助額</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">トランスカー</font>",
+                "site_name": "トランスカー",
+                "primary_category": "Policy",
+                "reason": "補助金スケジュールの詳細解説。",
+                "score": 65,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "EVモーターズ・ジャパン（EVMJ）の民事再生手続きが廃止され、2027年1月にも破産手続き開始が確実な情勢となった。",
-                "イクヨによる事業譲受交渉は、裁判所による資産評価額の引き上げ要求とイクヨ側の合意不調により決裂した。",
-                "中国製EVバスの品質・ガバナンス不全が経営を直撃し、大手顧客との契約解除や運行停止が決定打となって再建が断念された。"
+                "補助金枯渇に伴う買い控え防止のため、2027年1月以降の遡及適用という異例の措置を決定",
+                "次期補助金は交付額を現行の6〜8割に抑制し、EV市場の自律的成長と財政負担軽減のバランスを模索",
+                "販売好調による予算の早期消化が常態化し、補助金行政の予見可能性とディーラー側の販売計画管理が限界点に到達"
             ],
-            "insight": "新興EVメーカーの「安易なインポート販売モデル」の限界が露呈した象徴的な事案だ。車両制御技術等の「ソフト」で差別化を図る一方で、商用車に不可欠な車両品質・保守体制・供給責任という「ハード」の重みを見誤ったことが致命的となった。特に、製造・ガバナンスの未熟さをスポンサーによる注入で補うという再建策も、法的手続き上の資産査定に耐えられず、市場の信頼回復は極めて困難という現実を突きつけた。"
+            "insight": "EV補助金は単なる需要喚起策から、経済安全保障（電池国内生産等）を組み込んだ戦略的インセンティブへ変質した。しかし、今回のような「遡及適用」という対症療法は、本来の政策目的である「普及加速」よりも「市場の混乱回避」を優先せざるを得ない行政の苦渋が透ける。今後、補助額の縮小は避けられず、メーカーには補助金に依存しない価格競争力の確立が急務だ。"
         }
     },
     {
-        "topic_name": "EUのEV優遇政策、導入議論が越年",
+        "topic_name": "BYD「ラッコ」の出荷停止および再開",
         "article_ids": [
-            115769,
-            670212,
-            782254,
-            149866,
-            51521,
-            783468,
-            353139,
-            655761
+            484554,
+            607874,
+            618585
         ],
         "articles": [
             {
-                "id": 115769,
-                "title": "EU製EVの優遇法案と新車CO2規制緩和 合意できず27年に持ち越し - 日経BP",
-                "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGbmNlYTRFTmdoTWRfaUpXMDlzcDhqWFJYQjA5cjNxc05Gc2tiYmJsM21kQ0ZGUjFHbjVDOUxKaWlyOWV2bG9UWjF6WmZlVWRXc3JtblN1Q2wtdlNjbHN4NmtjcDduRndkcE9iRW5qNTdVdw?oc=5",
-                "published": "Tue, 22 Dec 2026 11:08:13 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBGbmNlYTRFTmdoTWRfaUpXMDlzcDhqWFJYQjA5cjNxc05Gc2tiYmJsM21kQ0ZGUjFHbjVDOUxKaWlyOWV2bG9UWjF6WmZlVWRXc3JtblN1Q2wtdlNjbHN4NmtjcDduRndkcE9iRW5qNTdVdw?oc=5\" target=\"_blank\">EU製EVの優遇法案と新車CO2規制緩和 合意できず27年に持ち越し</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経BP</font>",
-                "site_name": "日経BP",
-                "primary_category": "Policy",
-                "reason": "EUのEV優遇政策の進展は自動車貿易に直結する重要項目。",
-                "score": 90,
-                "is_highly_important": true
-            },
-            {
-                "id": 670212,
-                "title": "欧州ＥＶ優遇策が越年審議、日韓製焦点＝ＥＵ - NNAアジア",
-                "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nSnYzY3lxUjRWdHhTaHM4NGtUNDNOeTZVQ0FMWGY1RlI1N3JwZTBHLW96OXAzV01SYmJkaHZNcy1IMUdmWHc?oc=5",
-                "published": "Tue, 22 Dec 2026 15:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nSnYzY3lxUjRWdHhTaHM4NGtUNDNOeTZVQ0FMWGY1RlI1N3JwZTBHLW96OXAzV01SYmJkaHZNcy1IMUdmWHc?oc=5\" target=\"_blank\">欧州ＥＶ優遇策が越年審議、日韓製焦点＝ＥＵ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NNAアジア</font>",
-                "site_name": "NNAアジア",
-                "primary_category": "Policy",
-                "reason": "欧州のEV優遇策は日本勢の輸出に関わる政策的リスク。",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 149866,
-                "title": "英国とEU、要件を満たすEV・バッテリーの無関税貿易継続で合意 - Automotive Industry Portal MarkLines",
-                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRUtKUkVwZXV6bF9NelYyQ1B2aUFKMzJBUGYzSlpFd1E1eGJpbkhLVEVOc3FmX05fWmVScmFHQm1IVUNDVUlsWWkyR2tsc2JZdHc?oc=5",
-                "published": "Tue, 22 Dec 2026 05:30:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xRUtKUkVwZXV6bF9NelYyQ1B2aUFKMzJBUGYzSlpFd1E1eGJpbkhLVEVOc3FmX05fWmVScmFHQm1IVUNDVUlsWWkyR2tsc2JZdHc?oc=5\" target=\"_blank\">英国とEU、要件を満たすEV・バッテリーの無関税貿易継続で合意</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Automotive Industry Portal MarkLines</font>",
-                "site_name": "Automotive Industry Portal MarkLines",
-                "primary_category": "Policy",
-                "reason": "貿易関税の合意は広域サプライチェーンにとって極めて重要。",
-                "score": 95,
-                "is_highly_important": true
-            },
-            {
-                "id": 51521,
-                "title": "トルコ大統領、欧州のEV優遇「政治的判断」 競争力低下に危機感 - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYVZ1OEticDJ0Si1SS0VEZHBhb1RrMUpvSXZDNHRjR29OMTY5czM2azVtRUktcmUyWVhqU1h5WWw2SnJmR3R0WmRmeWdKR2l1NjJFSnoxOEcySU1OYnA5a3VsY0pGQVB2LTZLdA?oc=5",
-                "published": "Mon, 21 Dec 2026 23:54:38 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYVZ1OEticDJ0Si1SS0VEZHBhb1RrMUpvSXZDNHRjR29OMTY5czM2azVtRUktcmUyWVhqU1h5WWw2SnJmR3R0WmRmeWdKR2l1NjJFSnoxOEcySU1OYnA5a3VsY0pGQVB2LTZLdA?oc=5\" target=\"_blank\">トルコ大統領、欧州のEV優遇「政治的判断」 競争力低下に危機感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Policy",
-                "reason": "貿易摩擦に伴う政治的発言は地政学的リスク。",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 782254,
-                "title": "EUと英国、自動車メーカー支援のためEV関税を2年間停止 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-                "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jVTJVLWJHU2p3LW5OcWkxMHVkcVFmR2E2WkkxQ0RKdGF6MHBBZFYxOUtrbEhkUTJJT09NQ1pHN1Z1MjBkWkV6MXFydkZ3QnlpRVZGSWNYcjhPd2daM0lNSTE0V3NKaXNxN3c?oc=5",
-                "published": "Tue, 22 Dec 2026 06:48:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9jVTJVLWJHU2p3LW5OcWkxMHVkcVFmR2E2WkkxQ0RKdGF6MHBBZFYxOUtrbEhkUTJJT09NQ1pHN1Z1MjBkWkV6MXFydkZ3QnlpRVZGSWNYcjhPd2daM0lNSTE0V3NKaXNxN3c?oc=5\" target=\"_blank\">EUと英国、自動車メーカー支援のためEV関税を2年間停止</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース</font>",
-                "site_name": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-                "primary_category": "Policy",
-                "reason": "関税停止合意は貿易の不確実性を軽減する重要事案。",
-                "score": 90,
-                "is_highly_important": true
-            },
-            {
-                "id": 783468,
-                "title": "欧州ＥＶ優遇、自由貿易の分岐点 日本製除外の新法案―元経済産業審議官、松尾氏 - 時事ドットコム",
-                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hQUN5MWpwRzRUcjBHd1FHVnZQd1pUQUJwTHlvVjJTcm9KWXhBZHJJMHYwdUxIR1JoeURQb29ZUjI3cVA0eVRpUFRHaTNKY2RPNTdOcFM2Vy1kZ1lsZl9wazFLcw?oc=5",
-                "published": "Tue, 22 Dec 2026 22:04:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hQUN5MWpwRzRUcjBHd1FHVnZQd1pUQUJwTHlvVjJTcm9KWXhBZHJJMHYwdUxIR1JoeURQb29ZUjI3cVA0eVRpUFRHaTNKY2RPNTdOcFM2Vy1kZ1lsZl9wazFLcw?oc=5\" target=\"_blank\">欧州ＥＶ優遇、自由貿易の分岐点 日本製除外の新法案―元経済産業審議官、松尾氏</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
-                "site_name": "時事ドットコム",
-                "primary_category": "Policy",
-                "reason": "元審議官による専門的視点。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 353139,
-                "title": "「欧州製」優遇、年内合意断念 日本製EV部品巡り協議継続 EU加盟国（時事通信） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GMDE5cUVoMWxHMERJOXpoOW9wbjR2MEdObnhwcXpFRkhmS0lfQ1VFdjBvYVZQbXMyOEpDeW5sd1F0b0ROdG5hVHZFMEFxZjFjR0U4czIxanhkWHNNN3J4UHNzR1R6eS1QVDVOV1NlRzJBSnhFR2p6SjBNcklBeHc?oc=5",
-                "published": "Tue, 22 Dec 2026 09:03:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9GMDE5cUVoMWxHMERJOXpoOW9wbjR2MEdObnhwcXpFRkhmS0lfQ1VFdjBvYVZQbXMyOEpDeW5sd1F0b0ROdG5hVHZFMEFxZjFjR0U4czIxanhkWHNNN3J4UHNzR1R6eS1QVDVOV1NlRzJBSnhFR2p6SjBNcklBeHc?oc=5\" target=\"_blank\">「欧州製」優遇、年内合意断念 日本製EV部品巡り協議継続 EU加盟国（時事通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "貿易に関わる政策動向。",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 655761,
-                "title": "日韓製の扱い焦点 EV優遇策が越年審議 - テレ東BIZ",
-                "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52UG1yRzROSVZkZmdVa21yQXppVkRITmtQQXZta1d2YTVBZzFScUY1Yk82bVhoQ2NudG9sYmYwN181Z0ZmbW1GWEJDQjJFbnJlSTB5SXg4S0RDNGdScG5FcS1n?oc=5",
-                "published": "Tue, 22 Dec 2026 13:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE52UG1yRzROSVZkZmdVa21yQXppVkRITmtQQXZta1d2YTVBZzFScUY1Yk82bVhoQ2NudG9sYmYwN181Z0ZmbW1GWEJDQjJFbnJlSTB5SXg4S0RDNGdScG5FcS1n?oc=5\" target=\"_blank\">日韓製の扱い焦点 EV優遇策が越年審議</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ東BIZ</font>",
-                "site_name": "テレ東BIZ",
-                "primary_category": "Policy",
-                "reason": "貿易優遇策の審議状況。",
-                "score": 80,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "EUの産業促進法（IAA）におけるEV優遇策は、加盟国間の合意に至らず2027年へ持ち越しとなった",
-                "日韓製の完成車は優遇対象外としつつ、部品を時限的に対象に加える修正案も調整不足により採択されず",
-                "欧州市場での競争力維持を狙う保護主義的な動きに対し、自由貿易秩序の分断を危惧する声が強まっている"
-            ],
-            "insight": "EUのEV優遇政策の迷走は、域内産業の空洞化に対する焦燥感と、自由貿易体制維持という建前の狭間での苦悩を象徴しています。特に日韓製品の除外は、グローバルなサプライチェーンを共有する盟友を切り捨てるリスクを孕んでおり、単なる保護主義を超えた「地政学的・経済的断片化」の序章となる可能性があります。"
-        }
-    },
-    {
-        "topic_name": "BYD軽EV「ラッコ」の出荷停止",
-        "article_ids": [
-            902341,
-            450726,
-            621993
-        ],
-        "articles": [
-            {
-                "id": 902341,
-                "title": "BYDの「ラッコ」出荷停止 認証手続き資料に不備、12月中再開目指す - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxMDZMZklwbG5ua1BoeHpabnRSUU5FR1ZFdFNYMGEwYXBVRXFna3ZQYzB0SEhOUlBRN2FlRDdSUG81X2dCYUhJWnRMMFRvUF82T0F0V0V6RUpVeHBHaHdGZ0t4NEtxeGJDM0hRRQ?oc=5",
-                "published": "Tue, 22 Dec 2026 08:45:40 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFAxMDZMZklwbG5ua1BoeHpabnRSUU5FR1ZFdFNYMGEwYXBVRXFna3ZQYzB0SEhOUlBRN2FlRDdSUG81X2dCYUhJWnRMMFRvUF82T0F0V0V6RUpVeHBHaHdGZ0t4NEtxeGJDM0hRRQ?oc=5\" target=\"_blank\">BYDの「ラッコ」出荷停止 認証手続き資料に不備、12月中再開目指す</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Compliance",
-                "reason": "メーカーの不祥事による出荷停止は重要。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 450726,
-                "title": "中国BYDの軽EV『ラッコ』出荷停止、認証手続きに不備［新聞ウォッチ］ - レスポンス（Response.jp）",
-                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdWpWbGNFckJJSUN1b0hRVkJBdW5ZcDNXcEZpNXZJS2hRNGt6LS1wR29uTWF1Qm9IeVdRc2o5OGhfMlptaUVQcWtaN0xHLW9YblJudmhvOXp5Z3NySDRv?oc=5",
+                "id": 484554,
+                "title": "中国BYDの軽EV『ラッコ』出荷停止、認証手続きに不備［新聞ウォッチ］（レスポンス） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms1dEtjdFlUaUQxdzItT0ViRTVhT3AwVDg1RmpTdml5MGJLc0lFVzBfTGptZ0ItdFNCQnU1NHZWU3RRR3hNaDdveFd2TjdqMnB3S1JhSFJhOFdHemUxZkdCTGpVUmJnVlRGenNOVG9XR2NRUDRNeUg0aXlESUU?oc=5",
                 "published": "Tue, 22 Dec 2026 23:29:36 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdWpWbGNFckJJSUN1b0hRVkJBdW5ZcDNXcEZpNXZJS2hRNGt6LS1wR29uTWF1Qm9IeVdRc2o5OGhfMlptaUVQcWtaN0xHLW9YblJudmhvOXp5Z3NySDRv?oc=5\" target=\"_blank\">中国BYDの軽EV『ラッコ』出荷停止、認証手続きに不備［新聞ウォッチ］</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-                "site_name": "レスポンス（Response.jp）",
-                "primary_category": "Compliance",
-                "reason": "認証不備は市場信頼性に影響。",
-                "score": 75,
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms1dEtjdFlUaUQxdzItT0ViRTVhT3AwVDg1RmpTdml5MGJLc0lFVzBfTGptZ0ItdFNCQnU1NHZWU3RRR3hNaDdveFd2TjdqMnB3S1JhSFJhOFdHemUxZkdCTGpVUmJnVlRGenNOVG9XR2NRUDRNeUg0aXlESUU?oc=5\" target=\"_blank\">中国BYDの軽EV『ラッコ』出荷停止、認証手続きに不備［新聞ウォッチ］（レスポンス）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Supply Chain",
+                "reason": "中国大手メーカーの品質・認証リスク。",
+                "score": 70,
                 "is_highly_important": true
             },
             {
-                "id": 621993,
-                "title": "BYDラッコ、ハイビーム認証で不備 2カ月出荷できず - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSXBvamZjMzNOekRhdkFSa1owN2pHVDVDT3YyYkh1ZHJwS3VYbU9NQzRaeTNSVHhTSTdFRFBvU2cwYW5wR293UFlwWGxTbEZQTXNJNy1JZXF6SnNSejNLa3pZcXRwdXhsSnFIaFlacFhTblltMlY0RDRXQUp2ZFE?oc=5",
-                "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSXBvamZjMzNOekRhdkFSa1owN2pHVDVDT3YyYkh1ZHJwS3VYbU9NQzRaeTNSVHhTSTdFRFBvU2cwYW5wR293UFlwWGxTbEZQTXNJNy1JZXF6SnNSejNLa3pZcXRwdXhsSnFIaFlacFhTblltMlY0RDRXQUp2ZFE?oc=5\" target=\"_blank\">BYDラッコ、ハイビーム認証で不備 2カ月出荷できず</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "id": 607874,
+                "title": "BYDの「ラッコ」24日に出荷再開へ ヘッドライトの仕様変更 - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12LWxBTV9lRXRwRDBZODhZSWFaSWI0Vzl6WmFKNmV3NVVJS0JaMk9QYlV6dVF0RlpKcnFyZm5obzRsMFk0bHVQcUJ6QTQ1T1RZTS1tUi1WUE12U2ZUWGV1V2pKeDBQTFVzdkNuRw?oc=5",
+                "published": "Wed, 23 Dec 2026 10:48:06 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE12LWxBTV9lRXRwRDBZODhZSWFaSWI0Vzl6WmFKNmV3NVVJS0JaMk9QYlV6dVF0RlpKcnFyZm5obzRsMFk0bHVQcUJ6QTQ1T1RZTS1tUi1WUE12U2ZUWGV1V2pKeDBQTFVzdkNuRw?oc=5\" target=\"_blank\">BYDの「ラッコ」24日に出荷再開へ ヘッドライトの仕様変更</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
                 "site_name": "日本経済新聞",
-                "primary_category": "Compliance",
-                "reason": "出荷停止は企業に大きな影響を与える。",
+                "primary_category": "Supply Chain",
+                "reason": "品質不備による出荷停止・再開。",
+                "score": 65,
+                "is_highly_important": true
+            },
+            {
+                "id": 618585,
+                "title": "BYD社長｢1万台目標は大言壮語だった｣､軽EVの黒船\"ラッコ\"が陥った2つの誤算･･･販売店がこぼす黒字化への険路 - 東洋経済オンライン",
+                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVzVJUzJhZndQOXRTUUNoc3UyeGRoazluNTlNNjVjT25hcDlFd0dmS3M5VG9OTTFYNmNWUndUV2E5cC1FWVBnOFdDd1RmcThGRGxOa3ByUW9DVFg4ZTJn?oc=5",
+                "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVzVJUzJhZndQOXRTUUNoc3UyeGRoazluNTlNNjVjT25hcDlFd0dmS3M5VG9OTTFYNmNWUndUV2E5cC1FWVBnOFdDd1RmcThGRGxOa3ByUW9DVFg4ZTJn?oc=5\" target=\"_blank\">BYD社長｢1万台目標は大言壮語だった｣､軽EVの黒船\"ラッコ\"が陥った2つの誤算･･･販売店がこぼす黒字化への険路</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
+                "site_name": "東洋経済オンライン",
+                "primary_category": "Market",
+                "reason": "中国メーカーの市場攻略の苦戦要因分析。",
                 "score": 75,
                 "is_highly_important": true
             }
@@ -303,41 +102,41 @@
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "BYDの軽EV「ラッコ」が出荷停止、認証資料の記載不備が原因",
-                "約2ヶ月の販売機会損失、受注済み約1,000台の納車遅延が発生",
-                "新車販売数は出荷停止の影響で月間販売が半減、市場浸透への足かせに"
+                "認証書類不備による一時的な出荷停止と、ヘッドライト機能の仕様変更による速やかな再開という、極めて事務的な対応で凌いだ。",
+                "販売目標1万台に対して受注約2500台と大幅に未達であり、補助金格差やブランドイメージの逆風以上に、供給体制の脆弱さが露呈した。",
+                "自動車開発のMVP（実用最小限の製品）的手法が、法規制や適合審査が厳しい自動車業界の「型」と衝突し、信頼性構築の壁となっている。"
             ],
-            "insight": "中国勢の日本進出は「品質」以前の「法規・認証プロセス」という参入障壁に直面しています。軽自動車規格という極めて高い適合ハードルと、細部まで厳格な日本の型式認証制度は、単なるコスト競争力だけでは乗り越えられません。競合のスズキなどが着実に受注を伸ばす中、この管理不備はブランド信頼性において致命的な出遅れとなります。"
+            "insight": "BYDのラッコにおける不手際は、単なる事務ミスではなく、急成長を優先するテック系企業特有の「アジャイルな開発姿勢」と、既存自動車産業の「厳格な認証プロセス」との乖離を象徴している。SDV化が進む中でこのギャップは広がる一方であり、市場投入のスピード感と、信頼性という自動車ビジネスの根幹をどう両立させるかが、中国勢にとっての最大の課題である。"
         }
     },
     {
-        "topic_name": "EV充電インフラの補助金不正問題",
+        "topic_name": "EU・英国間EV貿易における原産地規則調整",
         "article_ids": [
-            139524,
-            728462
+            221402,
+            895598
         ],
         "articles": [
             {
-                "id": 139524,
-                "title": "（けいざい＋）ＥＶ充電、補助金の抜け穴：上 グループ内取引、隠して水増し - 朝日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zYXBpWnhjYWJuWFQ4YXRiOG9Fc21wZTJkNHlsQkd5alYzM3JzanVBX3hhQkJCZWhVVzFfaEN6OGt2d1ltTGFoQmJJMFNXQlZWRHJIY2VucUU5dTRi?oc=5",
-                "published": "Mon, 21 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zYXBpWnhjYWJuWFQ4YXRiOG9Fc21wZTJkNHlsQkd5alYzM3JzanVBX3hhQkJCZWhVVzFfaEN6OGt2d1ltTGFoQmJJMFNXQlZWRHJIY2VucUU5dTRi?oc=5\" target=\"_blank\">（けいざい＋）ＥＶ充電、補助金の抜け穴：上 グループ内取引、隠して水増し</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-                "site_name": "朝日新聞",
+                "id": 221402,
+                "title": "EU・英国、EVの無関税取引へ暫定措置―2026年のサプライヤー申告を2028年末まで活用 - 財経新聞",
+                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12SGtUTGxsUElwT1RFMGtxRFctdVV1OU9iZFBVeE5FYURjTFVPMEhzQkUzdXo3bDdTSEt1VmdWOXVKQ29qMjhzUGkza1JwX2dPdVRrRm9GVzdNYkRrUFhwdm5ENNIBaEFVX3lxTE5HVHFMUE1uUjdZNFpwenlROTdhazZvZVFzTlVGOG1ndHRZbldvZ282cDFaVU5GSTI3OXBrYm1sSUV0a09UZEE5WE4tTGtLc0F1bTZpemZpWU1CR0UwUC1lei05a1RGaDhT?oc=5",
+                "published": "Wed, 23 Dec 2026 07:29:01 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE12SGtUTGxsUElwT1RFMGtxRFctdVV1OU9iZFBVeE5FYURjTFVPMEhzQkUzdXo3bDdTSEt1VmdWOXVKQ29qMjhzUGkza1JwX2dPdVRrRm9GVzdNYkRrUFhwdm5ENNIBaEFVX3lxTE5HVHFMUE1uUjdZNFpwenlROTdhazZvZVFzTlVGOG1ndHRZbldvZ282cDFaVU5GSTI3OXBrYm1sSUV0a09UZEE5WE4tTGtLc0F1bTZpemZpWU1CR0UwUC1lei05a1RGaDhT?oc=5\" target=\"_blank\">EU・英国、EVの無関税取引へ暫定措置―2026年のサプライヤー申告を2028年末まで活用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">財経新聞</font>",
+                "site_name": "財経新聞",
                 "primary_category": "Policy",
-                "reason": "補助金不正の摘発は業界全体の制度設計に影響。",
-                "score": 75,
+                "reason": "国際関税ルールの暫定措置。",
+                "score": 80,
                 "is_highly_important": true
             },
             {
-                "id": 728462,
-                "title": "（けいざい＋）ＥＶ充電、補助金の抜け穴：下 国は交付認める、専門家「制度に欠陥」 - 朝日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEWndwbTVxVmVLR0hYVFl2aTM4MzVZZURfWWpiWGlzUDduMWNQeFlua0FyZ2RZV2hPR1FVWHBqcmlCN2gzU3RWalB0ZGdNeWZhZjVpUXQtYjBfS1Ri?oc=5",
-                "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEWndwbTVxVmVLR0hYVFl2aTM4MzVZZURfWWpiWGlzUDduMWNQeFlua0FyZ2RZV2hPR1FVWHBqcmlCN2gzU3RWalB0ZGdNeWZhZjVpUXQtYjBfS1Ri?oc=5\" target=\"_blank\">（けいざい＋）ＥＶ充電、補助金の抜け穴：下 国は交付認める、専門家「制度に欠陥」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-                "site_name": "朝日新聞",
+                "id": 895598,
+                "title": "英EU電気自動車関税を再び2年延長、電池原産地規則は「会計分離」方式に変更 - BigGo ファイナンス",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83YjlZVDF0WXpkeHl6ZmFENzN2SjVKYXR0LUtuOUdrOGQ1d3p6OXUzMFlYcFBRSk13a1pJbUM0RmVtNTA3RENMUnhwS0hsd21fS1hseVYyTW9YaENic1RKQ2o3am9wdkhlRlRpRWQ1WWF0XzhN?oc=5",
+                "published": "Wed, 23 Dec 2026 07:05:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE83YjlZVDF0WXpkeHl6ZmFENzN2SjVKYXR0LUtuOUdrOGQ1d3p6OXUzMFlYcFBRSk13a1pJbUM0RmVtNTA3RENMUnhwS0hsd21fS1hseVYyTW9YaENic1RKQ2o3am9wdkhlRlRpRWQ1WWF0XzhN?oc=5\" target=\"_blank\">英EU電気自動車関税を再び2年延長、電池原産地規則は「会計分離」方式に変更</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+                "site_name": "BigGo ファイナンス",
                 "primary_category": "Policy",
-                "reason": "補助金制度の構造的欠陥への指摘。",
+                "reason": "サプライヤー関税・原産地規則の緩和。",
                 "score": 80,
                 "is_highly_important": true
             }
@@ -345,66 +144,95 @@
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "EV充電インフラ整備におけるグループ内取引を利用した補助金水増し請求の組織的な不正が発覚した",
-                "補助金支給の審査体制に構造的な欠陥があり、不透明な資金運用を国が長年追認し続けていた実態が露呈した",
-                "企業の利益追求がインフラ普及の公的目的を歪めており、補助金行政の透明性と事後モニタリングの脆弱さが浮き彫りとなった"
+                "2027年以降のEV関税リスクを回避する特例措置を採択、サプライヤー申告の流用（2028年末まで）と会計分離方式（2029年末まで）を導入",
+                "電池供給網の自立が困難な中、実務的な緩和措置で約2,000億円規模の関税負担を回避し、欧州域内の生産調整期間を確保",
+                "原産地規則そのものの緩和ではないため、依然として域外（中国）依存の高いサプライチェーン構造と中長期的な調達コストの課題は残存"
             ],
-            "insight": "本件は、単なる一企業の不祥事ではなく、急進的なEV普及政策の歪みが生んだ「補助金依存モデル」の限界を示唆しています。実態の裏付けを軽視したバラマキ的な予算執行は、競争原理を働かせないばかりか、インフラ運用の効率化を阻害します。今後は交付後のKPI管理に加え、サプライチェーン全体の透明性担保が不可欠であり、公的支援のあり方が根本から問われる事態です。"
+            "insight": "今回の合意は、欧州の電池産業育成という理想と、現実の供給能力不足との間で揺れる政治的妥協の産物です。実質的な『猶予』は得ましたが、これは構造的な敗北の先延ばしに他なりません。会計上の分離方式は、個別の原産地証明という重い事務負担を軽減しますが、本質的な現地化率の向上を促す動機付けとしては弱く、2029年以降に真の『関税の壁』が到来した際、欧州自動車産業はより深刻な競争力低下に直面するでしょう。"
         }
     },
     {
-        "topic_name": "EMT軽EVの事業展開",
+        "topic_name": "EV自動車税の重量別新設",
         "article_ids": [
-            146079,
-            117119,
-            700733
+            428131,
+            678649
         ],
         "articles": [
             {
-                "id": 146079,
-                "title": "日中連合EMT、軽EVで日本品質と爆速の両立へ 品質責任者は元スバル技術者 - 日経クロステック",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1COHdjaTNBTTFfLWJDY2NyMWI0VUNEM3ZFVXZaODlIcGl4blRDdHZmRkE4SkNObnQ5bnNGT0ZRV2RTLVJTaDJBLUdHNTZuRlJRZG80Z04zaUd6eW9UWm1oNHpwYmZWeEFBd3VySw?oc=5",
-                "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1COHdjaTNBTTFfLWJDY2NyMWI0VUNEM3ZFVXZaODlIcGl4blRDdHZmRkE4SkNObnQ5bnNGT0ZRV2RTLVJTaDJBLUdHNTZuRlJRZG80Z04zaUd6eW9UWm1oNHpwYmZWeEFBd3VySw?oc=5\" target=\"_blank\">日中連合EMT、軽EVで日本品質と爆速の両立へ 品質責任者は元スバル技術者</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日経クロステック</font>",
-                "site_name": "日経クロステック",
-                "primary_category": "Production",
-                "reason": "品質とコストの両立手法。",
-                "score": 70,
+                "id": 428131,
+                "title": "【日本】与党、2027年度税制改正。EV等の自動車税を重量別9段階に。2028年10月から導入 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
+                "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40M3lKREFKVERONkFvbDFidmJ6Yy1ObVZOVk1SbHd0S0pXeVFKUDRRWWtadnlxaXNnSEdmbVM5aHpNMDB2YUJ1X0FqSjRQendBYUNjRW5xN0syckVMbGprTTlYU1NuQ05xLVHSAW9BVV95cUxOTXNKb0didlE5dHNPQTE2ekxPd19FVXRlVUFiM1p3eUZFcHdwQ3hHTHVzQkVCZ2pHSXlWMjE0S3JfS3VPNmRWa1RoTnAzeFo3dHpmWEllZUV1a1NaUUlWQWNsY3JDblJkd1Zpa1Q1a2M?oc=5",
+                "published": "Tue, 22 Dec 2026 23:40:33 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE40M3lKREFKVERONkFvbDFidmJ6Yy1ObVZOVk1SbHd0S0pXeVFKUDRRWWtadnlxaXNnSEdmbVM5aHpNMDB2YUJ1X0FqSjRQendBYUNjRW5xN0syckVMbGprTTlYU1NuQ05xLVHSAW9BVV95cUxOTXNKb0didlE5dHNPQTE2ekxPd19FVXRlVUFiM1p3eUZFcHdwQ3hHTHVzQkVCZ2pHSXlWMjE0S3JfS3VPNmRWa1RoTnAzeFo3dHpmWEllZUV1a1NaUUlWQWNsY3JDblJkd1Zpa1Q1a2M?oc=5\" target=\"_blank\">【日本】与党、2027年度税制改正。EV等の自動車税を重量別9段階に。2028年10月から導入 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sustainable Japan</font>",
+                "site_name": "Sustainable Japan",
+                "primary_category": "Policy",
+                "reason": "EV税制改正、重量税の変更など重要政策。",
+                "score": 90,
                 "is_highly_important": true
             },
             {
-                "id": 117119,
-                "title": "EMT、来春軽EV投入 中国で生産 ガソリン車並み価格に - 日刊工業新聞",
-                "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vakdpOHU5QjItSlZZYkJDQkRLTmtScm10bEdCdDI4bTdBYmtIZUlsZlNuR3lGcktwSHMtT3YxdUxqQnRtdDVMQ0hwbjQ0d1cxY2FMTjBlYW0?oc=5",
-                "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vakdpOHU5QjItSlZZYkJDQkRLTmtScm10bEdCdDI4bTdBYmtIZUlsZlNuR3lGcktwSHMtT3YxdUxqQnRtdDVMQ0hwbjQ0d1cxY2FMTjBlYW0?oc=5\" target=\"_blank\">EMT、来春軽EV投入 中国で生産 ガソリン車並み価格に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊工業新聞</font>",
-                "site_name": "日刊工業新聞",
-                "primary_category": "Strategy",
-                "reason": "価格戦略に関する重要ニュース。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 700733,
-                "title": "EMT、「EMTA」ブランドの車両を生産する中国・塩城工場を初公開 2027年発売予定の新型軽EVを擬装姿で公開 - Car Watch",
-                "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbHE4Z0pubXB6RE5vMklaZVdudWhhUUg2UVdxOFZYenlULVJVZURIazN1T3Z1ZThSeDZoWF93MkRjNjlzeHZlenc4d1FPXzhIZE42YkpRU0RCVlJlSmFIYW8yXzI?oc=5",
-                "published": "Tue, 22 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbHE4Z0pubXB6RE5vMklaZVdudWhhUUg2UVdxOFZYenlULVJVZURIazN1T3Z1ZThSeDZoWF93MkRjNjlzeHZlenc4d1FPXzhIZE42YkpRU0RCVlJlSmFIYW8yXzI?oc=5\" target=\"_blank\">EMT、「EMTA」ブランドの車両を生産する中国・塩城工場を初公開 2027年発売予定の新型軽EVを擬装姿で公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Car Watch</font>",
-                "site_name": "Car Watch",
-                "primary_category": "Production",
-                "reason": "生産拠点公開による戦略可視化。",
-                "score": 70,
+                "id": 678649,
+                "title": "ＥＶ新税、最大９４００円に ２８年５月、重量税に上乗せ - 山陽新聞",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ycGVmcFNvWlhzMmVzVmF6U0dpcFlKXzNOYmtqOHctcUpSaC1EZVE3U0JPTWJUd2VBMDNEenBESWdQSTlqVEVxMmV5UTFZZVZUN2lvcDVpVmZfRHNTSGRYWGNZX3lDbVduOERFRTBMWXZDM0MwUnBJVEd3cXE?oc=5",
+                "published": "Tue, 22 Dec 2026 20:59:24 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0ycGVmcFNvWlhzMmVzVmF6U0dpcFlKXzNOYmtqOHctcUpSaC1EZVE3U0JPTWJUd2VBMDNEenBESWdQSTlqVEVxMmV5UTFZZVZUN2lvcDVpVmZfRHNTSGRYWGNZX3lDbVduOERFRTBMWXZDM0MwUnBJVEd3cXE?oc=5\" target=\"_blank\">ＥＶ新税、最大９４００円に ２８年５月、重量税に上乗せ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+                "site_name": "山陽新聞",
+                "primary_category": "Policy",
+                "reason": "EV税制改正、重量税上乗せの具体額。",
+                "score": 85,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "遊休工場を活用した低投資・短期間の立ち上げと、専用ライン構築による自社主導の品質管理を両立",
-                "元スバル出身の品質責任者を配置し、日本流の品質管理体制を中国の製造現場に徹底",
-                "2027年投入に向けた「良品廉価」戦略により、既存の日系OEMが苦戦するEV市場への切り込みを狙う"
+                "EV等の自動車税を車両重量別9段階に区分し、不均衡を是正",
+                "2028年10月以降登録車から適用、従来車両は対象外で経過措置を確保",
+                "財務省の当初案から大幅減額し、EV普及を阻害しない価格設定へ調整"
             ],
-            "insight": "EMTの戦略の肝は『中国の爆速製造と日本流品質管理の階層分離』にある。他社との混流生産を避け、あえて専用ラインを確保したのは、中国の工程変更の柔軟性を残しつつ、日本流の品質フィードバックを即座に反映させるためだ。bZショック以降、日系が中国部品の導入に迷走する中、この『日本品質の器』による垂直統合は、軽EVというコストにシビアな領域で既存メーカーを脅かす可能性を秘めている。"
+            "insight": "EV固有の軽重量問題に対する「重量税の重課」は、道路維持コストの公平負担という大義名分以上に、内燃機関からの税収減に対する国庫の防衛策です。最大9,400円という水準は、普及へのブレーキを避けつつ、ガソリン税の代替財源を確保するための「政治的妥協」の結果。今後の焦点は、インフラ利用料としての「走行距離課税」への将来的なシフトと、車格による二極化の進展です。"
+        }
+    },
+    {
+        "topic_name": "EV充電インフラの整備とデータ活用",
+        "article_ids": [
+            447744,
+            17971
+        ],
+        "articles": [
+            {
+                "id": 447744,
+                "title": "中国のEV充電インフラ、総数2600万を突破 - 人民網日本語版",
+                "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scTdpYy15T1dSUTBuX2RuU0pjZmg1d3hFZlFSbXpOblYwWGJMVjlKOEJLSWhjQVNMaVVqbXFKeXpQcUh5S0tROVJ0N0JaVkpOTFZhZmE1Um1MekQ3cVQ1RDJWU3JPRlpD?oc=5",
+                "published": "Wed, 23 Dec 2026 06:21:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scTdpYy15T1dSUTBuX2RuU0pjZmg1d3hFZlFSbXpOblYwWGJMVjlKOEJLSWhjQVNMaVVqbXFKeXpQcUh5S0tROVJ0N0JaVkpOTFZhZmE1Um1MekQ3cVQ1RDJWU3JPRlpD?oc=5\" target=\"_blank\">中国のEV充電インフラ、総数2600万を突破</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民網日本語版</font>",
+                "site_name": "人民網日本語版",
+                "primary_category": "Infrastructure",
+                "reason": "中国の充電インフラ網の急拡大。",
+                "score": 65,
+                "is_highly_important": true
+            },
+            {
+                "id": 17971,
+                "title": "｢稼げるEV充電器｣データで導く 横浜市と損保、1万人の走行記録分析 - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhb0l6SDRoTVBsUlhPWEFBRUl3WGlqXzktY08tMm9kVVdCVWdQTzdndE5zTkpBVXZhUmQ5SUJWc3hLNzVkZDJyX2VqZGFWUkFMQkE5dXpNNVdHNEh5bGNOSndJMGxQaGVuVFlNVw?oc=5",
+                "published": "Wed, 23 Dec 2026 20:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBhb0l6SDRoTVBsUlhPWEFBRUl3WGlqXzktY08tMm9kVVdCVWdQTzdndE5zTkpBVXZhUmQ5SUJWc3hLNzVkZDJyX2VqZGFWUkFMQkE5dXpNNVdHNEh5bGNOSndJMGxQaGVuVFlNVw?oc=5\" target=\"_blank\">｢稼げるEV充電器｣データで導く 横浜市と損保、1万人の走行記録分析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "site_name": "日本経済新聞",
+                "primary_category": "Infrastructure",
+                "reason": "充電インフラ最適化に向けた走行データ分析。",
+                "score": 60,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "中国のEV充電インフラは2600万基を超え、個人用充電器の普及が全体の成長を牽引している",
+                "充電インフラの課題は『数』から『質と収益性』へとフェーズが移行している",
+                "走行データと損保等のビッグデータを活用した「需要予測型」の設置計画が採算性改善の鍵となる"
+            ],
+            "insight": "EV充電市場は「単なる設置数競争」から「行動データに基づいた最適配置」へと脱皮しました。中国のような国家主導の圧倒的な物量作戦に対し、日本勢は損保の走行ビッグデータを活用し、高稼働・高収益が見込める地点をピンポイントで狙う「高精度投資」で対抗する戦略です。充電インフラはもはや単なる設備ではなく、都市OSと融合したデータビジネスへと進化しています。"
         }
     }
 ]

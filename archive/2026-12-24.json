@@ -1,0 +1,238 @@
+[
+    {
+        "topic_name": "CEV補助金の継続と申請終了",
+        "article_ids": [
+            618726,
+            318453,
+            636933
+        ],
+        "articles": [
+            {
+                "id": 618726,
+                "title": "EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5",
+                "published": "Wed, 23 Dec 2026 10:11:02 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5\" target=\"_blank\">EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "site_name": "日刊自動車新聞",
+                "primary_category": "Policy",
+                "reason": "EV補助金の継続・抑制という重要政策決定。",
+                "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 318453,
+                "title": "CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5",
+                "published": "Wed, 23 Dec 2026 11:29:32 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5\" target=\"_blank\">CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "site_name": "日刊自動車新聞",
+                "primary_category": "Market",
+                "reason": "補助金終了に伴う市場への影響予測。",
+                "score": 60,
+                "is_highly_important": true
+            },
+            {
+                "id": 636933,
+                "title": "国のEV補助金、次はいつ？｜2027年1月以降の登録分を4月以降に受け付ける案と9車種の旧補助額 - トランスカー",
+                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NmVWbktyNU5KNHhfbXJHVFlvYVl5OUdvTzhVVk9yWS1VbHJkUmJIMGJ2dE15a3NOSk95czdnaXg3b3N2X21rS3hpaVBvSU9lSUFjcWVZQU9BZ2s?oc=5",
+                "published": "Wed, 23 Dec 2026 15:14:49 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NmVWbktyNU5KNHhfbXJHVFlvYVl5OUdvTzhVVk9yWS1VbHJkUmJIMGJ2dE15a3NOSk95czdnaXg3b3N2X21rS3hpaVBvSU9lSUFjcWVZQU9BZ2s?oc=5\" target=\"_blank\">国のEV補助金、次はいつ？｜2027年1月以降の登録分を4月以降に受け付ける案と9車種の旧補助額</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">トランスカー</font>",
+                "site_name": "トランスカー",
+                "primary_category": "Policy",
+                "reason": "補助金スケジュールの詳細解説。",
+                "score": 65,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "補助金枯渇に伴う買い控え防止のため、2027年1月以降の遡及適用という異例の措置を決定",
+                "次期補助金は交付額を現行の6〜8割に抑制し、EV市場の自律的成長と財政負担軽減のバランスを模索",
+                "販売好調による予算の早期消化が常態化し、補助金行政の予見可能性とディーラー側の販売計画管理が限界点に到達"
+            ],
+            "insight": "EV補助金は単なる需要喚起策から、経済安全保障（電池国内生産等）を組み込んだ戦略的インセンティブへ変質した。しかし、今回のような「遡及適用」という対症療法は、本来の政策目的である「普及加速」よりも「市場の混乱回避」を優先せざるを得ない行政の苦渋が透ける。今後、補助額の縮小は避けられず、メーカーには補助金に依存しない価格競争力の確立が急務だ。"
+        }
+    },
+    {
+        "topic_name": "BYD「ラッコ」の出荷停止および再開",
+        "article_ids": [
+            484554,
+            607874,
+            618585
+        ],
+        "articles": [
+            {
+                "id": 484554,
+                "title": "中国BYDの軽EV『ラッコ』出荷停止、認証手続きに不備［新聞ウォッチ］（レスポンス） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms1dEtjdFlUaUQxdzItT0ViRTVhT3AwVDg1RmpTdml5MGJLc0lFVzBfTGptZ0ItdFNCQnU1NHZWU3RRR3hNaDdveFd2TjdqMnB3S1JhSFJhOFdHemUxZkdCTGpVUmJnVlRGenNOVG9XR2NRUDRNeUg0aXlESUU?oc=5",
+                "published": "Tue, 22 Dec 2026 23:29:36 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9LTms1dEtjdFlUaUQxdzItT0ViRTVhT3AwVDg1RmpTdml5MGJLc0lFVzBfTGptZ0ItdFNCQnU1NHZWU3RRR3hNaDdveFd2TjdqMnB3S1JhSFJhOFdHemUxZkdCTGpVUmJnVlRGenNOVG9XR2NRUDRNeUg0aXlESUU?oc=5\" target=\"_blank\">中国BYDの軽EV『ラッコ』出荷停止、認証手続きに不備［新聞ウォッチ］（レスポンス）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Supply Chain",
+                "reason": "中国大手メーカーの品質・認証リスク。",
+                "score": 70,
+                "is_highly_important": true
+            },
+            {
+                "id": 607874,
+                "title": "BYDの「ラッコ」24日に出荷再開へ ヘッドライトの仕様変更 - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12LWxBTV9lRXRwRDBZODhZSWFaSWI0Vzl6WmFKNmV3NVVJS0JaMk9QYlV6dVF0RlpKcnFyZm5obzRsMFk0bHVQcUJ6QTQ1T1RZTS1tUi1WUE12U2ZUWGV1V2pKeDBQTFVzdkNuRw?oc=5",
+                "published": "Wed, 23 Dec 2026 10:48:06 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE12LWxBTV9lRXRwRDBZODhZSWFaSWI0Vzl6WmFKNmV3NVVJS0JaMk9QYlV6dVF0RlpKcnFyZm5obzRsMFk0bHVQcUJ6QTQ1T1RZTS1tUi1WUE12U2ZUWGV1V2pKeDBQTFVzdkNuRw?oc=5\" target=\"_blank\">BYDの「ラッコ」24日に出荷再開へ ヘッドライトの仕様変更</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "site_name": "日本経済新聞",
+                "primary_category": "Supply Chain",
+                "reason": "品質不備による出荷停止・再開。",
+                "score": 65,
+                "is_highly_important": true
+            },
+            {
+                "id": 618585,
+                "title": "BYD社長｢1万台目標は大言壮語だった｣､軽EVの黒船\"ラッコ\"が陥った2つの誤算･･･販売店がこぼす黒字化への険路 - 東洋経済オンライン",
+                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVzVJUzJhZndQOXRTUUNoc3UyeGRoazluNTlNNjVjT25hcDlFd0dmS3M5VG9OTTFYNmNWUndUV2E5cC1FWVBnOFdDd1RmcThGRGxOa3ByUW9DVFg4ZTJn?oc=5",
+                "published": "Wed, 23 Dec 2026 21:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVzVJUzJhZndQOXRTUUNoc3UyeGRoazluNTlNNjVjT25hcDlFd0dmS3M5VG9OTTFYNmNWUndUV2E5cC1FWVBnOFdDd1RmcThGRGxOa3ByUW9DVFg4ZTJn?oc=5\" target=\"_blank\">BYD社長｢1万台目標は大言壮語だった｣､軽EVの黒船\"ラッコ\"が陥った2つの誤算･･･販売店がこぼす黒字化への険路</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
+                "site_name": "東洋経済オンライン",
+                "primary_category": "Market",
+                "reason": "中国メーカーの市場攻略の苦戦要因分析。",
+                "score": 75,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "認証書類不備による一時的な出荷停止と、ヘッドライト機能の仕様変更による速やかな再開という、極めて事務的な対応で凌いだ。",
+                "販売目標1万台に対して受注約2500台と大幅に未達であり、補助金格差やブランドイメージの逆風以上に、供給体制の脆弱さが露呈した。",
+                "自動車開発のMVP（実用最小限の製品）的手法が、法規制や適合審査が厳しい自動車業界の「型」と衝突し、信頼性構築の壁となっている。"
+            ],
+            "insight": "BYDのラッコにおける不手際は、単なる事務ミスではなく、急成長を優先するテック系企業特有の「アジャイルな開発姿勢」と、既存自動車産業の「厳格な認証プロセス」との乖離を象徴している。SDV化が進む中でこのギャップは広がる一方であり、市場投入のスピード感と、信頼性という自動車ビジネスの根幹をどう両立させるかが、中国勢にとっての最大の課題である。"
+        }
+    },
+    {
+        "topic_name": "EU・英国間EV貿易における原産地規則調整",
+        "article_ids": [
+            221402,
+            895598
+        ],
+        "articles": [
+            {
+                "id": 221402,
+                "title": "EU・英国、EVの無関税取引へ暫定措置―2026年のサプライヤー申告を2028年末まで活用 - 財経新聞",
+                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12SGtUTGxsUElwT1RFMGtxRFctdVV1OU9iZFBVeE5FYURjTFVPMEhzQkUzdXo3bDdTSEt1VmdWOXVKQ29qMjhzUGkza1JwX2dPdVRrRm9GVzdNYkRrUFhwdm5ENNIBaEFVX3lxTE5HVHFMUE1uUjdZNFpwenlROTdhazZvZVFzTlVGOG1ndHRZbldvZ282cDFaVU5GSTI3OXBrYm1sSUV0a09UZEE5WE4tTGtLc0F1bTZpemZpWU1CR0UwUC1lei05a1RGaDhT?oc=5",
+                "published": "Wed, 23 Dec 2026 07:29:01 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE12SGtUTGxsUElwT1RFMGtxRFctdVV1OU9iZFBVeE5FYURjTFVPMEhzQkUzdXo3bDdTSEt1VmdWOXVKQ29qMjhzUGkza1JwX2dPdVRrRm9GVzdNYkRrUFhwdm5ENNIBaEFVX3lxTE5HVHFMUE1uUjdZNFpwenlROTdhazZvZVFzTlVGOG1ndHRZbldvZ282cDFaVU5GSTI3OXBrYm1sSUV0a09UZEE5WE4tTGtLc0F1bTZpemZpWU1CR0UwUC1lei05a1RGaDhT?oc=5\" target=\"_blank\">EU・英国、EVの無関税取引へ暫定措置―2026年のサプライヤー申告を2028年末まで活用</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">財経新聞</font>",
+                "site_name": "財経新聞",
+                "primary_category": "Policy",
+                "reason": "国際関税ルールの暫定措置。",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 895598,
+                "title": "英EU電気自動車関税を再び2年延長、電池原産地規則は「会計分離」方式に変更 - BigGo ファイナンス",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83YjlZVDF0WXpkeHl6ZmFENzN2SjVKYXR0LUtuOUdrOGQ1d3p6OXUzMFlYcFBRSk13a1pJbUM0RmVtNTA3RENMUnhwS0hsd21fS1hseVYyTW9YaENic1RKQ2o3am9wdkhlRlRpRWQ1WWF0XzhN?oc=5",
+                "published": "Wed, 23 Dec 2026 07:05:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE83YjlZVDF0WXpkeHl6ZmFENzN2SjVKYXR0LUtuOUdrOGQ1d3p6OXUzMFlYcFBRSk13a1pJbUM0RmVtNTA3RENMUnhwS0hsd21fS1hseVYyTW9YaENic1RKQ2o3am9wdkhlRlRpRWQ1WWF0XzhN?oc=5\" target=\"_blank\">英EU電気自動車関税を再び2年延長、電池原産地規則は「会計分離」方式に変更</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+                "site_name": "BigGo ファイナンス",
+                "primary_category": "Policy",
+                "reason": "サプライヤー関税・原産地規則の緩和。",
+                "score": 80,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "2027年以降のEV関税リスクを回避する特例措置を採択、サプライヤー申告の流用（2028年末まで）と会計分離方式（2029年末まで）を導入",
+                "電池供給網の自立が困難な中、実務的な緩和措置で約2,000億円規模の関税負担を回避し、欧州域内の生産調整期間を確保",
+                "原産地規則そのものの緩和ではないため、依然として域外（中国）依存の高いサプライチェーン構造と中長期的な調達コストの課題は残存"
+            ],
+            "insight": "今回の合意は、欧州の電池産業育成という理想と、現実の供給能力不足との間で揺れる政治的妥協の産物です。実質的な『猶予』は得ましたが、これは構造的な敗北の先延ばしに他なりません。会計上の分離方式は、個別の原産地証明という重い事務負担を軽減しますが、本質的な現地化率の向上を促す動機付けとしては弱く、2029年以降に真の『関税の壁』が到来した際、欧州自動車産業はより深刻な競争力低下に直面するでしょう。"
+        }
+    },
+    {
+        "topic_name": "EV自動車税の重量別新設",
+        "article_ids": [
+            428131,
+            678649
+        ],
+        "articles": [
+            {
+                "id": 428131,
+                "title": "【日本】与党、2027年度税制改正。EV等の自動車税を重量別9段階に。2028年10月から導入 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs - Sustainable Japan",
+                "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40M3lKREFKVERONkFvbDFidmJ6Yy1ObVZOVk1SbHd0S0pXeVFKUDRRWWtadnlxaXNnSEdmbVM5aHpNMDB2YUJ1X0FqSjRQendBYUNjRW5xN0syckVMbGprTTlYU1NuQ05xLVHSAW9BVV95cUxOTXNKb0didlE5dHNPQTE2ekxPd19FVXRlVUFiM1p3eUZFcHdwQ3hHTHVzQkVCZ2pHSXlWMjE0S3JfS3VPNmRWa1RoTnAzeFo3dHpmWEllZUV1a1NaUUlWQWNsY3JDblJkd1Zpa1Q1a2M?oc=5",
+                "published": "Tue, 22 Dec 2026 23:40:33 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE40M3lKREFKVERONkFvbDFidmJ6Yy1ObVZOVk1SbHd0S0pXeVFKUDRRWWtadnlxaXNnSEdmbVM5aHpNMDB2YUJ1X0FqSjRQendBYUNjRW5xN0syckVMbGprTTlYU1NuQ05xLVHSAW9BVV95cUxOTXNKb0didlE5dHNPQTE2ekxPd19FVXRlVUFiM1p3eUZFcHdwQ3hHTHVzQkVCZ2pHSXlWMjE0S3JfS3VPNmRWa1RoTnAzeFo3dHpmWEllZUV1a1NaUUlWQWNsY3JDblJkd1Zpa1Q1a2M?oc=5\" target=\"_blank\">【日本】与党、2027年度税制改正。EV等の自動車税を重量別9段階に。2028年10月から導入 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sustainable Japan</font>",
+                "site_name": "Sustainable Japan",
+                "primary_category": "Policy",
+                "reason": "EV税制改正、重量税の変更など重要政策。",
+                "score": 90,
+                "is_highly_important": true
+            },
+            {
+                "id": 678649,
+                "title": "ＥＶ新税、最大９４００円に ２８年５月、重量税に上乗せ - 山陽新聞",
+                "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0ycGVmcFNvWlhzMmVzVmF6U0dpcFlKXzNOYmtqOHctcUpSaC1EZVE3U0JPTWJUd2VBMDNEenBESWdQSTlqVEVxMmV5UTFZZVZUN2lvcDVpVmZfRHNTSGRYWGNZX3lDbVduOERFRTBMWXZDM0MwUnBJVEd3cXE?oc=5",
+                "published": "Tue, 22 Dec 2026 20:59:24 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE0ycGVmcFNvWlhzMmVzVmF6U0dpcFlKXzNOYmtqOHctcUpSaC1EZVE3U0JPTWJUd2VBMDNEenBESWdQSTlqVEVxMmV5UTFZZVZUN2lvcDVpVmZfRHNTSGRYWGNZX3lDbVduOERFRTBMWXZDM0MwUnBJVEd3cXE?oc=5\" target=\"_blank\">ＥＶ新税、最大９４００円に ２８年５月、重量税に上乗せ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+                "site_name": "山陽新聞",
+                "primary_category": "Policy",
+                "reason": "EV税制改正、重量税上乗せの具体額。",
+                "score": 85,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "EV等の自動車税を車両重量別9段階に区分し、不均衡を是正",
+                "2028年10月以降登録車から適用、従来車両は対象外で経過措置を確保",
+                "財務省の当初案から大幅減額し、EV普及を阻害しない価格設定へ調整"
+            ],
+            "insight": "EV固有の軽重量問題に対する「重量税の重課」は、道路維持コストの公平負担という大義名分以上に、内燃機関からの税収減に対する国庫の防衛策です。最大9,400円という水準は、普及へのブレーキを避けつつ、ガソリン税の代替財源を確保するための「政治的妥協」の結果。今後の焦点は、インフラ利用料としての「走行距離課税」への将来的なシフトと、車格による二極化の進展です。"
+        }
+    },
+    {
+        "topic_name": "EV充電インフラの整備とデータ活用",
+        "article_ids": [
+            447744,
+            17971
+        ],
+        "articles": [
+            {
+                "id": 447744,
+                "title": "中国のEV充電インフラ、総数2600万を突破 - 人民網日本語版",
+                "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scTdpYy15T1dSUTBuX2RuU0pjZmg1d3hFZlFSbXpOblYwWGJMVjlKOEJLSWhjQVNMaVVqbXFKeXpQcUh5S0tROVJ0N0JaVkpOTFZhZmE1Um1MekQ3cVQ1RDJWU3JPRlpD?oc=5",
+                "published": "Wed, 23 Dec 2026 06:21:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5scTdpYy15T1dSUTBuX2RuU0pjZmg1d3hFZlFSbXpOblYwWGJMVjlKOEJLSWhjQVNMaVVqbXFKeXpQcUh5S0tROVJ0N0JaVkpOTFZhZmE1Um1MekQ3cVQ1RDJWU3JPRlpD?oc=5\" target=\"_blank\">中国のEV充電インフラ、総数2600万を突破</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">人民網日本語版</font>",
+                "site_name": "人民網日本語版",
+                "primary_category": "Infrastructure",
+                "reason": "中国の充電インフラ網の急拡大。",
+                "score": 65,
+                "is_highly_important": true
+            },
+            {
+                "id": 17971,
+                "title": "｢稼げるEV充電器｣データで導く 横浜市と損保、1万人の走行記録分析 - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhb0l6SDRoTVBsUlhPWEFBRUl3WGlqXzktY08tMm9kVVdCVWdQTzdndE5zTkpBVXZhUmQ5SUJWc3hLNzVkZDJyX2VqZGFWUkFMQkE5dXpNNVdHNEh5bGNOSndJMGxQaGVuVFlNVw?oc=5",
+                "published": "Wed, 23 Dec 2026 20:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBhb0l6SDRoTVBsUlhPWEFBRUl3WGlqXzktY08tMm9kVVdCVWdQTzdndE5zTkpBVXZhUmQ5SUJWc3hLNzVkZDJyX2VqZGFWUkFMQkE5dXpNNVdHNEh5bGNOSndJMGxQaGVuVFlNVw?oc=5\" target=\"_blank\">｢稼げるEV充電器｣データで導く 横浜市と損保、1万人の走行記録分析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "site_name": "日本経済新聞",
+                "primary_category": "Infrastructure",
+                "reason": "充電インフラ最適化に向けた走行データ分析。",
+                "score": 60,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "中国のEV充電インフラは2600万基を超え、個人用充電器の普及が全体の成長を牽引している",
+                "充電インフラの課題は『数』から『質と収益性』へとフェーズが移行している",
+                "走行データと損保等のビッグデータを活用した「需要予測型」の設置計画が採算性改善の鍵となる"
+            ],
+            "insight": "EV充電市場は「単なる設置数競争」から「行動データに基づいた最適配置」へと脱皮しました。中国のような国家主導の圧倒的な物量作戦に対し、日本勢は損保の走行ビッグデータを活用し、高稼働・高収益が見込める地点をピンポイントで狙う「高精度投資」で対抗する戦略です。充電インフラはもはや単なる設備ではなく、都市OSと融合したデータビジネスへと進化しています。"
+        }
+    }
+]

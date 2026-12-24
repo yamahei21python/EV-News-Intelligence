@@ -1,0 +1,44 @@
+[
+    {
+        "topic_name": "CEV補助金継続および終了に伴う対応",
+        "article_ids": [
+            618726,
+            318453,
+            636933
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "BYD「ラッコ」の出荷停止および再開",
+        "article_ids": [
+            484554,
+            607874,
+            618585
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "EU・英国間EV貿易における原産地規則調整",
+        "article_ids": [
+            221402,
+            895598
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "EV関連の自動車税制改正",
+        "article_ids": [
+            428131,
+            678649
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "EV充電インフラの整備とデータ活用",
+        "article_ids": [
+            447744,
+            17971
+        ],
+        "is_grouped": true
+    }
+]
