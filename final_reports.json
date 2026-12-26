@@ -1,36 +1,80 @@
 [
     {
-        "topic_name": "EV補助金の受付再開と状況",
+        "topic_name": "万博EVバスの廃棄処分",
         "article_ids": [
-            620504,
-            318453,
-            247562,
-            237905,
-            96930
+            159229,
+            692410,
+            979575
         ],
         "articles": [
             {
-                "id": 620504,
-                "title": "【前倒し】EV補助金、年末の登録も対象に〜年内は12月25日と28日の2日だけか - Touch Lab",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0tUU1FX2lwcGU1TURjeTQwbDRCbGRaX04wbHdmUzB0eFBUUGd0WUtTVHBnU21jS2IzeGtzUXpYemtGQkQtdjBuNnJmdGl1dUcxTUlhc1dkNW9LblcxRUI1SzBaSGNKT2U0QjJaVnhNMjBGT1pE?oc=5",
-                "published": "Thu, 24 Dec 2026 03:13:29 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0tUU1FX2lwcGU1TURjeTQwbDRCbGRaX04wbHdmUzB0eFBUUGd0WUtTVHBnU21jS2IzeGtzUXpYemtGQkQtdjBuNnJmdGl1dUcxTUlhc1dkNW9LblcxRUI1SzBaSGNKT2U0QjJaVnhNMjBGT1pE?oc=5\" target=\"_blank\">【前倒し】EV補助金、年末の登録も対象に〜年内は12月25日と28日の2日だけか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Touch Lab</font>",
-                "site_name": "Touch Lab",
-                "primary_category": "Policy",
-                "reason": "補助金の運用変更は直近の販売戦略に影響するため重要",
-                "score": 65,
+                "id": 159229,
+                "title": "【速報】「万博EVバス」全台廃棄へ 大阪メトロが処分費用を負担 販売元のEVモーターズ・ジャパンの破産手続きを受け費用回収困難に（読売テレビ） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRWxhZUVXY1pXNlNic2M2RWZKNHc4bHBQYU1Tb2ZnaWpSQ04xVDlEVERpZmFaeVNNX1V1RzlSNG5JRkR3Z2xRY1F2N0tPM0dZMXd0dFFkOEpOUVpzQTVYZGpySmpIaHdKZUNaekJUY0hDcEYtZk8ySkdEcklsd3c?oc=5",
+                "published": "Fri, 25 Dec 2026 15:00:58 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBqRWxhZUVXY1pXNlNic2M2RWZKNHc4bHBQYU1Tb2ZnaWpSQ04xVDlEVERpZmFaeVNNX1V1RzlSNG5JRkR3Z2xRY1F2N0tPM0dZMXd0dFFkOEpOUVpzQTVYZGpySmpIaHdKZUNaekJUY0hDcEYtZk8ySkdEcklsd3c?oc=5\" target=\"_blank\">【速報】「万博EVバス」全台廃棄へ 大阪メトロが処分費用を負担 販売元のEVモーターズ・ジャパンの破産手続きを受け費用回収困難に（読売テレビ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Corporate",
+                "reason": "大阪メトロのEVバス全廃棄という経営上の大きな損失と教訓。",
+                "score": 75,
                 "is_highly_important": true
             },
             {
-                "id": 318453,
-                "title": "CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒 - 日刊自動車新聞",
-                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5",
-                "published": "Thu, 24 Dec 2026 11:51:01 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5\" target=\"_blank\">CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "id": 692410,
+                "title": "万博EVバスをすべて廃棄処分へ 大阪メトロ、費用1億円は自社負担 [大阪・関西万博2025] - 朝日新聞",
+                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlc1ZET1h4UlJRVWJVTzEzMWkxVVA0ZklIQjV4dHhEc3dGbUVEWFdpVi1fX0xxNHlmYnNoblIzSHIxbERZYzh2ODlNdFZFOTZMM0lpdkZ6T1QyU3Njb3JESFlBRTF4cmc?oc=5",
+                "published": "Fri, 25 Dec 2026 10:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlc1ZET1h4UlJRVWJVTzEzMWkxVVA0ZklIQjV4dHhEc3dGbUVEWFdpVi1fX0xxNHlmYnNoblIzSHIxbERZYzh2ODlNdFZFOTZMM0lpdkZ6T1QyU3Njb3JESFlBRTF4cmc?oc=5\" target=\"_blank\">万博EVバスをすべて廃棄処分へ 大阪メトロ、費用1億円は自社負担 [大阪・関西万博2025]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
+                "site_name": "朝日新聞",
+                "primary_category": "Corporate",
+                "reason": "万博EVバス廃棄問題。企業ガバナンスと損失の明確化。",
+                "score": 70,
+                "is_highly_important": false
+            },
+            {
+                "id": 979575,
+                "title": "大阪メトロ、万博EVバスを1億円で廃棄へ 販売元破産で引き取り断念 - 日本経済新聞",
+                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WVWh3MEwxSUdDbm1DQXFQMTZpbkJKY0F3ZEFrU2lZX2ZRbGYxWkZwLVZZY1VNQ3BEUXZ1SmpKbDVQNlh0eVVDallId2c5OXBjYm1SSnE0elRlSmJNdDdNbE5JTzdaNDU1cUFabA?oc=5",
+                "published": "Fri, 25 Dec 2026 06:39:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9WVWh3MEwxSUdDbm1DQXFQMTZpbkJKY0F3ZEFrU2lZX2ZRbGYxWkZwLVZZY1VNQ3BEUXZ1SmpKbDVQNlh0eVVDallId2c5OXBjYm1SSnE0elRlSmJNdDdNbE5JTzdaNDU1cUFabA?oc=5\" target=\"_blank\">大阪メトロ、万博EVバスを1億円で廃棄へ 販売元破産で引き取り断念</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "site_name": "日本経済新聞",
+                "primary_category": "Corporate",
+                "reason": "大手メディアによる万博EVバス廃棄問題の報。信頼性が高い。",
+                "score": 75,
+                "is_highly_important": true
+            }
+        ],
+        "is_grouped": true,
+        "analysis": {
+            "summary_points": [
+                "万博レガシーの瓦解：大阪メトロが導入したEVバス全191台の廃棄を決定し、追加で約1億円の費用を自社負担する。",
+                "債権回収の断念：販売元であるEVモーターズ・ジャパンの破産により、約55億円の再生債権や購入代金の返還請求が事実上不可能となった。",
+                "ガバナンスの欠如：実績重視のスタートアップ選定と安全リスクへの認識不足が、税金投入による99億円規模のプロジェクト失敗を招いた。"
+            ],
+            "insight": "本件は単なる「車両トラブル」ではなく、公共交通のDX化におけるデューデリジェンスの甘さが招いた経営的失態です。ファブレス企業への過度な依存、技術的検証の不徹底、そして万博という期限への焦りが「導入ありき」の意思決定を生みました。ESG投資の旗印の下、リスク管理を放棄したツケは極めて大きく、都市交通の公共性を担う事業者としてのガバナンスと調達リテラシーが厳しく問われます。"
+        }
+    },
+    {
+        "topic_name": "CEV（電気自動車等）購入補助金の再開と継続",
+        "article_ids": [
+            618726,
+            247562,
+            314838,
+            237905,
+            710999,
+            208264
+        ],
+        "articles": [
+            {
+                "id": 618726,
+                "title": "EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5",
+                "published": "Fri, 25 Dec 2026 09:48:38 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pTk9KSENmS3FzdnpHdi12TVEwc1JJZXhpcFlEM2c3OV9xdXdNWktLY2EyOVNMbTFXRlFnM1dOamsyQ00yTU11TDB0LXVwekRwaWc?oc=5\" target=\"_blank\">EVなどのCEV補助金、2027年1月以降も継続へ 補助額は6～8割ほどに抑制 切れ目ない補助で買い控え回避</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
                 "site_name": "日刊自動車新聞",
                 "primary_category": "Policy",
-                "reason": "EV補助金終了による市場への影響予測",
-                "score": 65,
+                "reason": "EV補助金の将来方針に関する専門的な報道。市場予測に直結。",
+                "score": 85,
                 "is_highly_important": true
             },
             {
@@ -41,863 +85,151 @@
                 "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFA0NW02LTFwNm1PWDFvb01zMU11cjBUREZCR1M1bUY4dG8wN1k0ZnNFdG1WTUNueUcyV2VYWTlQZV9YVmg2OG94akhSVllZTF9EY19jUVNoQ1JLRFZKLTRycWpwWjRrN3YzTVA3bnNDRkhzdw?oc=5\" target=\"_blank\">EV補助金きょう再開 補助額これまでの6割程度 来年度予算案で1100億円確保</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">テレ朝NEWS</font>",
                 "site_name": "テレ朝NEWS",
                 "primary_category": "Policy",
-                "reason": "補助金再開の具体的な経済政策",
-                "score": 70,
+                "reason": "補助金再開の速報。市場インセンティブに即時影響。",
+                "score": 80,
                 "is_highly_important": true
+            },
+            {
+                "id": 314838,
+                "title": "EV補助金が再開、上限は78万円に 予算確保で前倒し、来年4月に見直し - BigGo ファイナンス",
+                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PSVNnTDhsSXo2d2hZSjZlZTBaS0FEa1VOSHFTcFZORDRrZ1RxS082SHRMaDFfT1lsOWhqSE5QYmdZekpBTkFiWWVVSHFHV3JfSjFkelZQMjF3cVN4N2dBRXJpczRQM0lVTnpiS1RFbTg1eENJ?oc=5",
+                "published": "Fri, 25 Dec 2026 00:55:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1PSVNnTDhsSXo2d2hZSjZlZTBaS0FEa1VOSHFTcFZORDRrZ1RxS082SHRMaDFfT1lsOWhqSE5QYmdZekpBTkFiWWVVSHFHV3JfSjFkelZQMjF3cVN4N2dBRXJpczRQM0lVTnpiS1RFbTg1eENJ?oc=5\" target=\"_blank\">EV補助金が再開、上限は78万円に 予算確保で前倒し、来年4月に見直し</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
+                "site_name": "BigGo ファイナンス",
+                "primary_category": "Policy",
+                "reason": "補助金再開の詳細情報。",
+                "score": 70,
+                "is_highly_important": false
             },
             {
                 "id": 237905,
-                "title": "EV補助金、25日登録車から再開 経産省が前倒しを発表 - 日本経済新聞",
+                "title": "EV補助金、12月25日登録車から再開 経産省が前倒しを発表 - 日本経済新聞",
                 "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYmZ6aXVhNVdxN2N4eGJ3UUNzZG5HSUlCQVZSbFJ1cFlWMWQ1TjR3cF9JTUlsWWp4ZmZpYXJFbHU2R0dmTk0tWkg5dXE4MW45LVFzREg5eDlQS1prZmRxMG92Q2RGLWEtMjhfdg?oc=5",
                 "published": "Fri, 25 Dec 2026 00:30:35 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYmZ6aXVhNVdxN2N4eGJ3UUNzZG5HSUlCQVZSbFJ1cFlWMWQ1TjR3cF9JTUlsWWp4ZmZpYXJFbHU2R0dmTk0tWkg5dXE4MW45LVFzREg5eDlQS1prZmRxMG92Q2RGLWEtMjhfdg?oc=5\" target=\"_blank\">EV補助金、25日登録車から再開 経産省が前倒しを発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9LYmZ6aXVhNVdxN2N4eGJ3UUNzZG5HSUlCQVZSbFJ1cFlWMWQ1TjR3cF9JTUlsWWp4ZmZpYXJFbHU2R0dmTk0tWkg5dXE4MW45LVFzREg5eDlQS1prZmRxMG92Q2RGLWEtMjhfdg?oc=5\" target=\"_blank\">EV補助金、12月25日登録車から再開 経産省が前倒しを発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
                 "site_name": "日本経済新聞",
                 "primary_category": "Policy",
-                "reason": "補助金再開の詳細（経済メディア）",
+                "reason": "補助金再開の日程確定は重要情報。",
+                "score": 80,
+                "is_highly_important": true
+            },
+            {
+                "id": 710999,
+                "title": "ＥＶ補助金が再開、補助額は４割減の最大７８万円…ＰＨＶや燃料電池車も減額（読売新聞オンライン） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMF9qVXMtdURJdTVuTGRwNVRyR1RKSFJ5dlcwNGh1ZzJGNUUzSThYM1dtTXVoTVlROGNtREhyNkZCaVROZ184X1k1TlpuTTlEb05sMmRTbnhPMEoxbkFOVHNsMXVnM0FVQl9hYUZiNXhadFh6c3U5TE12Q09XZHc?oc=5",
+                "published": "Fri, 25 Dec 2026 15:46:52 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMF9qVXMtdURJdTVuTGRwNVRyR1RKSFJ5dlcwNGh1ZzJGNUUzSThYM1dtTXVoTVlROGNtREhyNkZCaVROZ184X1k1TlpuTTlEb05sMmRTbnhPMEoxbkFOVHNsMXVnM0FVQl9hYUZiNXhadFh6c3U5TE12Q09XZHc?oc=5\" target=\"_blank\">ＥＶ補助金が再開、補助額は４割減の最大７８万円…ＰＨＶや燃料電池車も減額（読売新聞オンライン）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "減額の詳細を含むため、市場への影響度が明確。",
+                "score": 75,
+                "is_highly_important": true
+            },
+            {
+                "id": 208264,
+                "title": "EV補助金 今月25日登録新車から4月以降の補助金申請が可能に 来年度の予算が閣議決定 EVは最大で78万円補助 - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56VmJBbE5ieFlpZ01UX2ZnZTJRRUlSaVdTcFU5aVVGUHYxbFk5Y1RXMlJnaUlKNnE5dHN1cXVNc1VXUmlOZERXNThyUmVxN200S3BCX2hvQlYyLWM2OUduck5NV0VhSHkxTVRMS0thbTJlQ1E3QjJNMlVhNjNHNGM?oc=5",
+                "published": "Fri, 25 Dec 2026 00:47:52 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE56VmJBbE5ieFlpZ01UX2ZnZTJRRUlSaVdTcFU5aVVGUHYxbFk5Y1RXMlJnaUlKNnE5dHN1cXVNc1VXUmlOZERXNThyUmVxN200S3BCX2hvQlYyLWM2OUduck5NV0VhSHkxTVRMS0thbTJlQ1E3QjJNMlVhNjNHNGM?oc=5\" target=\"_blank\">EV補助金 今月25日登録新車から4月以降の補助金申請が可能に 来年度の予算が閣議決定 EVは最大で78万円補助</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Policy",
+                "reason": "補助金の詳細条件とスケジュール。",
                 "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 96930,
-                "title": "EV補助金、来春に受け付け再開 経産省（時事通信） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSC1rUkk1MHB1LW5qVWJReFFmUENYanBjY2VXTXY0U3NEWWI1MXJad0hjcjFhWmM3SWJoQzJqMFN3NUgzSkRTR0ktcm9ZdnhBdFhTUE5YTzhwXzg4bEdfeVE2NWdmak83SFB5dTZ3Y3FGV3BUbHZfbmdFSTVJNjQ?oc=5",
-                "published": "Fri, 25 Dec 2026 00:56:35 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5OSC1rUkk1MHB1LW5qVWJReFFmUENYanBjY2VXTXY0U3NEWWI1MXJad0hjcjFhWmM3SWJoQzJqMFN3NUgzSkRTR0ktcm9ZdnhBdFhTUE5YTzhwXzg4bEdfeVE2NWdmak83SFB5dTZ3Y3FGV3BUbHZfbmdFSTVJNjQ?oc=5\" target=\"_blank\">EV補助金、来春に受け付け再開 経産省（時事通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "補助金の運用変更（速報性重視）",
-                "score": 60,
-                "is_highly_important": true
+                "is_highly_important": false
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "EV補助金の申請受付を、2027年度予算案の閣議決定に基づき12月25日から前倒しで再開",
-                "補助金額は予算確保の制約から、従来の最大130万円から78万円へと大幅な減額（約6割）へ",
-                "販売現場の混乱を避けるため登録日ベースで対象を遡及するが、実質的な支給は2027年4月以降"
+                "補助金の支給枠を2027年度予算で確保し、12月25日登録分から遡及適用する形で空白期間を回避",
+                "補助額は車種により従来比約4割減となり、EV上限は130万円から78万円へ大幅に抑制",
+                "来年4月に補助額および審査基準の再見直しを予定しており、市場動向に応じた柔軟な運用へシフト"
             ],
-            "insight": "今回の補助金再開は、販売現場の冷え込みと駆け込み需要への配慮による「継ぎ接ぎ」の政策対応です。実質的な減額はEV普及の減速を意味し、補助金依存モデルからの転換を促す苦肉の策と言えます。メーカーには「補助金ありき」の価格戦略の見直しと、持続可能な収益体質への早期転換が厳しく問われる局面に入っています。"
+            "insight": "今回の措置は、予算枯渇による買い控えという最悪のシナリオを回避するための苦肉の策です。補助額の約4割カットは、EV普及の「量」から、財政規律を伴う「質」への転換を意味します。4月以降の再見直しが控える中、実質購入単価の上昇は避けられず、メーカーにとっては車両本体価格の競争力と、補助金に依存しない自律的なEV販売モデルの構築が喫緊の課題となります。"
         }
     },
     {
-        "topic_name": "新興EVメーカー「EMT」の日本進出",
+        "topic_name": "EV急速充電の採算ラインとテラチャージ戦略",
         "article_ids": [
-            795404,
-            882576,
-            389821,
-            851119,
-            162194
+            902514,
+            913019
         ],
         "articles": [
             {
-                "id": 795404,
-                "title": "新興EMT、中国工場で年6万台 軽EV「EMTA」来春投入 - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NOWpjTV9FaWtjcG81UUlyT2trMVcwSkdpalBmMTBhclh0RWVjemdQSThUeG9nMmlPeU15QmRCT0RMYWMzYUJiV2xhQk0xZHZqcjNwUkMtNkVTMXBCM25TQUtHZ2ZIRHJBVS1PaDh2RThlbHp5?oc=5",
-                "published": "Thu, 24 Dec 2026 09:05:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5NOWpjTV9FaWtjcG81UUlyT2trMVcwSkdpalBmMTBhclh0RWVjemdQSThUeG9nMmlPeU15QmRCT0RMYWMzYUJiV2xhQk0xZHZqcjNwUkMtNkVTMXBCM25TQUtHZ2ZIRHJBVS1PaDh2RThlbHp5?oc=5\" target=\"_blank\">新興EMT、中国工場で年6万台 軽EV「EMTA」来春投入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
-                "primary_category": "Corporate Strategy",
-                "reason": "新興メーカーによる軽EVの量産体制構築と市場投入",
-                "score": 60,
-                "is_highly_important": true
-            },
-            {
-                "id": 882576,
-                "title": "新型軽EVの中国工場公開 日本向けに年6万台能力 (共同通信) - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnBYSnFnT0pqeUVxdG9rR2ZkXzctZ3lPc000NGNkNkx1ald1Y2RRejd4d3dXTzd4VVNQRWdablNYRnhYQzViZ0VSeXpaRjFJd2ZrMG9SQklKNEJySkg3OXRqTkFHS2hZT2xOd1hFcURtb25FcFU1cjRBbWJTRHFmY1NMaXJHLXlBMHNHYmVB?oc=5",
-                "published": "Thu, 24 Dec 2026 08:54:33 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnBYSnFnT0pqeUVxdG9rR2ZkXzctZ3lPc000NGNkNkx1ald1Y2RRejd4d3dXTzd4VVNQRWdablNYRnhYQzViZ0VSeXpaRjFJd2ZrMG9SQklKNEJySkg3OXRqTkFHS2hZT2xOd1hFcURtb25FcFU1cjRBbWJTRHFmY1NMaXJHLXlBMHNHYmVB?oc=5\" target=\"_blank\">新型軽EVの中国工場公開 日本向けに年6万台能力 (共同通信)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Strategic Alliance",
-                "reason": "老舗ブランドと中国EV勢の提携は構造転換を示す象徴的事例",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 389821,
-                "title": "EMTAの軽自動車EVは脅威か? 中国工場で見た「日本品質」 - マイナビニュース",
-                "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qS3BfYmNIdU5GWGI3ZElIaDFUY0s3X3dmcjRobDZISFVTWGR1d3hOVzZXS3R1aENGVzRQYlBNY21CTUR3X0ViSzRxbHhPOGdDVThlZG4yX0syQ3MycFREZQ?oc=5",
-                "published": "Thu, 24 Dec 2026 03:30:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qS3BfYmNIdU5GWGI3ZElIaDFUY0s3X3dmcjRobDZISFVTWGR1d3hOVzZXS3R1aENGVzRQYlBNY21CTUR3X0ViSzRxbHhPOGdDVThlZG4yX0syQ3MycFREZQ?oc=5\" target=\"_blank\">EMTAの軽自動車EVは脅威か? 中国工場で見た「日本品質」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">マイナビニュース</font>",
-                "site_name": "マイナビニュース",
-                "primary_category": "Corporate Strategy",
-                "reason": "中国製日本向けEVの品質と戦略的脅威の分析",
-                "score": 65,
-                "is_highly_important": true
-            },
-            {
-                "id": 851119,
-                "title": "中国で生産、ガソリン車並み価格に…EMTが来春軽EV投入 - ニュースイッチ by 日刊工業新聞社",
-                "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1FS2YxVFBha1kyR2xVNVN1OEQtb2FIZC1VT0pUUERjNFdtYlM4TzA1LWdsNTg0VXpfcHNvaEdFcm50QQ?oc=5",
-                "published": "Thu, 24 Dec 2026 03:01:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1FS2YxVFBha1kyR2xVNVN1OEQtb2FIZC1VT0pUUERjNFdtYlM4TzA1LWdsNTg0VXpfcHNvaEdFcm50QQ?oc=5\" target=\"_blank\">中国で生産、ガソリン車並み価格に…EMTが来春軽EV投入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースイッチ by 日刊工業新聞社</font>",
-                "site_name": "ニュースイッチ by 日刊工業新聞社",
-                "primary_category": "Corporate Strategy",
-                "reason": "中国メーカーの軽EV市場への具体的参入戦略",
-                "score": 65,
-                "is_highly_important": true
-            },
-            {
-                "id": 162194,
-                "title": "奇瑞出資の新ブランドが日本の軽EV市場へ、「本丸に踏み込む」と中国メディア (2026年12月24日掲載) - ライブドアニュース",
-                "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YTHNLMTN3UUVCLWxhUFVtNmZjTlVodVNVdW9Qb2NTYWEzQzF3enN4Zzl1UlB3Nkx6OV9uTERKZGlqQS0wNFNuemRWMkg1SDZzOGZwZWw5U2pNUW1LQUE?oc=5",
-                "published": "Thu, 24 Dec 2026 09:00:02 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YTHNLMTN3UUVCLWxhUFVtNmZjTlVodVNVdW9Qb2NTYWEzQzF3enN4Zzl1UlB3Nkx6OV9uTERKZGlqQS0wNFNuemRWMkg1SDZzOGZwZWw5U2pNUW1LQUE?oc=5\" target=\"_blank\">奇瑞出資の新ブランドが日本の軽EV市場へ、「本丸に踏み込む」と中国メディア (2026年12月24日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-                "site_name": "ライブドアニュース",
-                "primary_category": "Corporate Strategy",
-                "reason": "中国メーカーの日本軽EV市場本格参入の兆候",
-                "score": 65,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "中国の奇瑞汽車との提携により、わずか2年での市場投入と、遊休施設活用による初期投資抑制を実現したスピード戦略。",
-                "販売・整備網にオートバックスセブンを活用し、新興EVメーカーの最大の弱点であるアフターサービスへの不安を払拭。",
-                "自動化率99%の最新鋭設備と、日本人技術者による品質管理の融合という「日中ハイブリッド品質」モデルの構築。"
-            ],
-            "insight": "EMTの戦略は、BYDのような完成車輸入の枠を超え、日本の「軽」という聖域へ現地の商習慣と製造リソースを最適化して突き刺す異質な参入である。特にオートバックスの全国網を活用した販売・整備体制は、既存のディーラー網を持たない弱点を強みに変える巧妙な一歩だ。勝負は、量産時にも日本品質が維持されるか、という製造現場の持続性に集約される。"
-        }
-    },
-    {
-        "topic_name": "米子市における中国製EVバスの部品調達停滞",
-        "article_ids": [
-            715067,
-            721531
-        ],
-        "articles": [
-            {
-                "id": 715067,
-                "title": "米子市「自動運転バス」に誤算、1.6億円の中国製EVを止めた「部品調達」の盲点 - Merkmal",
-                "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KUTNDMnJzTk1MOEFCSGNhMktfMWR5WlM5T1hKNU9YMTh5VlVuRkRtZHdBUVVNOWVXYjJoT2Z0OENVdExRc3BKbDNn?oc=5",
-                "published": "Thu, 24 Dec 2026 04:33:35 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KUTNDMnJzTk1MOEFCSGNhMktfMWR5WlM5T1hKNU9YMTh5VlVuRkRtZHdBUVVNOWVXYjJoT2Z0OENVdExRc3BKbDNn?oc=5\" target=\"_blank\">米子市「自動運転バス」に誤算、1.6億円の中国製EVを止めた「部品調達」の盲点</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Merkmal</font>",
-                "site_name": "Merkmal",
+                "id": 902514,
+                "title": "「急速充電の採算ラインはEV保有240万台」とテラチャージ副社長 - オルタナ",
+                "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1UEw2VEFWb296Q0x6aTFVRkhvR1lPa1Q0YWRaSkxHX0FNbndwb3RZTmVjak9Ta2Y1b2p0ajVUeUo4Z3hIeTFRcg?oc=5",
+                "published": "Fri, 25 Dec 2026 22:03:02 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTFA1UEw2VEFWb296Q0x6aTFVRkhvR1lPa1Q0YWRaSkxHX0FNbndwb3RZTmVjak9Ta2Y1b2p0ajVUeUo4Z3hIeTFRcg?oc=5\" target=\"_blank\">「急速充電の採算ラインはEV保有240万台」とテラチャージ副社長</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">オルタナ</font>",
+                "site_name": "オルタナ",
                 "primary_category": "Infrastructure",
-                "reason": "中国製EVの保守メンテナンスという潜在リスクの顕在化",
+                "reason": "採算ラインに関するデータはインフラ普及の重要指標。",
                 "score": 75,
                 "is_highly_important": true
             },
             {
-                "id": 721531,
-                "title": "満足度99%から一転、1.6億円の中国製自動運転EVバスが停止――米子市が見落とした「部品調達50日」の罠 - MSRweb",
-                "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PcGIzaHd4QUxvSWRRX1ktVmdOTGttOUhwaXZSd3lmTlBFeFdPcHRRbUZpUXgwTnNjZmNHLUpER1RmS0JvcVVr?oc=5",
-                "published": "Thu, 24 Dec 2026 03:11:07 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PcGIzaHd4QUxvSWRRX1ktVmdOTGttOUhwaXZSd3lmTlBFeFdPcHRRbUZpUXgwTnNjZmNHLUpER1RmS0JvcVVr?oc=5\" target=\"_blank\">満足度99%から一転、1.6億円の中国製自動運転EVバスが停止――米子市が見落とした「部品調達50日」の罠</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MSRweb</font>",
-                "site_name": "MSRweb",
+                "id": 913019,
+                "title": "「EV240万台普及が急速充電の採算ライン」とテラチャージ副社長: 28年度からNACSにも対応へ（オルタナ） - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KUlp6N3dtd2pFWVlrQWpCMkhBczlTbllzT0dyZXc2RUdEUTJMdkU2U1BtNy1aMzlmcEZCMi05aV9ENk9NWGF6SFdfclBYeUZfQzliemdSN3lKQWQ4eHRsMno1Vkx5X3NRX2VyMVl4M3kzdmx4V1dmUzdoeEpkdGc?oc=5",
+                "published": "Fri, 25 Dec 2026 23:30:42 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1KUlp6N3dtd2pFWVlrQWpCMkhBczlTbllzT0dyZXc2RUdEUTJMdkU2U1BtNy1aMzlmcEZCMi05aV9ENk9NWGF6SFdfclBYeUZfQzliemdSN3lKQWQ4eHRsMno1Vkx5X3NRX2VyMVl4M3kzdmx4V1dmUzdoeEpkdGc?oc=5\" target=\"_blank\">「EV240万台普及が急速充電の採算ライン」とテラチャージ副社長: 28年度からNACSにも対応へ（オルタナ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
                 "primary_category": "Infrastructure",
-                "reason": "前項の続報、サプライチェーンの脆弱性を示す重要事例",
-                "score": 75,
+                "reason": "採算ラインと技術仕様（NACS）への対応。",
+                "score": 80,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "中国製EVバスの部品供給体制の脆弱性が露呈し、公共交通としての事業継続が困難に",
-                "行政側の車両選定・契約時に保守物流の視点が欠落しており、運用計画が破綻",
-                "調達手続きの不備や補助金リスクを招くなど、地方自治体の導入ガバナンスが機能不全"
+                "急速充電事業の採算分岐点はEV保有台数240万台（現状40万台強）と試算",
+                "ミライズエネチェンジの事業承継により、充電網の規模拡大と効率化を加速",
+                "北米規格NACSの採用は、グローバル標準化と自動車メーカーの要望に応える戦略"
             ],
-            "insight": "本件は単なる中国製車両の品質問題ではなく、社会実装における「ダウンタイム許容限界」の認識不足が招いた必然の失敗です。公共交通は稼働率が命であり、調達から修理完了までのリードタイムを契約段階で定義し、国内在庫確保を担保できない車両は「導入対象外」とすべきでした。国籍に関わらず、保守物流の最適化なしに自動運転の持続可能性は語れません。"
+            "insight": "インフラ専業が規模の経済を追求するフェーズに移行した。テラチャージの採算分岐点240万台という数値は、普及期への渇望と補助金依存からの自立に向けた冷静な逆算だ。NACS採用は単なる規格争いではなく、メーカーのグローバル戦略に食い込むための「データ供給拠点」への進化を意味する。今後は公共充電の寡占化と、家庭向けV2Hを通じたエネルギーマネジメントへのシフトが勝敗を分ける。"
         }
     },
     {
-        "topic_name": "日EU間におけるEV補助金およびレアアース確保の協議",
+        "topic_name": "ホンダと日産のEV・電池領域における資本提携模索",
         "article_ids": [
-            589169,
-            41655,
-            508725,
-            13843
+            645166,
+            140278
         ],
         "articles": [
             {
-                "id": 589169,
-                "title": "【速報】EV補助金や経済安保で日EU包括協議へ - 47NEWS",
-                "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URTdkdnFwQlU1eldNN1RLNGNSaURBeV9DYi1Nc2RIWDF5Zk12ZjJFUGlIcmY4NkZqWmx4SmJSMlJPenBnNkE4RFlERQ?oc=5",
-                "published": "Thu, 24 Dec 2026 05:53:49 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URTdkdnFwQlU1eldNN1RLNGNSaURBeV9DYi1Nc2RIWDF5Zk12ZjJFUGlIcmY4NkZqWmx4SmJSMlJPenBnNkE4RFlERQ?oc=5\" target=\"_blank\">【速報】EV補助金や経済安保で日EU包括協議へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">47NEWS</font>",
-                "site_name": "47NEWS",
-                "primary_category": "Policy",
-                "reason": "日EU間の包括的協議は通商政策として非常に重要",
+                "id": 645166,
+                "title": "日産ホンダ資本提携模索 赤沢経産大臣「前向きに受け止めたい」 中国EVの躍進を背景に企業間の協業を好意的に捉える - Yahoo!ニュース",
+                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYlhzMGxpc0ZQNzg3UzZNUnExQkdDZ1RvOUtEVEZsSXhUTFc3akdxWGpnczdTNmF1c3hraXlRZDJzMGExRktxYlZyV056UUhOZDhlVUFEcnI1VlVXZVVrZ0g2N0J2YUt4MS1IQnFsOEhQQUdIOXJlQ0NvY294VlU?oc=5",
+                "published": "Fri, 25 Dec 2026 08:09:27 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYlhzMGxpc0ZQNzg3UzZNUnExQkdDZ1RvOUtEVEZsSXhUTFc3akdxWGpnczdTNmF1c3hraXlRZDJzMGExRktxYlZyV056UUhOZDhlVUFEcnI1VlVXZVVrZ0g2N0J2YUt4MS1IQnFsOEhQQUdIOXJlQ0NvY294VlU?oc=5\" target=\"_blank\">日産ホンダ資本提携模索 赤沢経産大臣「前向きに受け止めたい」 中国EVの躍進を背景に企業間の協業を好意的に捉える</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+                "site_name": "Yahoo!ニュース",
+                "primary_category": "Strategic Partnership",
+                "reason": "日産・ホンダ提携に対する政府の見解。",
                 "score": 90,
                 "is_highly_important": true
             },
             {
-                "id": 41655,
-                "title": "欧州製ＥＶ優遇策が越年審議 ＥＵ加盟国、日韓製の扱い焦点 - 山陽新聞",
-                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tcENfNHR0SGFvSnBwci1tZHJKQW9VVl9Va1g0bTNmODFZTGRKYjFlU1VPSzhJZUhVVjFOQjZSU3ozcEFxcmZHWHJxVl9zdkVURnc?oc=5",
-                "published": "Thu, 24 Dec 2026 20:06:16 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tcENfNHR0SGFvSnBwci1tZHJKQW9VVl9Va1g0bTNmODFZTGRKYjFlU1VPSzhJZUhVVjFOQjZSU3ozcEFxcmZHWHJxVl9zdkVURnc?oc=5\" target=\"_blank\">欧州製ＥＶ優遇策が越年審議 ＥＵ加盟国、日韓製の扱い焦点</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-                "site_name": "山陽新聞",
-                "primary_category": "Policy",
-                "reason": "EUの優遇策と日本の通商交渉の焦点",
-                "score": 80,
-                "is_highly_important": true
-            },
-            {
-                "id": 508725,
-                "title": "日EU、希土類確保協議 EV優遇と包括 - 沖縄タイムス社",
-                "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDNzUzQUdKVkZLOGROYmtKMEJoWWt0Q3NCcnFRcXA0LWZMcFRYblBLWmdtbzZOdk9RY2ttODdXNHlhSnEyYmhubU9KSllhLXIzb1MtWnZTdE1rVkE4NkE?oc=5",
-                "published": "Thu, 24 Dec 2026 18:57:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDNzUzQUdKVkZLOGROYmtKMEJoWWt0Q3NCcnFRcXA0LWZMcFRYblBLWmdtbzZOdk9RY2ttODdXNHlhSnEyYmhubU9KSllhLXIzb1MtWnZTdE1rVkE4NkE?oc=5\" target=\"_blank\">日EU、希土類確保協議 EV優遇と包括</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">沖縄タイムス社</font>",
-                "site_name": "沖縄タイムス社",
-                "primary_category": "Policy",
-                "reason": "希土類確保とEV優遇の国際協議",
-                "score": 85,
-                "is_highly_important": true
-            },
-            {
-                "id": 13843,
-                "title": "レアアースの安定確保を協議 日本とEU、EV補助と包括で (共同通信) - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0FEdlhSaVlTRXV5SGstS3NUZW95el9lR2RLb0lheWdPc3YxMGdJV0t2ZG8xTTJ6a0JkM1IzSS1aZDR5a1ZzN0R0NzZrVHRKQUJnWEowZGdzU3RsVkgtMDlMTnpJMlNCNUZlRmEwZjN1a0l0UERQNWtxTW1pZ3JqaThIcjQxNDdXMTF3ejJB?oc=5",
-                "published": "Thu, 24 Dec 2026 06:34:04 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0FEdlhSaVlTRXV5SGstS3NUZW95el9lR2RLb0lheWdPc3YxMGdJV0t2ZG8xTTJ6a0JkM1IzSS1aZDR5a1ZzN0R0NzZrVHRKQUJnWEowZGdzU3RsVkgtMDlMTnpJMlNCNUZlRmEwZjN1a0l0UERQNWtxTW1pZ3JqaThIcjQxNDdXMTF3ejJB?oc=5\" target=\"_blank\">レアアースの安定確保を協議 日本とEU、EV補助と包括で (共同通信)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "資源確保と通商政策の融合",
-                "score": 85,
+                "id": 140278,
+                "title": "ホンダ 日産に出資要請 ＥＶ電池会社へ 提携判断に影響も - 読売新聞",
+                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81VWpJLTFRT2owcS1zZl9sNnpfS2k5aWxZam1hakotT1VlOUtvem85RWl2aWY4TUxnWWJ4Umc2M2EyRm9OM0dTNWx4bUw2dXZnTjRVRnN4SXZ2b3VXUEliSnI5NA?oc=5",
+                "published": "Fri, 25 Dec 2026 20:00:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE81VWpJLTFRT2owcS1zZl9sNnpfS2k5aWxZam1hakotT1VlOUtvem85RWl2aWY4TUxnWWJ4Umc2M2EyRm9OM0dTNWx4bUw2dXZnTjRVRnN4SXZ2b3VXUEliSnI5NA?oc=5\" target=\"_blank\">ホンダ 日産に出資要請 ＥＶ電池会社へ 提携判断に影響も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
+                "site_name": "読売新聞",
+                "primary_category": "Strategic Partnership",
+                "reason": "日産との連携強化。経営の重要戦略。",
+                "score": 90,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "日本とEUは、2026年1月にEV補助金およびレアアース安定確保を含む包括的経済安保協議を開始",
-                "EU域内での日本製EVへの補助金適用を巡り、域内産業保護を掲げるフランスと他加盟国の間で意見が割れ、調整が越年",
-                "米中対立の激化と中国によるレアアース輸出規制強化の懸念を受け、日EU間でのサプライチェーン強靭化が急務"
+                "ホンダと日産によるEV・車載電池領域での資本提携に向けた具体的交渉の開始",
+                "中国勢の圧倒的なEV競争力と価格攻勢に対する防衛策としての協業",
+                "政府（経産省）の後押しもあり、日本の自動車産業の構造再編が加速する可能性"
             ],
-            "insight": "日欧のEV補助金協議は、単なる通商問題を超え、中国依存からの脱却を急ぐ経済安保戦略の試金石です。フランスが日韓勢の排除を主張するのは、域内の産業競争力低下への焦燥感の裏返し。日本としては、レアアース供給網というEUが喉から手が出るほど欲しい『カード』を交渉材料に、EV優遇枠の死守と、中国抜きの供給チェーン再構築をセットで勝ち取る高度な政治取引が求められます。"
-        }
-    },
-    {
-        "topic_name": "イクヨによるEVモーターズ・ジャパンの事業承継",
-        "article_ids": [
-            568614
-        ],
-        "articles": [
-            {
-                "id": 568614,
-                "title": "イクヨ、EVモーターズ・ジャパンの再建スポンサーに名乗り EVバス事業を取得 製品保証も承継 - 日刊自動車新聞",
-                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IdkUtODNzRFlRX1VjTVZYZGVEdzRhSm9lUFBnb0w2d1oybE14Y0FFc1pFQnFzUkEtT2o4Y0lOV09QSVFZQ1JBU2VUcm9MSkxfbHc?oc=5",
-                "published": "Thu, 24 Dec 2026 10:45:49 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IdkUtODNzRFlRX1VjTVZYZGVEdzRhSm9lUFBnb0w2d1oybE14Y0FFc1pFQnFzUkEtT2o4Y0lOV09QSVFZQ1JBU2VUcm9MSkxfbHc?oc=5\" target=\"_blank\">イクヨ、EVモーターズ・ジャパンの再建スポンサーに名乗り EVバス事業を取得 製品保証も承継</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
-                "site_name": "日刊自動車新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "EVバス事業の再建スポンサー選定は業界再編に関わるため重要",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "イクヨが民事再生中のEVモーターズ・ジャパン（EVMJ）のEVバス事業を譲受し、再建スポンサーとして参画。",
-                "車両不具合による経営破綻の教訓から、製造業としての厳格な品質管理プロセスとガバナンス体制の再構築を強調。",
-                "自動運転プラットフォーム開発やエネルギーマネジメント事業への転換・活用を成長の柱に据える戦略。"
-            ],
-            "insight": "EVMJの凋落は、中国製商用EVの安易な導入と品質管理の甘さが招いた典型的な失敗です。イクヨによる事業承継は、単なる資産買収ではなく「信頼の再構築」という難題への挑戦といえます。製造業のノウハウをどうソフトウェアや制御技術に融合させるか、また負の遺産である製品保証をどう捌くかが、今後の再生の分水嶺となるでしょう。"
-        }
-    },
-    {
-        "topic_name": "中国の電池産業の蓄電用途への拡大",
-        "article_ids": [
-            977882
-        ],
-        "articles": [
-            {
-                "id": 977882,
-                "title": "中国の電池産業、EV向けから蓄電用途へも拡大 11月の販売86％増、輸出2.1倍 - 36Kr Japan",
-                "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BMUVjTTl2X2ZzWTg4LVNuOWFWWUJTOXdtV2I0UnBaSE0wSHNYbW4zZ0lJRko1UVpaYnI0?oc=5",
-                "published": "Thu, 24 Dec 2026 09:03:25 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BMUVjTTl2X2ZzWTg4LVNuOWFWWUJTOXdtV2I0UnBaSE0wSHNYbW4zZ0lJRko1UVpaYnI0?oc=5\" target=\"_blank\">中国の電池産業、EV向けから蓄電用途へも拡大 11月の販売86％増、輸出2.1倍</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr Japan</font>",
-                "site_name": "36Kr Japan",
-                "primary_category": "Supply Chain",
-                "reason": "中国電池産業の動向はEVサプライチェーンの根幹を左右する",
-                "score": 85,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "中国電池産業における蓄電用途の急拡大（11月販売86%増、輸出2.1倍）",
-                "車載から蓄電へのポートフォリオ転換が進行し、輸出の柱として定着",
-                "リン酸鉄系リチウムイオン電池（LFP）が市場の圧倒的シェア（88%超）を占める"
-            ],
-            "insight": "中国電池勢はEV市場の成長鈍化を、再生可能エネルギー普及に伴う蓄電需要で相殺する『二刀流戦略』を確立した。特に低コストなLFP技術を核に蓄電市場の規格を握りつつあり、車載用以上の価格競争力でグローバル市場を席巻する構えだ。これは単なる需要増ではなく、エネルギーインフラの中国依存を深めるパラダイムシフトである。"
-        }
-    },
-    {
-        "topic_name": "自動車業界の再編と中国EVの圧力",
-        "article_ids": [
-            876840
-        ],
-        "articles": [
-            {
-                "id": 876840,
-                "title": "自動車業界で進む合従連衡 背景にEVで攻勢強める中国の圧力 - 毎日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vblJPTlFCbVc4NTdxWXVKdnNzSnNiSmdPTU5zNEcyb1N6Snl1eWw2LTNJRXFNcnJYaFZ5c20zSThiLWZkMWU0dC1XVVNVTEU2Sy1nMmRiZWNZT2FnYjZpUmJrM0NfQWJS?oc=5",
-                "published": "Thu, 24 Dec 2026 12:21:52 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vblJPTlFCbVc4NTdxWXVKdnNzSnNiSmdPTU5zNEcyb1N6Snl1eWw2LTNJRXFNcnJYaFZ5c20zSThiLWZkMWU0dC1XVVNVTEU2Sy1nMmRiZWNZT2FnYjZpUmJrM0NfQWJS?oc=5\" target=\"_blank\">自動車業界で進む合従連衡 背景にEVで攻勢強める中国の圧力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
-                "site_name": "毎日新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "中国EV攻勢に伴う自動車業界の合従連衡を分析しており示唆深い",
-                "score": 70,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "コスト競争力で圧倒する中国EV勢に対し、日本メーカーは単独開発での対抗が困難な構造に陥っている。",
-                "次世代技術（EV・AI・ソフト）への巨額投資が不可欠となり、日本勢は過去の垣根を越えた提携を余儀なくされている。",
-                "トヨタ・日産・ホンダの複雑な提携交渉は、国内製造基盤の維持と次世代覇権争いへの危機感が背景にある。"
-            ],
-            "insight": "日系メーカーの連携は、もはや「個社の生存」を超え「日本の自動車産業モデルの存続」を賭けた戦いです。中国の垂直統合型コスト戦略に対し、各社が垂直分業や共通化でいかにソフト定義車両（SDV）開発の『規模の経済』を確保できるかが鍵。ホンダと日産の接近は、既存のエンジン資産を抱えながらデジタル転換を急ぐ、日本の苦渋の選択を象徴しています。"
-        }
-    },
-    {
-        "topic_name": "ニッケル市況の低迷とEV電池需要の減速",
-        "article_ids": [
-            542345
-        ],
-        "articles": [
-            {
-                "id": 542345,
-                "title": "ニッケル1年ぶり安値、EV電池需要にブレーキ 余剰見通し強まる - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZMlBKS0kzeVluUXpkWkVvenR6TDgzdS1OM3h1elA2YTNXV2pEX0p2RUhEVVoxaTdUSFJoTGlPbjAtTmV3MXNlNzlkekozWm5hWDU4LWZIUVAwOUhEeW1KWTltTnBWWUtXbHJ4SQ?oc=5",
-                "published": "Thu, 24 Dec 2026 02:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBZMlBKS0kzeVluUXpkWkVvenR6TDgzdS1OM3h1elA2YTNXV2pEX0p2RUhEVVoxaTdUSFJoTGlPbjAtTmV3MXNlNzlkekozWm5hWDU4LWZIUVAwOUhEeW1KWTltTnBWWUtXbHJ4SQ?oc=5\" target=\"_blank\">ニッケル1年ぶり安値、EV電池需要にブレーキ 余剰見通し強まる</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Supply Chain",
-                "reason": "原材料価格の変動はEVコスト構造に直結する重要指標",
-                "score": 80,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "EV電池におけるレアメタル離れ（脱ニッケル・低ニッケル化）の加速",
-                "EV需要の成長鈍化とインドネシアの増産による需給の構造的緩和",
-                "ニッケル市況の低迷は一時的な調整ではなく、素材選定の技術トレンド転換を反映"
-            ],
-            "insight": "EV用電池のLFP（リン酸鉄リチウム）シフトは、単なるコスト削減を超えた『資源地政学リスクの回避』と『調達安定性の確保』を主眼とする戦略的判断です。ニッケル依存からの脱却は、サプライチェーンの脱・インドネシア化を意味し、今後、住友金属鉱山をはじめとする高純度ニッケル供給源を持つプレーヤーは、電池用途に代わる新たな需給バランスの再構築を迫られるでしょう。市況低迷は電池技術の『最適解』が更新された証左であり、素材・電池業界は長期的再編期に突入しました。"
-        }
-    },
-    {
-        "topic_name": "横浜市と損保によるEV充電器のデータ分析",
-        "article_ids": [
-            17971
-        ],
-        "articles": [
-            {
-                "id": 17971,
-                "title": "｢稼げるEV充電器｣データで導く 横浜市と損保、1万人の走行記録分析 - 日本経済新聞",
-                "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhb0l6SDRoTVBsUlhPWEFBRUl3WGlqXzktY08tMm9kVVdCVWdQTzdndE5zTkpBVXZhUmQ5SUJWc3hLNzVkZDJyX2VqZGFWUkFMQkE5dXpNNVdHNEh5bGNOSndJMGxQaGVuVFlNVw?oc=5",
-                "published": "Wed, 23 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBhb0l6SDRoTVBsUlhPWEFBRUl3WGlqXzktY08tMm9kVVdCVWdQTzdndE5zTkpBVXZhUmQ5SUJWc3hLNzVkZDJyX2VqZGFWUkFMQkE5dXpNNVdHNEh5bGNOSndJMGxQaGVuVFlNVw?oc=5\" target=\"_blank\">｢稼げるEV充電器｣データで導く 横浜市と損保、1万人の走行記録分析</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-                "site_name": "日本経済新聞",
-                "primary_category": "Infrastructure",
-                "reason": "ビッグデータ活用による充電器配置最適化という戦略的な取り組み",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "EV充電器の設置場所選定に、テレマティクスを活用した走行データを導入し、推測から実証データに基づく配置へ転換を図る。",
-                "あいおいニッセイ同和損保の保有する1万人超の走行ログにより、充電需要の「ホットスポット」を可視化し、採算性への懸念を払拭する。",
-                "公共インフラと民間データの掛け合わせにより、自治体が抱える充電インフラ整備の経済的妥当性を担保する新たなモデルを構築。"
-            ],
-            "insight": "EV充電インフラの最大の課題は、設置コストと稼働率の乖離による「座礁資産化」リスクです。今回、損保会社が持つ高精度なプローブデータと自治体の都市計画が連携することは、単なる地図情報の整備を超え、行動経済学的な実需に基づいた動的なインフラ投資への進化を意味します。データドリブンな配置最適化は、補助金頼みの開発から抜け出し、民間ビジネスとしての持続可能性を確保するための不可欠な一手となるでしょう。"
-        }
-    },
-    {
-        "topic_name": "日台間のEV・AI分野での協業",
-        "article_ids": [
-            454298
-        ],
-        "articles": [
-            {
-                "id": 454298,
-                "title": "EV・フィジカルAI… 広がる日台協業 互いの強み、組み合わせ - 毎日新聞",
-                "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRS1NUUpyOXdfZTd0c205bkZ2MC1SVXF1MTBMeGJ6b1Z0U2V3R0dYRXpkMXRiYlNXRFF3N0pkcHhOTGVoZm9kbEpiYVZiOWp5cHFkSzJuWkg3ZVJzWENXNFJQNkpMWkxY?oc=5",
-                "published": "Thu, 24 Dec 2026 04:01:55 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRS1NUUpyOXdfZTd0c205bkZ2MC1SVXF1MTBMeGJ6b1Z0U2V3R0dYRXpkMXRiYlNXRFF3N0pkcHhOTGVoZm9kbEpiYVZiOWp5cHFkSzJuWkg3ZVJzWENXNFJQNkpMWkxY?oc=5\" target=\"_blank\">EV・フィジカルAI… 広がる日台協業 互いの強み、組み合わせ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
-                "site_name": "毎日新聞",
-                "primary_category": "Strategic Alliance",
-                "reason": "EVとAIを組み合わせた日台連携という広域戦略",
-                "score": 65,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "日本企業が従来の技術供与側から、台湾との対等な協業パートナーへと転換",
-                "半導体エコシステムを基盤に、EVおよびフィジカルAI領域での連携が加速",
-                "自律移動ロボットや知能化技術において、日台の相互補完による市場開拓が進展"
-            ],
-            "insight": "日本が誇る製造の擦り合わせ技術と、台湾の機敏な半導体・システム実装力が融合する「日台産業共栄圏」が結実しつつある。これは単なるサプライチェーンの再構築ではなく、フィジカルAIという次世代の産業OSを共同開発する戦略的提携だ。保守的な垂直統合モデルを脱し、台湾のスピード感を融合できるかが、日本勢の勝敗を分かつ決定打となるだろう。"
-        }
-    },
-    {
-        "topic_name": "欧州市場における日本製EVの締め出し懸念",
-        "article_ids": [
-            268948
-        ],
-        "articles": [
-            {
-                "id": 268948,
-                "title": "ホンダ・マツダ・SUBARUは「欧州撤退か生産委託」しか道がない!?EUの“日本製EV締め出し”で3社が窮地に陥る理由 - ダイヤモンド・オンライン",
-                "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjYi1hYXoxY1dwcUxsRkU4X0tDRWliTWRlUWNTV0tMbENaVVNFSllPTzg0dzM0cExjYjJnNnhObllrLWZ3cV9mVWN4eEs?oc=5",
-                "published": "Wed, 23 Dec 2026 19:40:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjYi1hYXoxY1dwcUxsRkU4X0tDRWliTWRlUWNTV0tMbENaVVNFSllPTzg0dzM0cExjYjJnNnhObllrLWZ3cV9mVWN4eEs?oc=5\" target=\"_blank\">ホンダ・マツダ・SUBARUは「欧州撤退か生産委託」しか道がない!?EUの“日本製EV締め出し”で3社が窮地に陥る理由</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ダイヤモンド・オンライン</font>",
-                "site_name": "ダイヤモンド・オンライン",
-                "primary_category": "Policy",
-                "reason": "EUの規制による国内メーカーの窮地を論じた鋭い分析",
-                "score": 80,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "EUの産業加速法案(IAA)による日本製EVの補助金対象除外という明白な参入障壁の構築",
-                "「欧州製」認定基準の厳格化を巡る欧州主要3カ国(仏・独・伊)の足並みの揃った排他戦略",
-                "生産規模の小さいメーカーにとって欧州単独での採算確保が困難となり、現地生産委託か撤退という二択を迫られる構造"
-            ],
-            "insight": "EUが狙うのは中国への牽制を隠れ蓑にした、日韓勢を対象とした「欧州内製造強制」の圧力です。特に生産規模が限られるメーカーには、関税回避の現地生産か市場撤退の二択しか残されていません。欧州メーカーは対中関係から妥協しにくいという弱みを突き、日本勢を構造的なコスト増に追い込む老獪な経済安保戦略であり、グローバルサプライチェーンの再構築が急務です。"
-        }
-    },
-    {
-        "topic_name": "EU新車市場におけるEVシェア拡大",
-        "article_ids": [
-            91581
-        ],
-        "articles": [
-            {
-                "id": 91581,
-                "title": "EU新車市場、EVシェアが24.2％に拡大 - LOGISTICS TODAY",
-                "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GRE9DaGtiYmZ2THhRZDRtSW4tTU1QY1Yxd25oVjlLN2UxRERvTWZKMTdVTGdGX2NhcDJhaE5GRGJJTEN0ckVGbzVB?oc=5",
-                "published": "Thu, 24 Dec 2026 00:34:12 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GRE9DaGtiYmZ2THhRZDRtSW4tTU1QY1Yxd25oVjlLN2UxRERvTWZKMTdVTGdGX2NhcDJhaE5GRGJJTEN0ckVGbzVB?oc=5\" target=\"_blank\">EU新車市場、EVシェアが24.2％に拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGISTICS TODAY</font>",
-                "site_name": "LOGISTICS TODAY",
-                "primary_category": "Market Data",
-                "reason": "欧州市場シェアデータは業界の方向性を測る重要指標",
-                "score": 70,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "EUのBEVシェアが前年の16.9%から24.2%へ急拡大し、電動化への移行が鮮明化",
-                "主要市場（仏・独・デンマーク等）でのBEV登録台数の大幅な伸びが市場全体を牽引",
-                "ガソリン・ディーゼル車の合計シェアが36%から27.1%まで低下し、内燃機関離れが加速"
-            ],
-            "insight": "EU市場は単なる環境政策の遵守を超え、HEVを橋頭堡としたBEVシフトの臨界点に達した。特筆すべきは、主要国でのBEV急増がインフラ投資との相関を示している点だ。内燃機関のシェア減退は不可逆的であり、欧州自動車メーカーは『電動化か否か』という議論を終え、いかにして競争激化の中で採算性を確保するかのフェーズに移行している。"
-        }
-    },
-    {
-        "topic_name": "Xpengのロボタクシー事業展開",
-        "article_ids": [
-            215703
-        ],
-        "articles": [
-            {
-                "id": 215703,
-                "title": "中国EV大手・Xpeng、広州でロボタクシー始動 車両と技術を世界に提供へ - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2RCdXZ2UWRFWnVodjlkdnJ3ZTNFTjl6ZVEtWDNPRFV2QW1sZXhfaXRxdFB6eHhtYUdpMDA3UEVINXZzTDZwME5tOHBXUE9UNFF3bENMeW8zQmlpbDdhTVI1RVUtUUVHS1dBVU9pSXhUNnNURnJsdUhyWm56U1d1andkSmFIbXM3ank0enpn?oc=5",
-                "published": "Thu, 24 Dec 2026 03:02:05 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2RCdXZ2UWRFWnVodjlkdnJ3ZTNFTjl6ZVEtWDNPRFV2QW1sZXhfaXRxdFB6eHhtYUdpMDA3UEVINXZzTDZwME5tOHBXUE9UNFF3bENMeW8zQmlpbDdhTVI1RVUtUUVHS1dBVU9pSXhUNnNURnJsdUhyWm56U1d1andkSmFIbXM3ank0enpn?oc=5\" target=\"_blank\">中国EV大手・Xpeng、広州でロボタクシー始動 車両と技術を世界に提供へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Corporate Strategy",
-                "reason": "自動運転技術の実用化進捗",
-                "score": 60,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "Xpengが広州でロボタクシーサービス「小鵬悠遊」を本格始動",
-                "参入表明からわずか8カ月という異例のスピードで商用化を実現",
-                "単なる運行サービスにとどまらず、車両と自動運転技術のパッケージ提供を目指す"
-            ],
-            "insight": "Xpengの狙いは、自社EVをロボタクシーのプラットフォームとして定義し、そのAIスタックを輸出可能な「製品」に昇華させることにある。開発期間の短縮は、中国が誇る膨大な実走行データの蓄積と、AIシミュレーション技術の融合が競合を圧倒し始めている証左。完成車メーカーから「自動運転OSのプロバイダー」への脱皮が、次なる勝敗の分水嶺となる。"
-        }
-    },
-    {
-        "topic_name": "BYDの経営課題と欧州展開",
-        "article_ids": [
-            618585,
-            799633,
-            513257
-        ],
-        "articles": [
-            {
-                "id": 618585,
-                "title": "BYD社長｢1万台目標は大言壮語だった｣､軽EVの黒船\"ラッコ\"が陥った2つの誤算･･･販売店がこぼす黒字化への険路 - 東洋経済オンライン",
-                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVzVJUzJhZndQOXRTUUNoc3UyeGRoazluNTlNNjVjT25hcDlFd0dmS3M5VG9OTTFYNmNWUndUV2E5cC1FWVBnOFdDd1RmcThGRGxOa3ByUW9DVFg4ZTJn?oc=5",
-                "published": "Wed, 23 Dec 2026 21:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wVzVJUzJhZndQOXRTUUNoc3UyeGRoazluNTlNNjVjT25hcDlFd0dmS3M5VG9OTTFYNmNWUndUV2E5cC1FWVBnOFdDd1RmcThGRGxOa3ByUW9DVFg4ZTJn?oc=5\" target=\"_blank\">BYD社長｢1万台目標は大言壮語だった｣､軽EVの黒船\"ラッコ\"が陥った2つの誤算･･･販売店がこぼす黒字化への険路</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-                "site_name": "東洋経済オンライン",
-                "primary_category": "Corporate Strategy",
-                "reason": "中国大手EVの販売現場の深層分析",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 799633,
-                "title": "BYDの｢快進撃｣はインチキだった…習近平も後戻りできない｢隠れ負債7兆円超｣を生んだ中国EV産業の末路【EV戦争3選】 - PRESIDENT Online（プレジデントオンライン）",
-                "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVlltdDBEQlRQUml0SHA1N2RBMnNHcmFyR1had2NUZ2d0NmF1TXJIQzl2NWVFNjZyQWljcmVIbDVCamVFNThrOWxOUHJBZ1E?oc=5",
-                "published": "Thu, 24 Dec 2026 11:04:22 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nVlltdDBEQlRQUml0SHA1N2RBMnNHcmFyR1had2NUZ2d0NmF1TXJIQzl2NWVFNjZyQWljcmVIbDVCamVFNThrOWxOUHJBZ1E?oc=5\" target=\"_blank\">BYDの｢快進撃｣はインチキだった…習近平も後戻りできない｢隠れ負債7兆円超｣を生んだ中国EV産業の末路【EV戦争3選】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PRESIDENT Online（プレジデントオンライン）</font>",
-                "site_name": "PRESIDENT Online（プレジデントオンライン）",
-                "primary_category": "Corporate Strategy",
-                "reason": "中国EV産業の財務構造への批判的分析",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 513257,
-                "title": "BYDがEUで躍進…現代自に続き起亜も抜く（中央日報日本語版） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NXM3elFGZWQzYXNYWEtzR28tYkQwYUlOMm1GZ2d2WFkxdktDZ1FrY3N1OFprRFJmSDdrUHc4WVlpWmZPNkwtRVVxTzMwX2RITWoyUHM1OEVlQVVSZU11SlZXT0xoT3pKdWhIUUhQQzBuZjRFM3dIQWo2SUtuT00?oc=5",
-                "published": "Thu, 24 Dec 2026 22:49:02 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFB0NXM3elFGZWQzYXNYWEtzR28tYkQwYUlOMm1GZ2d2WFkxdktDZ1FrY3N1OFprRFJmSDdrUHc4WVlpWmZPNkwtRVVxTzMwX2RITWoyUHM1OEVlQVVSZU11SlZXT0xoT3pKdWhIUUhQQzBuZjRFM3dIQWo2SUtuT00?oc=5\" target=\"_blank\">BYDがEUで躍進…現代自に続き起亜も抜く（中央日報日本語版）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Data",
-                "reason": "EU市場でのEVシェア争い、データ重視",
-                "score": 70,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "日本市場における軽EV「ラッコ」の販売不振と信頼性リスクの露呈",
-                "欧州市場におけるPHEV（プラグインハイブリッド）戦略の成功とシェア拡大",
-                "中国EV産業が抱える隠れ負債と過剰生産による構造的な持続可能性の懸念"
-            ],
-            "insight": "BYDの戦略は、日本のような成熟市場での「ローカル最適化（軽EV）」における惨敗と、欧州での「関税回避型ポートフォリオ（PHEVシフト）」という、地域別で極端な二極化を見せている。しかし、その根底にあるのは国家主導の過剰投資と隠れ負債という火薬庫だ。単なる販売競争から、財務の健全性と地政学的リスクが問われる「淘汰のフェーズ」へ突入した。"
-        }
-    },
-    {
-        "topic_name": "自動車向け充電規格「NACS」の日本展開",
-        "article_ids": [
-            240922
-        ],
-        "articles": [
-            {
-                "id": 240922,
-                "title": "いよいよ日本でも「NACS」が動き出す！ 2027年のマツダ・ステランティス、2028年のGMで充電はどう変わる？ - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51aUVnLXpMZTRsMXFVRHFveUFWdmp5RW15YnNYbUx6OEJHV21UQl9MUG80TUQzZXhVN3p0RDR4a2R0TDh1MWczd3hYZU9xWG13bjZzYzJVOU12bG1mclhGeGVHbHdXQ1dRRFNWdzV3ZzdITFg1dnJrVnBGR0RUVlE?oc=5",
-                "published": "Thu, 24 Dec 2026 02:50:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE51aUVnLXpMZTRsMXFVRHFveUFWdmp5RW15YnNYbUx6OEJHV21UQl9MUG80TUQzZXhVN3p0RDR4a2R0TDh1MWczd3hYZU9xWG13bjZzYzJVOU12bG1mclhGeGVHbHdXQ1dRRFNWdzV3ZzdITFg1dnJrVnBGR0RUVlE?oc=5\" target=\"_blank\">いよいよ日本でも「NACS」が動き出す！ 2027年のマツダ・ステランティス、2028年のGMで充電はどう変わる？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Infrastructure",
-                "reason": "充電規格の統一化は業界全体に影響を与える重要動向",
-                "score": 85,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "日本国内におけるNACS（テスラ充電規格）の採用がマツダ、ステランティス、GMと2027-28年にかけて本格化し、CHAdeMO一強時代が終焉を迎える。",
-                "NACSへの移行はコネクタ形状の統一だけでなく、スーパーチャージャー網へのアクセス拡大というインフラの利便性向上に主眼がある。",
-                "「プラグアンドチャージ」の実現には車両・充電器・決済の三位一体の統合が必要であり、当面は限定的な運用にとどまる見込み。"
-            ],
-            "insight": "NACSの日本導入は単なる規格争いではなく、テスラが構築した『充電体験の高度化』というエコシステムへの強制的な合流を意味します。CHAdeMOという過去の資産を抱える日本メーカーにとって、NACS採用はUXの向上と引き換えに、充電主導権をテスラ側に委ねるという構造的な降伏に近い苦渋の決断と分析します。"
-        }
-    },
-    {
-        "topic_name": "2027年以降の世界EV競争と日本車の戦略",
-        "article_ids": [
-            284528,
-            301223,
-            686382,
-            91129
-        ],
-        "articles": [
-            {
-                "id": 284528,
-                "title": "＜切り崩される日本車のシェア＞27年は中国EVと世界で｢ガチンコ勝負｣に､命綱となる北米のHV需要 - 東洋経済オンライン",
-                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GVGpDRldQRDlnNHJoYmRmV2dqSldSSXNqVnZYcmpyaFI4NjNMelBkalZsUVpTY3ZFNl9GN3c1Y1hDZkhnTXpRMnJ3T0E4TmhQa09GblpNUk5MZUs3ZUhJ?oc=5",
-                "published": "Wed, 23 Dec 2026 20:30:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GVGpDRldQRDlnNHJoYmRmV2dqSldSSXNqVnZYcmpyaFI4NjNMelBkalZsUVpTY3ZFNl9GN3c1Y1hDZkhnTXpRMnJ3T0E4TmhQa09GblpNUk5MZUs3ZUhJ?oc=5\" target=\"_blank\">＜切り崩される日本車のシェア＞27年は中国EVと世界で｢ガチンコ勝負｣に､命綱となる北米のHV需要</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-                "site_name": "東洋経済オンライン",
-                "primary_category": "Market Data",
-                "reason": "次年度の国際競争と市場予測に関する骨太な分析",
-                "score": 80,
-                "is_highly_important": true
-            },
-            {
-                "id": 686382,
-                "title": "欧州と米国に締め出され、国内市場も低迷し始めた中国自動車…次なる牙はどこにむくのか（Wedge（ウェッジ）） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMThzaWZFRE42ZmtCdWUycTJzZUZHZFdlU2NBU2N3RW5KNUsyRDlLeEhDMjc0dC1JX0FtWnlabjM0LUxvT01DOElBeHJMSktEem1lNXpGUldmdnY2bGlyOHRDSkRSS1ZKdmF0QXFTTzU1cGxsZEs4WkQ0YXZQdW10T3UycDQ3WXo2?oc=5",
-                "published": "Thu, 24 Dec 2026 20:34:25 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMThzaWZFRE42ZmtCdWUycTJzZUZHZFdlU2NBU2N3RW5KNUsyRDlLeEhDMjc0dC1JX0FtWnlabjM0LUxvT01DOElBeHJMSktEem1lNXpGUldmdnY2bGlyOHRDSkRSS1ZKdmF0QXFTTzU1cGxsZEs4WkQ0YXZQdW10T3UycDQ3WXo2?oc=5\" target=\"_blank\">欧州と米国に締め出され、国内市場も低迷し始めた中国自動車…次なる牙はどこにむくのか（Wedge（ウェッジ））</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Data",
-                "reason": "中国自動車の市場戦略変化に関する論考",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 91129,
-                "title": "欧州、中国EVの下請け基地に転落…日本は70年来の宿敵同士が提携模索 - 조선일보",
-                "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSFhSeE1XNHoyOUF0TWsxbFVTZWlRWHR0dlYxUjVuMkdVSHEzRGNuM09ocG5GS1pQNHN5aDg1T2JtbF9KbWpKcjZKQmdxcDl1TEFFdkNzSnNreFEtd2FaOGJNN05CWkdteTc4U3RLdGxVUHpDb0lHUERTemlCQXpyWg?oc=5",
-                "published": "Thu, 24 Dec 2026 15:36:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQSFhSeE1XNHoyOUF0TWsxbFVTZWlRWHR0dlYxUjVuMkdVSHEzRGNuM09ocG5GS1pQNHN5aDg1T2JtbF9KbWpKcjZKQmdxcDl1TEFFdkNzSnNreFEtd2FaOGJNN05CWkdteTc4U3RLdGxVUHpDb0lHUERTemlCQXpyWg?oc=5\" target=\"_blank\">欧州、中国EVの下請け基地に転落…日本は70年来の宿敵同士が提携模索</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-                "site_name": "조선일보",
-                "primary_category": "Market Data",
-                "reason": "中国EV台頭が欧州に与える地政学的影響の鋭い洞察",
-                "score": 80,
-                "is_highly_important": true
-            },
-            {
-                "id": 301223,
-                "title": "中国の自動車輸出が年1000万台突破の衝撃…日本のピーク時を5割以上も上回る歴史的水準、日米欧大手を揺さぶる - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9vM0huaHNkNEhEWmxRYkoxWWhSTVI1RkRVZWd0ODFiNTRlLUV1eFJwaU8tNDdFZ1U5aXlQakxRMzF3NVJ0MnZzSHE3TGg0WVl4TmF1T1B1SV9MZmkwVWJ3TkM0MDRmcncxQ28xaVd4MzVKUnYtZGlCdnFodWI5aVU?oc=5",
-                "published": "Thu, 24 Dec 2026 21:00:44 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9vM0huaHNkNEhEWmxRYkoxWWhSTVI1RkRVZWd0ODFiNTRlLUV1eFJwaU8tNDdFZ1U5aXlQakxRMzF3NVJ0MnZzSHE3TGg0WVl4TmF1T1B1SV9MZmkwVWJ3TkM0MDRmcncxQ28xaVd4MzVKUnYtZGlCdnFodWI5aVU?oc=5\" target=\"_blank\">中国の自動車輸出が年1000万台突破の衝撃…日本のピーク時を5割以上も上回る歴史的水準、日米欧大手を揺さぶる</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Market Data",
-                "reason": "中国輸出の歴史的数値による市場転換期の分析",
-                "score": 85,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "中国の自動車輸出が年1000万台を突破し、内需低迷を海外市場への過剰供給で強引に埋める構造が完成した",
-                "EU・米国の保護主義的関税や参入障壁が強まる中、中国車の「次なるターゲット」選定と摩擦の激化が避けられない",
-                "日本勢は北米のハイブリッド（HV）需要を生命線としつつ、開発速度の劇的な短縮と陣営再編で対抗する正念場にある"
-            ],
-            "insight": "自動車業界は今、単なるEV転換論を超えた「供給過剰と地政学的ブロック経済」の渦中にある。中国メーカーが国内市場の縮小を輸出攻勢でカバーするモデルは、構造的な貿易摩擦を招き、保護主義を加速させるブーメランとなる。日本メーカーにとって、EV化のみを追うのは自殺行為であり、HVによる現実解と機敏な開発体制（18ヶ月ルールへの適応）の確立、そして業界の垣根を越えた生存戦略（資本提携・技術共同）こそが、2027年以降の市場生存権を握る鍵となる。"
-        }
-    },
-    {
-        "topic_name": "マセラティ中国EV提携と経営戦略",
-        "article_ids": [
-            687179
-        ],
-        "articles": [
-            {
-                "id": 687179,
-                "title": "沈黙を破った｢マセラティ｣の生存戦略 中国EV勢との異例タッグと元フェラーリ幹部招聘の勝算 3ページ目 | ビジネス - 東洋経済オンライン",
-                "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LYkJFWktiSHEzeXp2S3RxbHdXLUVqNGVyUDBaNW9zUzhia2pESTdKTVNXcDh3UW11ZDJBVHVsdWppc000R3FhdlowU0FWYzF6QXQ3aW1rWEpnYTA?oc=5",
-                "published": "Wed, 23 Dec 2026 20:30:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LYkJFWktiSHEzeXp2S3RxbHdXLUVqNGVyUDBaNW9zUzhia2pESTdKTVNXcDh3UW11ZDJBVHVsdWppc000R3FhdlowU0FWYzF6QXQ3aW1rWEpnYTA?oc=5\" target=\"_blank\">沈黙を破った｢マセラティ｣の生存戦略 中国EV勢との異例タッグと元フェラーリ幹部招聘の勝算 3ページ目 | ビジネス</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-                "site_name": "東洋経済オンライン",
-                "primary_category": "Strategic Alliance",
-                "reason": "マセラティと中国EV勢のタッグ（詳細記事）",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "「伊中二刀流」戦略による開発コストの大幅圧縮",
-                "市場特性に応じたプラットフォームの物理的分離",
-                "伝統的ブランド資産と中国製ソフトウェア・EV技術の融合"
-            ],
-            "insight": "マセラティの生存戦略は、欧州の高級車ブランドが直面する『ソフトウェアのジレンマ』に対する極めて冷徹な回答です。内燃機関の情緒的価値を維持しつつ、巨額投資を要する電動化・IT領域を中国勢へ完全外部委託する手法は、利益率を追求する上で合理的ですが、ブランドの魂である『一貫性』をどう制御するかが、今後の最大の火種となるでしょう。"
-        }
-    },
-    {
-        "topic_name": "中国自動車メーカーのEV事業連携",
-        "article_ids": [
-            229920
-        ],
-        "articles": [
-            {
-                "id": 229920,
-                "title": "中国の完成車ＯＥＭ３社、ＥＶ事業強化へ連携 - 化学工業日報 電子版",
-                "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56MThfWDRKbExwQ0tTMDdxNWpERHRKRUpCVXBPbi1lemltZmtsSE1CRkZsT2xjazFaaElqbUtUeVh1UzRMLS1NemZSYjIwdXF2LXVF?oc=5",
-                "published": "Wed, 23 Dec 2026 20:03:32 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE56MThfWDRKbExwQ0tTMDdxNWpERHRKRUpCVXBPbi1lemltZmtsSE1CRkZsT2xjazFaaElqbUtUeVh1UzRMLS1NemZSYjIwdXF2LXVF?oc=5\" target=\"_blank\">中国の完成車ＯＥＭ３社、ＥＶ事業強化へ連携</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">化学工業日報 電子版</font>",
-                "site_name": "化学工業日報 電子版",
-                "primary_category": "Strategic Alliance",
-                "reason": "中国OEMの連携強化、市場再編の予兆",
-                "score": 60,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "中国の完成車OEM3社がEV事業の競争力強化を目的とした戦略的提携を締結",
-                "過当競争が続く中国EV市場において、スケールメリットの追求と技術標準化を加速",
-                "サプライチェーンの最適化および次世代技術の共同開発によるコスト競争力向上が狙い"
-            ],
-            "insight": "中国EV市場は淘汰のフェーズから、大手同士がリソースを共有し収益性を改善する『護送船団』的戦略へシフトしています。単なる価格競争の限界が見える中、OEM間でのプラットフォームや部品供給の協調は、日欧米メーカーにとって最大の脅威となります。技術のコモディティ化を逆手に取り、巨額開発費を分散させる彼らの柔軟かつ実利的な組織再編は、産業構造の不可逆的な変化を意味します。"
-        }
-    },
-    {
-        "topic_name": "ホンダEV戦略と補助金格差",
-        "article_ids": [
-            91581,
-            923661
-        ],
-        "articles": [
-            {
-                "id": 91581,
-                "title": "EU新車市場、EVシェアが24.2％に拡大 - LOGISTICS TODAY",
-                "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GRE9DaGtiYmZ2THhRZDRtSW4tTU1QY1Yxd25oVjlLN2UxRERvTWZKMTdVTGdGX2NhcDJhaE5GRGJJTEN0ckVGbzVB?oc=5",
-                "published": "Thu, 24 Dec 2026 00:34:12 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9GRE9DaGtiYmZ2THhRZDRtSW4tTU1QY1Yxd25oVjlLN2UxRERvTWZKMTdVTGdGX2NhcDJhaE5GRGJJTEN0ckVGbzVB?oc=5\" target=\"_blank\">EU新車市場、EVシェアが24.2％に拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LOGISTICS TODAY</font>",
-                "site_name": "LOGISTICS TODAY",
-                "primary_category": "Market Data",
-                "reason": "欧州市場シェアデータは業界の方向性を測る重要指標",
-                "score": 70,
-                "is_highly_important": true
-            },
-            {
-                "id": 923661,
-                "title": "ホンダEV「スーパーワン」一人勝ちの歪み 補助金格差が映す戦略不全 - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16ajN6NnJTUHQ4UDZOb1dqTUJ1aEZ3bFd5MVdDd0dobUx0bzkzcVM2TGlBTmVKUXU1azdzRUMzazJma0o3djNqM2hXZjZYNzBtUTEtY2N4U1hPMVFhY0puUDBZZXltcUx6UUxYSzJJb2pLbUVn?oc=5",
-                "published": "Thu, 24 Dec 2026 17:49:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE16ajN6NnJTUHQ4UDZOb1dqTUJ1aEZ3bFd5MVdDd0dobUx0bzkzcVM2TGlBTmVKUXU1azdzRUMzazJma0o3djNqM2hXZjZYNzBtUTEtY2N4U1hPMVFhY0puUDBZZXltcUx6UUxYSzJJb2pLbUVn?oc=5\" target=\"_blank\">ホンダEV「スーパーワン」一人勝ちの歪み 補助金格差が映す戦略不全</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
-                "primary_category": "Corporate Strategy",
-                "reason": "補助金格差が戦略不全を生んでいるとの指摘",
-                "score": 65,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "補助金格差による『スーパーワン』への極端な需要集中と、他モデルの販売沈没というカニバリゼーションの発生",
-                "車両価格の4割から6割を補助金が占めるという、公的資金依存型の極めて脆弱な価格戦略",
-                "EV普及に向けた制度設計の欠陥により、特定車種・特定地域に恩恵が偏る不公平な市場構造の露呈"
-            ],
-            "insight": "ホンダの戦略不全は、補助金という外部要因を商品競争力と混同した点にあります。本来は多様なラインナップで市場を底上げすべきところ、制度の隙を突いた『補助金ハック』的販売に甘んじた結果、持続不可能な一人勝ち構造を招きました。この歪みは補助金終了後の激しい反動減を約束しており、メーカーの自律的な製品競争力と収益性を著しく棄損しています。"
-        }
-    },
-    {
-        "topic_name": "スズキの軽EV「eスカイ」投入",
-        "article_ids": [
-            973187
-        ],
-        "articles": [
-            {
-                "id": 973187,
-                "title": "スズキ初の軽EV「eスカイ」、310km航続と212万円からで本格投入 - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rQmNjYmVxSUdoc0poak9XRlJ5MHVEX2t5eUZkelU2d1pQcmtEUDlmWEJaRWJJb1BBZHNsMXFMUVlubEQteWpwU3p1ZXZGZ0NBWlVGU2lIQUpWU3ZNRHJybjR6cnRKc1VNd2RpMGx2QUJ5Z2Rh?oc=5",
-                "published": "Thu, 24 Dec 2026 11:18:14 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9rQmNjYmVxSUdoc0poak9XRlJ5MHVEX2t5eUZkelU2d1pQcmtEUDlmWEJaRWJJb1BBZHNsMXFMUVlubEQteWpwU3p1ZXZGZ0NBWlVGU2lIQUpWU3ZNRHJybjR6cnRKc1VNd2RpMGx2QUJ5Z2Rh?oc=5\" target=\"_blank\">スズキ初の軽EV「eスカイ」、310km航続と212万円からで本格投入</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
-                "primary_category": "Corporate Strategy",
-                "reason": "新型軽EVの本格投入は国内市場に与える影響が大",
-                "score": 60,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "「EVである前に軽自動車である」という開発思想を徹底し、電費97Wh/kmと実用的な310km航続を実現",
-                "執念の軽量化と専用プラットフォーム「ハーテクトe」により、26kWhのLFP電池で重量1030kgを達成",
-                "212万円からの価格設定でガソリン軽からの代替需要を喚起し、発売1ヶ月で6000台超の受注を記録"
-            ],
-            "insight": "スズキの凄みは、LFP電池の低密度というハンデを「徹底的な軽量化」と「電費効率」で相殺した点にある。特に部品単位で1kg削る執念は、電池容量増によるコスト高を回避しつつ、実用航続距離を確保する軽EVの解だ。競合が苦戦する中、このパッケージングは日産サクラ一強だった市場の勢力図を完全に塗り替える破壊力を持つ。"
-        }
-    },
-    {
-        "topic_name": "トヨタの次期カローラ開発計画",
-        "article_ids": [
-            657530
-        ],
-        "articles": [
-            {
-                "id": 657530,
-                "title": "トヨタ次期カローラ、2028年春に全面刷新か 1.5L新エンジンとEVで「低くワイド」な姿に - BigGo ファイナンス",
-                "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSUZOYnhGWV9lNWlwbGc3RU9faTVWUWU4cUxNYXc3ZTNKdFNPeHNGNGcteEgtZDRaNFIwUGNZbFBjVDZHU0dqb0VMZ29pSXdleks4TlFRT3ZKU2oxUHYxTGJyMGpIRjRUR0NiQ0t1S3NqUkxa?oc=5",
-                "published": "Fri, 25 Dec 2026 00:35:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBVSUZOYnhGWV9lNWlwbGc3RU9faTVWUWU4cUxNYXc3ZTNKdFNPeHNGNGcteEgtZDRaNFIwUGNZbFBjVDZHU0dqb0VMZ29pSXdleks4TlFRT3ZKU2oxUHYxTGJyMGpIRjRUR0NiQ0t1S3NqUkxa?oc=5\" target=\"_blank\">トヨタ次期カローラ、2028年春に全面刷新か 1.5L新エンジンとEVで「低くワイド」な姿に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-                "site_name": "BigGo ファイナンス",
-                "primary_category": "Corporate Strategy",
-                "reason": "主要メーカーのモデルチェンジとエンジン戦略の融合",
-                "score": 65,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "13代目カローラは全幅1850mmのワイドボディ化により、従来の「国民車」から世界市場を強く意識した低全高のスポーツ・セダンへと脱皮する。",
-                "新開発1.5L直列4気筒エンジンの高効率・低背化技術が、電動化とスタイリングの両立という難題を解く鍵となっている。",
-                "「カローラフィールダー」の車名復活によるクロスオーバー・ワゴンの投入など、ブランドの歴史を尊重しつつラインナップの多角化を加速。"
-            ],
-            "insight": "カローラの全幅1850mm化は、国内での利便性とグローバル基準のプロポーションを天秤にかけたトヨタの極めて戦略的な選択だ。新エンジンによる低背化は、法規対応とデザイン性のトレードオフを解消する技術的な勝負手。電動化過渡期において、内燃機関を磨き上げつつBEVにも対応するマルチパスウェイは、収益性とブランド価値を維持するための現実的かつ強固な防衛策である。"
-        }
-    },
-    {
-        "topic_name": "いすゞEVバスと自動運転",
-        "article_ids": [
-            384941
-        ],
-        "articles": [
-            {
-                "id": 384941,
-                "title": "画像2 / 14＞コンセプトトラック「VCCC」や「エルガEV 自動運転バス」を初公開！「ジャパンモビリティショー2025」いすゞグループの注目展示 - ウォーカープラス",
-                "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yc0NUX29FSjRvcVZ4VUdlUHhIcVE4ZnE1VHowdC10TG9iN1E0aDdTamJaQXpoTkd3YnJpNmlvdDB3a2tFZ0dXVkM2VUtuNWtoMTBlQUh2aDJDN1ljTnE2Y1pjZ2ZvVWZnUlZfUWt3?oc=5",
-                "published": "Thu, 24 Dec 2026 14:58:46 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5yc0NUX29FSjRvcVZ4VUdlUHhIcVE4ZnE1VHowdC10TG9iN1E0aDdTamJaQXpoTkd3YnJpNmlvdDB3a2tFZ0dXVkM2VUtuNWtoMTBlQUh2aDJDN1ljTnE2Y1pjZ2ZvVWZnUlZfUWt3?oc=5\" target=\"_blank\">画像2 / 14＞コンセプトトラック「VCCC」や「エルガEV 自動運転バス」を初公開！「ジャパンモビリティショー2025」いすゞグループの注目展示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
-                "site_name": "ウォーカープラス",
-                "primary_category": "Corporate Strategy",
-                "reason": "商用車メーカーの電動化・自動運転ロードマップ",
-                "score": 70,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "商用車の電動化と自動運転を軸にした次世代モビリティ戦略の具体化",
-                "「VCCC」コンセプトによるトラック物流の未来像と効率化への意思表明",
-                "エルガEVを用いた公共交通の自動運転化による社会的課題への最適解の提示"
-            ],
-            "insight": "いすゞはハードウェア単体の売買から、物流の「物理的課題」を解決するシステムインテグレーターへと進化しています。特にバスとトラックという動脈をEVと自動運転で繋ぐ姿勢は、労働力不足やカーボンニュートラルという商用車特有の深刻な制約を、テクノロジーでいかに収益機会に変えるかという同社の強い生存戦略が伺えます。"
-        }
-    },
-    {
-        "topic_name": "中国製EVの関税議論",
-        "article_ids": [
-            620711
-        ],
-        "articles": [
-            {
-                "id": 620711,
-                "title": "【ヤフコメで話題】「中国製EVへの関税強化は正当か」「自由貿易と保護主義のはざまで揺れる」 - 中国製品規制を巡る国際的な論争 - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzd01Sd3M2YnlGRHFQV0pEQUJCM0pSZTdfeWVXYTZ4T1N1cW42TmczcGZEV2dfTmRWR3pZZEZYT1d1d2Z6X2dtczdacWg3eFh5b1pMdl8yaVlkNmRKTVNUb3FuTUdNQ3A1TTJYTEhsejRVcVlxdXR6MW5SMUxfSGM?oc=5",
-                "published": "Thu, 24 Dec 2026 06:22:03 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFAzd01Sd3M2YnlGRHFQV0pEQUJCM0pSZTdfeWVXYTZ4T1N1cW42TmczcGZEV2dfTmRWR3pZZEZYT1d1d2Z6X2dtczdacWg3eFh5b1pMdl8yaVlkNmRKTVNUb3FuTUdNQ3A1TTJYTEhsejRVcVlxdXR6MW5SMUxfSGM?oc=5\" target=\"_blank\">【ヤフコメで話題】「中国製EVへの関税強化は正当か」「自由貿易と保護主義のはざまで揺れる」 - 中国製品規制を巡る国際的な論争</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "中国製EV関税を巡る国際論争のまとめ",
-                "score": 70,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "中国製EVの大量輸出による各国の市場攪乱と、それに対する防衛策としての関税導入の是非が激しく議論されている。",
-                "自由貿易の旗手たる先進国が、自国産業保護のために保護主義的措置を講じることへの矛盾を突く声が根強い。",
-                "単純な保護策は国内産業の競争力低下を招く恐れがあり、安全保障リスクと経済合理性の間で各国は難しい舵取りを迫られている。"
-            ],
-            "insight": "今回の論点は、単なる貿易収支の問題を超え、中国の国家資本主義的過剰生産能力に対する既存の資本主義陣営の防衛本能が限界に達していることを示唆しています。関税はコスト増を招くだけの劇薬であり、真の解はサプライチェーンの脱中国依存と、保護主義の盾に隠れないイノベーションの再加速にあります。各国の自動車産業は今、安価な調達による利益構造を捨て、地政学的リスクを内包した新たなコスト構造への転換という未曾有の構造調整期に突入しました。"
+            "insight": "この動きは単なる部品共有を超えた、日本の自動車メーカー同士の「生存圏維持」のための歴史的転換です。EVシフトで立ち遅れた両社が、電池という最大のコスト要因を共同調達・開発し規模の経済を追求することは必然ですが、企業文化の異なる両社の融合は容易ではありません。ソフトウェア領域を含む「全方位的な経営統合」へ向かうかどうかが、日本の自動車産業の競争力を左右する試金石となります。"
         }
     }
 ]

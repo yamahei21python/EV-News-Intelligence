@@ -1,0 +1,39 @@
+[
+    {
+        "topic_name": "万博EVバスの廃棄処分",
+        "article_ids": [
+            159229,
+            692410,
+            979575
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "CEV（電気自動車等）購入補助金の再開と継続",
+        "article_ids": [
+            618726,
+            247562,
+            314838,
+            237905,
+            710999,
+            208264
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "EV充電インフラの採算性とテラチャージの動向",
+        "article_ids": [
+            902514,
+            913019
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "ホンダと日産のEV・電池領域における資本提携模索",
+        "article_ids": [
+            645166,
+            140278
+        ],
+        "is_grouped": true
+    }
+]
