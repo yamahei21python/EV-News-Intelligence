@@ -1,0 +1,58 @@
+[
+    {
+        "topic_name": "大阪メトロ万博EVバスの全車廃棄",
+        "article_ids": [
+            506938,
+            366005
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "EV購入補助金の再開と減額",
+        "article_ids": [
+            872130,
+            620572,
+            498696,
+            256270,
+            198715
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "ホンダと日産のEV電池提携および資本連携検討",
+        "article_ids": [
+            827427,
+            140278,
+            122337
+        ],
+        "is_grouped": true
+    },
+    {
+        "topic_name": "ホンダの米国EV戦略とGM提携終了",
+        "article_ids": [
+            827155
+        ],
+        "is_grouped": false
+    },
+    {
+        "topic_name": "日本とEUによるレアアース確保協議",
+        "article_ids": [
+            582530
+        ],
+        "is_grouped": false
+    },
+    {
+        "topic_name": "欧州EV市場の中国勢台頭と日本の競争戦略",
+        "article_ids": [
+            572456
+        ],
+        "is_grouped": false
+    },
+    {
+        "topic_name": "三菱自動車の経営戦略とASEANでの競争",
+        "article_ids": [
+            311943
+        ],
+        "is_grouped": false
+    }
+]
