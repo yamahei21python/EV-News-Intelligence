@@ -1,296 +1,115 @@
 [
     {
-        "topic_name": "大阪メトロ万博EVバスの全車廃棄",
+        "topic_name": "大阪万博EVバス全190台廃棄",
         "article_ids": [
-            506938,
-            366005
+            396591
         ],
         "articles": [
             {
-                "id": 506938,
-                "title": "トラブル相次いだＥＶバス、大阪メトロが１億円払い廃棄へ…１９０台購入も継続使用できず・販売元は破産し費用回収もできず - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fUVlIQ2ppZm9uR2pNR1E2bUYyUTgzQTJ2YnFBdHVPZXMtVXZfbGVJb1FuOFNSdTBnbFZHU0FwUkNFZWhlZG1EQl9MRXdOT2JNNGxCUUV5Z2NFY3g5YWw5a3dqQmdGTERrbWpEY0t4c1NXZzhocDMtNXZoN3VVTms?oc=5",
-                "published": "Sat, 26 Dec 2026 03:25:03 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1fUVlIQ2ppZm9uR2pNR1E2bUYyUTgzQTJ2YnFBdHVPZXMtVXZfbGVJb1FuOFNSdTBnbFZHU0FwUkNFZWhlZG1EQl9MRXdOT2JNNGxCUUV5Z2NFY3g5YWw5a3dqQmdGTERrbWpEY0t4c1NXZzhocDMtNXZoN3VVTms?oc=5\" target=\"_blank\">トラブル相次いだＥＶバス、大阪メトロが１億円払い廃棄へ…１９０台購入も継続使用できず・販売元は破産し費用回収もできず</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "SupplyChain",
-                "reason": "大阪メトロの万博EVバス廃棄。調達リスクとインフラ課題の顕在化。",
-                "score": 75,
-                "is_highly_important": true
-            },
-            {
-                "id": 366005,
-                "title": "大阪メトロ、万博EVバス190台を「全車廃棄」 調達判断の誤算 - merkmal-biz.jp",
-                "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tTDBlZUY4Z01MMmdmMmZLaUFYTnJMX0pHYTZhYWRicm9rNjRlMjA1TW45clkyT05wLThYX2dXalFuYlFTMmhmOVhB?oc=5",
-                "published": "Sat, 26 Dec 2026 11:21:01 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tTDBlZUY4Z01MMmdmMmZLaUFYTnJMX0pHYTZhYWRicm9rNjRlMjA1TW45clkyT05wLThYX2dXalFuYlFTMmhmOVhB?oc=5\" target=\"_blank\">大阪メトロ、万博EVバス190台を「全車廃棄」 調達判断の誤算</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">merkmal-biz.jp</font>",
-                "site_name": "merkmal-biz.jp",
-                "primary_category": "SupplyChain",
-                "reason": "万博EVバス廃棄問題の分析。調達プロセスへの教訓。",
-                "score": 70,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": true,
-        "analysis": {
-            "summary_points": [
-                "政治主導による調達判断の歪みとリスク管理の欠如",
-                "新興EVメーカーへの過度な依存が招いた運用破綻と経済損失",
-                "公共交通としての信頼性を揺るがす「導入即全車廃棄」という前代未聞の失態"
-            ],
-            "insight": "本件は、単なる調達ミスではなく、政治主導の拙速なグリーン政策が公共交通の現場を破壊した典型例です。実績不明のベンチャーへの巨額投資と「中国製EVの即時大量導入」というKPI先行の判断が、メンテナンス体制や部品供給リスクを軽視した結果です。この「公金による巨大なゴミ」を生んだプロセスは、今後の公共交通電動化において極めて重い教訓となります。"
-        }
-    },
-    {
-        "topic_name": "EV購入補助金の再開と減額",
-        "article_ids": [
-            872130,
-            620572,
-            498696,
-            256270,
-            198715
-        ],
-        "articles": [
-            {
-                "id": 872130,
-                "title": "EV補助金、12月25日登録分から再開へ 当面の上限は130万円から78万円に - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPekpUVmo2bDBXNk1Fa00tdmJKb3FMZkRZTHZLX3dXVk5WdzI0bV9pbkVrMF9UZEd6ZVU0Zzg5ei14Q0p6b09VbjFEOTRIOGZGcFlMdUtLRExLYzdFZ3JfVmJOU09QYndXaHR5LTFHekVRSkQyT3RFbHVrb2twOXlLQmN0QjBMVUVhTm5IbFRB?oc=5",
-                "published": "Sat, 26 Dec 2026 00:19:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPekpUVmo2bDBXNk1Fa00tdmJKb3FMZkRZTHZLX3dXVk5WdzI0bV9pbkVrMF9UZEd6ZVU0Zzg5ei14Q0p6b09VbjFEOTRIOGZGcFlMdUtLRExLYzdFZ3JfVmJOU09QYndXaHR5LTFHekVRSkQyT3RFbHVrb2twOXlLQmN0QjBMVUVhTm5IbFRB?oc=5\" target=\"_blank\">EV補助金、12月25日登録分から再開へ 当面の上限は130万円から78万円に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "補助金再開と金額変更。市場動向に直結。",
+                "id": 396591,
+                "title": "日本の会社から買ったはずが、まさかの中国製？ 「万博EVバス」190台が消える大阪メトロの大誤算――問われる公共調達の責任とは（Merkmal） - グノシー",
+                "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBybjRaaUR0ZHM0eXF5X2dMVkpEaUFsZG54akhLVVZJak0yRkhvWjhhc3p3NG9EVTdSZjZQT0xpNWRINUwzeUwyR1dIUDRZZw?oc=5",
+                "published": "Sun, 27 Dec 2026 03:31:10 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBybjRaaUR0ZHM0eXF5X2dMVkpEaUFsZG54akhLVVZJak0yRkhvWjhhc3p3NG9EVTdSZjZQT0xpNWRINUwzeUwyR1dIUDRZZw?oc=5\" target=\"_blank\">日本の会社から買ったはずが、まさかの中国製？ 「万博EVバス」190台が消える大阪メトロの大誤算――問われる公共調達の責任とは（Merkmal）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">グノシー</font>",
+                "site_name": "グノシー",
+                "primary_category": "Strategy",
+                "reason": "公共調達におけるリスク管理と供給網の問題。",
                 "score": 80,
                 "is_highly_important": true
-            },
-            {
-                "id": 620572,
-                "title": "ＥＶ補助金が再開、補助額は４割減の最大７８万円…ＰＨＶや燃料電池車も減額 - 読売新聞",
-                "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QWcyY3RxcHVHeWRvZ3ZRZEl0b2QyWnRfcDBLcmRsdThWenczNlEzck8yNE5yTHVpZWtxVDBDTjFMdDYzZkZLdElvelBKc2ZOMEltZms1ZERpblBtYjRHYk0tLVc?oc=5",
-                "published": "Fri, 25 Dec 2026 15:45:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE04QWcyY3RxcHVHeWRvZ3ZRZEl0b2QyWnRfcDBLcmRsdThWenczNlEzck8yNE5yTHVpZWtxVDBDTjFMdDYzZkZLdElvelBKc2ZOMEltZms1ZERpblBtYjRHYk0tLVc?oc=5\" target=\"_blank\">ＥＶ補助金が再開、補助額は４割減の最大７８万円…ＰＨＶや燃料電池車も減額</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
-                "site_name": "読売新聞",
-                "primary_category": "Policy",
-                "reason": "補助金見直しの詳細。",
-                "score": 75,
-                "is_highly_important": false
-            },
-            {
-                "id": 498696,
-                "title": "EV補助金が12月25日登録分から再開 上限78万円へ減額、令和9年度予算案1100億円の内容と影響 - liv-plus.jp",
-                "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMFNCa3dFSTFrVmdXUGJIcm5GQ2JDd3dMWG1vejllLTNpWnpqUHE3QkJPd2RneF9RejhqTURyTUZoSXBfcm50XzBZdkRjdw?oc=5",
-                "published": "Sat, 26 Dec 2026 03:57:21 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMFNCa3dFSTFrVmdXUGJIcm5GQ2JDd3dMWG1vejllLTNpWnpqUHE3QkJPd2RneF9RejhqTURyTUZoSXBfcm50XzBZdkRjdw?oc=5\" target=\"_blank\">EV補助金が12月25日登録分から再開 上限78万円へ減額、令和9年度予算案1100億円の内容と影響</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">liv-plus.jp</font>",
-                "site_name": "liv-plus.jp",
-                "primary_category": "Policy",
-                "reason": "補助金再開の経済的影響分析。",
-                "score": 70,
-                "is_highly_important": false
-            },
-            {
-                "id": 256270,
-                "title": "EV補助金きょう再開 補助額これまでの6割程度 来年度予算案で1100億円確保｜Quebee キュエビー - QAB 琉球朝日放送",
-                "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xRnNsWTB4OVBGdWZuOXg2NE96TGNhTmhqeEZ0QTBsX01yVy1XVUNGX3VfamZfRDNldGszMV9XeFZNb0hWOGNpRUY5eUxaUFFfUWdLd1FGc2Q?oc=5",
-                "published": "Sat, 26 Dec 2026 16:00:40 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xRnNsWTB4OVBGdWZuOXg2NE96TGNhTmhqeEZ0QTBsX01yVy1XVUNGX3VfamZfRDNldGszMV9XeFZNb0hWOGNpRUY5eUxaUFFfUWdLd1FGc2Q?oc=5\" target=\"_blank\">EV補助金きょう再開 補助額これまでの6割程度 来年度予算案で1100億円確保｜Quebee キュエビー</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">QAB 琉球朝日放送</font>",
-                "site_name": "QAB 琉球朝日放送",
-                "primary_category": "Policy",
-                "reason": "補助金再開のニュース。",
-                "score": 70,
-                "is_highly_important": false
-            },
-            {
-                "id": 198715,
-                "title": "EV補助金再開 6割程度に減額、最大78万円 政府、来年度予算案に1100億円盛り込む（テレビ朝日系（ANN）） - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNzFCRkkxOTdiSVZKWFVvUXRaUm1Xb3B0ZjJEU0VoWjBKdTAwTjAwQW9vc2ZGUGpTVkR5VlhFNEEzTmdyS3c5QWdCNW9zQmt2ZVYxSjkwcE41TzlyZlpKYmdCcjMwdGhvNEZUeGV1ajVOd3RoYW03dU02N0hqWTA?oc=5",
-                "published": "Sat, 26 Dec 2026 01:03:44 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1NNzFCRkkxOTdiSVZKWFVvUXRaUm1Xb3B0ZjJEU0VoWjBKdTAwTjAwQW9vc2ZGUGpTVkR5VlhFNEEzTmdyS3c5QWdCNW9zQmt2ZVYxSjkwcE41TzlyZlpKYmdCcjMwdGhvNEZUeGV1ajVOd3RoYW03dU02N0hqWTA?oc=5\" target=\"_blank\">EV補助金再開 6割程度に減額、最大78万円 政府、来年度予算案に1100億円盛り込む（テレビ朝日系（ANN））</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
-                "primary_category": "Policy",
-                "reason": "補助金再開の報道。",
-                "score": 70,
-                "is_highly_important": false
             }
         ],
-        "is_grouped": true,
+        "is_grouped": false,
         "analysis": {
             "summary_points": [
-                "EV購入補助金の再開が決定（12月25日登録分から適用）",
-                "補助上限額を大幅縮小（EVは最大130万円→78万円と4割減）",
-                "普及拡大に伴う予算効率化と、来年度予算案1100億円の確保による持続性の両立"
+                "政治的圧力と脱炭素目標の先行による、十分な検証を欠いた拙速な公共調達",
+                "サプライチェーンを中国に依存しながら『日本企業製』の看板を掲げた実態の乖離",
+                "導入後のメンテナンス体制と品質管理の欠如、および撤退シナリオの不在が招いた巨額損失"
             ],
-            "insight": "今回の補助金減額は単なる予算不足への対応ではなく、EV普及が「黎明期のバラマキ」から「自律的な市場形成」へ移行する過渡期の政策修正です。車重課税の導入議論と併せ、政府はEV特有の外部不経済を是正しつつ、市場の甘えを断ち切ることで、メーカー間での真の競争力を試す新たなフェーズへと舵を切ったと言えます。"
+            "insight": "本件は単なる製品欠陥問題ではなく、公共調達におけるガバナンスの崩壊です。性能や実績を軽視し『脱炭素』という政策トレンドを優先した結果、技術的デューデリジェンスが形骸化しました。特にハードウェアの調達を単なる売買契約ではなく、長期的な運用責任（ライフサイクルマネジメント）として捉え直さなければ、同様の失敗は今後も繰り返されるでしょう。"
         }
     },
     {
-        "topic_name": "ホンダと日産のEV電池提携および資本連携検討",
+        "topic_name": "CEV補助金の受付終了と再開",
         "article_ids": [
-            827427,
-            140278,
-            122337
+            318453,
+            308512
         ],
         "articles": [
             {
-                "id": 827427,
-                "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え - NHKニュース",
-                "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pRGVkcTBHS0lBa2xCWlNESzA5bVdjdkVPeHFWZmU2Y21QYXczMmlrWGZGUTV2TzFYS0NsbHNOUVZFQ2tEWW9iZjAwZEJBUkNKajI3dXBkUUF5aDljdVpn?oc=5",
-                "published": "Fri, 25 Dec 2026 15:54:40 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pRGVkcTBHS0lBa2xCWlNESzA5bVdjdkVPeHFWZmU2Y21QYXczMmlrWGZGUTV2TzFYS0NsbHNOUVZFQ2tEWW9iZjAwZEJBUkNKajI3dXBkUUF5aDljdVpn?oc=5\" target=\"_blank\">ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NHKニュース</font>",
-                "site_name": "NHKニュース",
-                "primary_category": "Strategy",
-                "reason": "ホンダ・日産の電池提携交渉。サプライチェーン再編の重要事案。",
-                "score": 90,
-                "is_highly_important": true
-            },
-            {
-                "id": 140278,
-                "title": "ホンダ 日産に出資要請 ＥＶ電池会社へ 提携判断に影響も - 読売新聞",
-                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81VWpJLTFRT2owcS1zZl9sNnpfS2k5aWxZam1hakotT1VlOUtvem85RWl2aWY4TUxnWWJ4Umc2M2EyRm9OM0dTNWx4bUw2dXZnTjRVRnN4SXZ2b3VXUEliSnI5NA?oc=5",
-                "published": "Fri, 25 Dec 2026 20:00:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE81VWpJLTFRT2owcS1zZl9sNnpfS2k5aWxZam1hakotT1VlOUtvem85RWl2aWY4TUxnWWJ4Umc2M2EyRm9OM0dTNWx4bUw2dXZnTjRVRnN4SXZ2b3VXUEliSnI5NA?oc=5\" target=\"_blank\">ホンダ 日産に出資要請 ＥＶ電池会社へ 提携判断に影響も</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
-                "site_name": "読売新聞",
-                "primary_category": "Strategy",
-                "reason": "ホンダ・日産の提携協議。重要戦略。",
-                "score": 90,
-                "is_highly_important": true
-            },
-            {
-                "id": 122337,
-                "title": "日産、ホンダ資本提携協議 トヨタとＨＶ供給交渉 - 日本海新聞",
-                "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TU21CV3lhSF9xcGR2WWp5UjBKeXgycFZRVDVpV255a0UzVWtENTI5YzJJVEV5cUFpeS0ybmlNX2stRGhkdFNRX3dFR1VNOWtV?oc=5",
-                "published": "Sat, 26 Dec 2026 09:49:04 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TU21CV3lhSF9xcGR2WWp5UjBKeXgycFZRVDVpV255a0UzVWtENTI5YzJJVEV5cUFpeS0ybmlNX2stRGhkdFNRX3dFR1VNOWtV?oc=5\" target=\"_blank\">日産、ホンダ資本提携協議 トヨタとＨＶ供給交渉</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本海新聞</font>",
-                "site_name": "日本海新聞",
-                "primary_category": "Strategy",
-                "reason": "業界再編の動き。",
+                "id": 318453,
+                "title": "CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒 - 日刊自動車新聞",
+                "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5",
+                "published": "Sun, 27 Dec 2026 09:32:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5\" target=\"_blank\">CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+                "site_name": "日刊自動車新聞",
+                "primary_category": "Policy",
+                "reason": "補助金申請終了はEV需要に直結する重要情報のため。",
                 "score": 85,
+                "is_highly_important": true
+            },
+            {
+                "id": 308512,
+                "title": "EVの補助金、12月25日登録分から再び対象に――上限は最大78万円、11月21日〜12月24日の登録は「空白」のまま - Howl.link",
+                "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1OGh0VHdFUGJwbU9qdm01TWpLM1o5UEFDMGNPcUhDTFRNVG9BN3YwQVh4dHUzZmtTcWln?oc=5",
+                "published": "Sun, 27 Dec 2026 13:45:39 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFB1OGh0VHdFUGJwbU9qdm01TWpLM1o5UEFDMGNPcUhDTFRNVG9BN3YwQVh4dHUzZmtTcWln?oc=5\" target=\"_blank\">EVの補助金、12月25日登録分から再び対象に――上限は最大78万円、11月21日〜12月24日の登録は「空白」のまま</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.link</font>",
+                "site_name": "Howl.link",
+                "primary_category": "Policy",
+                "reason": "補助金制度の運用ミス・空白期間に関する重要情報。",
+                "score": 80,
                 "is_highly_important": true
             }
         ],
         "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "日産がホンダのEV電池合弁会社へ出資し、サプライチェーンの共同化を模索",
-                "ホンダから日産本体への少額出資検討による資本連携の強化",
-                "同時並行で日産がトヨタとHV供給の交渉を行う、マルチな提携戦略の展開"
+                "CEV補助金の運用における予算消化の加速と、それに伴う政策的な空白期間の発生",
+                "補助金単価の大幅な引き下げ（最大130万円から78万円への縮小）による実質的な支援減退",
+                "補助金政策の不安定化が新車販売の駆け込み需要と、その後の反動減というボラティリティを誘発"
             ],
-            "insight": "単なる電池調達の協業に留まらず、本体間での資本提携まで踏み込んだ「国内勢の防衛的再編」です。EV領域の規模の経済をホンダ側と追いつつ、HV領域では王者トヨタの技術を仰ぐ日産の立ち回りは、技術力不足を提携で補う生存戦略。メーカーの垣根を超えた『機能別アライアンス』が常態化し、日本車連合は再編の最終段階にあります。"
+            "insight": "補助金という「ドーピング」への依存体質が、EV市場の健全な育成を阻害しています。今回浮き彫りになった「空白期間」や補助額の急激な逓減は、消費者の購入計画を撹乱し、ディーラー現場の混乱を招きました。安易なバラマキ型支援から、インフラ普及や技術的競争力重視へのフェーズ移行期にある証左ですが、結果としてEV需要の先食いと停滞を招く負のスパイラルに陥っています。"
         }
     },
     {
-        "topic_name": "ホンダの米国EV戦略とGM提携終了",
+        "topic_name": "新型軽EV「EMTA」世界初公開",
         "article_ids": [
-            827155
+            964623,
+            538114
         ],
         "articles": [
             {
-                "id": 827155,
-                "title": "ホンダ、米国で売るEVがなくなる？ GMとの27年の提携に幕 (アスキー) - Yahoo!ニュース",
-                "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWm8zOHF4OF9GTVBaZk8wTHJXN1BUclBRRnc5Q3BtaUdLZDFPaktmejBjM0FjM3lfbkZFV1QxX0xjbnFwdzNkT3padU5DWXA3T0YxRDR6SmNsVEpoNTNzSGdHZ2xNOUx1Q201SGs1U1pfR280UmRWbHdLWlpjdnlvUTdYMW9EMndOdXYxaHlB?oc=5",
-                "published": "Fri, 25 Dec 2026 22:24:24 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNWm8zOHF4OF9GTVBaZk8wTHJXN1BUclBRRnc5Q3BtaUdLZDFPaktmejBjM0FjM3lfbkZFV1QxX0xjbnFwdzNkT3padU5DWXA3T0YxRDR6SmNsVEpoNTNzSGdHZ2xNOUx1Q201SGs1U1pfR280UmRWbHdLWlpjdnlvUTdYMW9EMndOdXYxaHlB?oc=5\" target=\"_blank\">ホンダ、米国で売るEVがなくなる？ GMとの27年の提携に幕 (アスキー)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-                "site_name": "Yahoo!ニュース",
+                "id": 964623,
+                "title": "新型軽EVの中国工場公開 日本向けに年6万台能力 - 北海道新聞デジタル",
+                "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWk1eXpHRXNzSHJrMEtQN1ZPaTVKS2stbnJWTnJzak1USG9fR0tIcGNWRmR0cWdsdm0xNUxXeFg4dDNKbWEzNzFrZUU5MEZoclRVZWxLZzFJNFdMemcxbmpKblZSWGd0M1hXblJkYnRZNGxUWUNiQTVhZWQxVnpjUzM4cHlmbXJM?oc=5",
+                "published": "Sun, 27 Dec 2026 10:25:14 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZWk1eXpHRXNzSHJrMEtQN1ZPaTVKS2stbnJWTnJzak1USG9fR0tIcGNWRmR0cWdsdm0xNUxXeFg4dDNKbWEzNzFrZUU5MEZoclRVZWxLZzFJNFdMemcxbmpKblZSWGd0M1hXblJkYnRZNGxUWUNiQTVhZWQxVnpjUzM4cHlmbXJM?oc=5\" target=\"_blank\">新型軽EVの中国工場公開 日本向けに年6万台能力</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">北海道新聞デジタル</font>",
+                "site_name": "北海道新聞デジタル",
+                "primary_category": "Supply Chain",
+                "reason": "海外生産拠点の能力増強は供給戦略として重要。",
+                "score": 70,
+                "is_highly_important": true
+            },
+            {
+                "id": 538114,
+                "title": "EMTAの軽EV、1月15日に東京オートサロンで世界初公開 オートバックスセブンなど日中5社が出資 - innovaTopia",
+                "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EUlFOY2xjSXJ6aU9LOEYtOW5KTkptVGtQa21lajlfdjBlUnFKYVJmTDRRSjl2WV9HcGN0RWg5RV9vcG5FYzVEOWJiRm5wSmt6c05nNlF6SDljcVJzN0lidERLRQ?oc=5",
+                "published": "Sun, 27 Dec 2026 04:08:00 GMT",
+                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EUlFOY2xjSXJ6aU9LOEYtOW5KTkptVGtQa21lajlfdjBlUnFKYVJmTDRRSjl2WV9HcGN0RWg5RV9vcG5FYzVEOWJiRm5wSmt6c05nNlF6SDljcVJzN0lidERLRQ?oc=5\" target=\"_blank\">EMTAの軽EV、1月15日に東京オートサロンで世界初公開 オートバックスセブンなど日中5社が出資</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">innovaTopia</font>",
+                "site_name": "innovaTopia",
                 "primary_category": "Strategy",
-                "reason": "ホンダ・GM提携終了。OEM戦略の大きな転換。",
-                "score": 85,
+                "reason": "日中企業の出資連携による新車投入のため。",
+                "score": 65,
                 "is_highly_important": true
             }
         ],
-        "is_grouped": false,
+        "is_grouped": true,
         "analysis": {
             "summary_points": [
-                "ホンダとGMの北米EV共同開発体制が終焉を迎え、戦略の転換を余儀なくされている",
-                "EV普及の踊り場と競争激化の中で、外部提携に依存したモデル投入スキームの脆弱性が露呈",
-                "日産への電池会社出資要請など、ホンダは単独依存から「日本勢連合」による垂直統合へのシフトを模索"
+                "日中5社の提携による垂直統合モデルの構築",
+                "オートバックスセブンによる国内販売・アフター網の担保",
+                "軽EVの利便性と価格競争力を武器にした市場参入"
             ],
-            "insight": "ホンダのGM提携解消は、他社プラットフォーム依存のリスクを如実に示した。ソフトウエアと電池の競争力が収益を左右するEV時代において、OEMの自前主義回帰は必然である。今後は日産との協業を通じ、北米というレッドオーシャンでいかに投資効率を極小化しつつ、独自の電動化アーキテクチャを再構築できるかが、ホンダの存続を賭けた最重要経営課題となる。"
-        }
-    },
-    {
-        "topic_name": "日本とEUによるレアアース確保協議",
-        "article_ids": [
-            582530
-        ],
-        "articles": [
-            {
-                "id": 582530,
-                "title": "レアアースの安定確保を協議 日本とＥＵ、ＥＶ補助と包括で - 山陽新聞",
-                "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ed0hUOXN1TE1tVnM3Q2ZzNDlrak5GVUxGcVNJdFh0TzEyYzFmLXQyVFZXckhlcWlJaTBhbzhybU5raWNNQ0FpMmZEOTFiMFlLTlRqX1huV0o3c3BnYUVHZ3ZyT25wVmM?oc=5",
-                "published": "Sat, 26 Dec 2026 02:08:42 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ed0hUOXN1TE1tVnM3Q2ZzNDlrak5GVUxGcVNJdFh0TzEyYzFmLXQyVFZXckhlcWlJaTBhbzhybU5raWNNQ0FpMmZEOTFiMFlLTlRqX1huV0o3c3BnYUVHZ3ZyT25wVmM?oc=5\" target=\"_blank\">レアアースの安定確保を協議 日本とＥＵ、ＥＶ補助と包括で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-                "site_name": "山陽新聞",
-                "primary_category": "Policy",
-                "reason": "レアアース確保の国家間協議。重要サプライチェーン政策。",
-                "score": 85,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "日本とEUがレアアースの安定供給に向けた協力関係を強化",
-                "EV補助金制度と絡めた供給網（サプライチェーン）の包括的協議",
-                "特定の国への依存脱却を目指した日欧連携の防衛戦略"
-            ],
-            "insight": "脱炭素の鍵となるEV供給網において、日欧が経済安保の観点から連携を深化させるのは必然です。特に欧州の「重要原材料法（CRMA）」と日本の調達戦略をすり合わせることで、中国依存からの脱却とサプライチェーンの強靭化を図る狙いがあります。個別の補助金競争を回避し、日欧で共同投資やリサイクル技術を共有する枠組みへ昇華できるかが鍵を握るでしょう。"
-        }
-    },
-    {
-        "topic_name": "欧州EV市場の中国勢台頭と日本の競争戦略",
-        "article_ids": [
-            572456
-        ],
-        "articles": [
-            {
-                "id": 572456,
-                "title": "欧州、中国EVの下請け基地に転落…日本は70年来の宿敵同士が提携模索(2/2) - 朝鮮日報",
-                "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuSkdjeXhkM2ZyWlBkYjRsSlNoaEY5ZkVfVUhPLXpXRHBqLURvNU5fMUhPelpHWUxqdXVPNllSR0dzM1ZzU3N1dTlld2wxaTFNQ0J1T1lOSlgwU0NQMFJOMnFOZ0d0YTBRQk96dzlVOGt6SlBUTUdYRjRB?oc=5",
-                "published": "Sat, 26 Dec 2026 04:25:15 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBuSkdjeXhkM2ZyWlBkYjRsSlNoaEY5ZkVfVUhPLXpXRHBqLURvNU5fMUhPelpHWUxqdXVPNllSR0dzM1ZzU3N1dTlld2wxaTFNQ0J1T1lOSlgwU0NQMFJOMnFOZ0d0YTBRQk96dzlVOGt6SlBUTUdYRjRB?oc=5\" target=\"_blank\">欧州、中国EVの下請け基地に転落…日本は70年来の宿敵同士が提携模索(2/2)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝鮮日報</font>",
-                "site_name": "朝鮮日報",
-                "primary_category": "Strategy",
-                "reason": "中国EV台頭と日本企業の提携戦略。市場環境の大きな変化。",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "欧州自動車産業が中国製EVへの依存を深め、供給網の主導権を喪失しつつある",
-                "かつての競合関係にあった日系メーカーが、EV技術や基盤共通化のために協業を加速",
-                "EV市場のゲームルールが価格とソフトウェア性能へ移行し、日欧の既存勢力が防戦を強いられている"
-            ],
-            "insight": "欧州が陥った『中国製EVのハブ化』は、域内サプライチェーンの空洞化を示唆する。日本勢の提携は、個社単独の限界を認め、スケールメリットで対抗する『防衛的合理化』の側面が強い。今後は、コスト競争力だけでなく、ソフト定義型車両（SDV）への転換で、中国勢の先行するエコシステムに対し、いかに付加価値で差別化できるかが勝負の分かれ目となる。"
-        }
-    },
-    {
-        "topic_name": "三菱自動車の経営戦略とASEANでの競争",
-        "article_ids": [
-            311943
-        ],
-        "articles": [
-            {
-                "id": 311943,
-                "title": "三菱自動車・岸浦社長が明かす、ASEANと豪州で「中国勢を打倒」する打ち手とは？日産・ホンダ・ルノー・ホンハイ…協業戦略も激白 - ダイヤモンド・オンライン",
-                "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrZjB0dGFYM0VMX1hqZ29YSjRpZ1NEMk1XcFZiNVBoRnFlbHNkbUdCdHVJRkNwZlNGajFsbkFmM0VLVUdCU0hlLWNuZDk?oc=5",
-                "published": "Sat, 26 Dec 2026 19:45:00 GMT",
-                "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBrZjB0dGFYM0VMX1hqZ29YSjRpZ1NEMk1XcFZiNVBoRnFlbHNkbUdCdHVJRkNwZlNGajFsbkFmM0VLVUdCU0hlLWNuZDk?oc=5\" target=\"_blank\">三菱自動車・岸浦社長が明かす、ASEANと豪州で「中国勢を打倒」する打ち手とは？日産・ホンダ・ルノー・ホンハイ…協業戦略も激白</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ダイヤモンド・オンライン</font>",
-                "site_name": "ダイヤモンド・オンライン",
-                "primary_category": "Strategy",
-                "reason": "三菱自の対中国戦略と協業姿勢。",
-                "score": 75,
-                "is_highly_important": true
-            }
-        ],
-        "is_grouped": false,
-        "analysis": {
-            "summary_points": [
-                "中国市場からの早期撤退とEV投資の抑制による『身軽な経営体制』の構築",
-                "ASEAN・豪州における中国製EVの台頭に対し、特定地域に特化したリソース集中と再建策の実行",
-                "日産・ホンダ・ルノー・鴻海等とのマルチな協業を通じた、資本力と技術力補完による生存戦略"
-            ],
-            "insight": "三菱自の強みは、身軽ゆえの判断力だが、それは『市場縮小への耐性』に過ぎない。ASEANでの中国勢による価格競争力とデジタル体験の差は、従来のハード主体の製品開発では埋められない。日産・ホンダ連合という『敗者連合的アライアンス』を活かし、鴻海の製造受託を梃子にしたコスト構造改革で、いかに中国勢に『追いつかない』差別化を成せるかが、次世代戦略の生死を分ける。"
+            "insight": "EMTAの勝算は技術力よりも『物流・保守のリアリティ』にある。中国の製造コストをオートバックスの全国拠点網で補完する構造は、BYDのような直販モデルに対する強力なカウンターとなる。特に軽規格のEVは過疎地や都市近郊の『日常の足』として需要が極めて高く、この保守網の安心感が、中国製EVに対する日本の消費者の心理的障壁を突破する鍵となるだろう。"
         }
     }
 ]
