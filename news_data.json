@@ -1,829 +1,133 @@
 {
-    "updated_at": "2026-12-29 03:29:22",
-    "total_count": 165,
+    "updated_at": "2026-12-29 16:54:54",
+    "total_count": 100,
     "articles": [
         {
-            "id": 799105,
-            "title": "小型・都市部向け…タダノが開発、静音稼働EVクレーンの性能 - ニュースイッチ by 日刊工業新聞社",
-            "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1vMmZZYzFpT1lKRnFMWG1xaHBRZUttUTJUU25ha1lLUWNGTXZ2VnNmU3htb2d4cEQ1U2dxSVhPLUlBdw?oc=5",
-            "published": "Mon, 28 Dec 2026 05:02:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1vMmZZYzFpT1lKRnFMWG1xaHBRZUttUTJUU25ha1lLUWNGTXZ2VnNmU3htb2d4cEQ1U2dxSVhPLUlBdw?oc=5\" target=\"_blank\">小型・都市部向け…タダノが開発、静音稼働EVクレーンの性能</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニュースイッチ by 日刊工業新聞社</font>",
-            "site_name": "ニュースイッチ by 日刊工業新聞社"
-        },
-        {
-            "id": 568614,
-            "title": "イクヨ、EVモーターズ・ジャパンの再建スポンサーに名乗り EVバス事業を取得 製品保証も承継 - 日刊自動車新聞",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IdkUtODNzRFlRX1VjTVZYZGVEdzRhSm9lUFBnb0w2d1oybE14Y0FFc1pFQnFzUkEtT2o4Y0lOV09QSVFZQ1JBU2VUcm9MSkxfbHc?oc=5",
-            "published": "Mon, 28 Dec 2026 09:53:52 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IdkUtODNzRFlRX1VjTVZYZGVEdzRhSm9lUFBnb0w2d1oybE14Y0FFc1pFQnFzUkEtT2o4Y0lOV09QSVFZQ1JBU2VUcm9MSkxfbHc?oc=5\" target=\"_blank\">イクヨ、EVモーターズ・ジャパンの再建スポンサーに名乗り EVバス事業を取得 製品保証も承継</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
-            "site_name": "日刊自動車新聞"
-        },
-        {
-            "id": 797401,
-            "title": "東洋のデトロイトで日中シェア競争激化 輸入EV、タイも規制に転換 - 朝日新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMFgwVHNyWTBhdG9DTFNLUTdFV3JBamN2LWU5RHQ4LXgwS0hFMXZLVWdfOEFLVnltbTY5VWsxaWdDMlFseE9CcnFWRE9NZDQ3cGZxdjJvWTJjQnJ5U0xvb29qanBjdE0?oc=5",
-            "published": "Mon, 28 Dec 2026 02:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMFgwVHNyWTBhdG9DTFNLUTdFV3JBamN2LWU5RHQ4LXgwS0hFMXZLVWdfOEFLVnltbTY5VWsxaWdDMlFseE9CcnFWRE9NZDQ3cGZxdjJvWTJjQnJ5U0xvb29qanBjdE0?oc=5\" target=\"_blank\">東洋のデトロイトで日中シェア競争激化 輸入EV、タイも規制に転換</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日新聞</font>",
-            "site_name": "朝日新聞"
-        },
-        {
-            "id": 240217,
-            "title": "台湾ビジネスの情報サポート - ワイズコンサルティング",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3TnBhc0tRREh5Ty03ZHdUSmZzMW1vYjF1Z1lqUXVVb296cHZvUUFjNDFVOHZldzJWZV9FTkpIUHJfSkN4UnR4SC1ZZGdFUGNhMnlSZWZYMko4eDVCTEE?oc=5",
-            "published": "Mon, 28 Dec 2026 06:40:51 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3TnBhc0tRREh5Ty03ZHdUSmZzMW1vYjF1Z1lqUXVVb296cHZvUUFjNDFVOHZldzJWZV9FTkpIUHJfSkN4UnR4SC1ZZGdFUGNhMnlSZWZYMko4eDVCTEE?oc=5\" target=\"_blank\">台湾ビジネスの情報サポート</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ワイズコンサルティング</font>",
-            "site_name": "ワイズコンサルティング"
-        },
-        {
-            "id": 224184,
-            "title": "【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ EV用電池ほか事業全般が好調の｢パナソニックHD｣、高い進捗率で通期計画を上方修正した｢TDK｣に注目！ - ダイヤモンド・オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82RlNzMHRPUFd0czF0U1N3dllLR1hLcnlRQkJ4bjduaXNaemhscEhpcmVCLWVtRmtpcFVXS2l0bm5LSFVFU2Mya1U3ZXd3elRpWldN?oc=5",
-            "published": "Mon, 28 Dec 2026 15:38:05 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE82RlNzMHRPUFd0czF0U1N3dllLR1hLcnlRQkJ4bjduaXNaemhscEhpcmVCLWVtRmtpcFVXS2l0bm5LSFVFU2Mya1U3ZXd3elRpWldN?oc=5\" target=\"_blank\">【日本株】2027年･新春の｢おすすめ大型株｣2銘柄！ EV用電池ほか事業全般が好調の｢パナソニックHD｣、高い進捗率で通期計画を上方修正した｢TDK｣に注目！</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ダイヤモンド・オンライン</font>",
-            "site_name": "ダイヤモンド・オンライン"
-        },
-        {
-            "id": 607428,
-            "title": "“万博EVバス”廃棄へ費用1億円大阪メトロが自社負担 - 朝日放送テレビ",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zVEY5MlczRXpiZE1ocGJtazBiNm55bUdycldpWWItcjR0Z0c5elhBbkxNNUlIbHRYUlBlQUZDRTJmVGs3YnNadFZ4R0Rhd0xPR3QtTjI3TGhHU3hSYkxwUFY3U3Q3M0E?oc=5",
-            "published": "Mon, 28 Dec 2026 11:13:48 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zVEY5MlczRXpiZE1ocGJtazBiNm55bUdycldpWWItcjR0Z0c5elhBbkxNNUlIbHRYUlBlQUZDRTJmVGs3YnNadFZ4R0Rhd0xPR3QtTjI3TGhHU3hSYkxwUFY3U3Q3M0E?oc=5\" target=\"_blank\">“万博EVバス”廃棄へ費用1億円大阪メトロが自社負担</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">朝日放送テレビ</font>",
-            "site_name": "朝日放送テレビ"
-        },
-        {
-            "id": 570490,
-            "title": "なぜトヨタは新型レクサスSUVを幅2m・長さ5.1mの「EV専用」で売るのか？ LMの“隠れた弱み”をカバー - Business Insider Japan",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wdTBveHoyYUNHREY5eE5BbUNyUmpTcXhfTEZaNDVmRFFSQWd5S216NWN5NUN2dThnZkN4WFBqX2Q0MUVpSk5wMWJXUXdFOFBCSGU4VGZXcFVGLVlnQ0ptMmNLaF9PSjFnQmNnVQ?oc=5",
-            "published": "Mon, 28 Dec 2026 10:15:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE8wdTBveHoyYUNHREY5eE5BbUNyUmpTcXhfTEZaNDVmRFFSQWd5S216NWN5NUN2dThnZkN4WFBqX2Q0MUVpSk5wMWJXUXdFOFBCSGU4VGZXcFVGLVlnQ0ptMmNLaF9PSjFnQmNnVQ?oc=5\" target=\"_blank\">なぜトヨタは新型レクサスSUVを幅2m・長さ5.1mの「EV専用」で売るのか？ LMの“隠れた弱み”をカバー</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider Japan</font>",
+            "id": 424128,
+            "title": "幅2m・長さ5.1m、しかもEV…レクサスの新型SUV「TZ」は誰が買うのか？ トヨタの狙いは「LM敬遠層」？ - Business Insider Japan",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CbEUwa1pIdExyR2NHUTVjVFdNUnRFOXMxZEtNalNLc1BibnBWdzVYczNZbWZoaDBwWTBLd1QwbnU0cTBCMWttbEtFTjgwMFFQbVR1VHhudEl0VV9XS00tQjlMbElhZ1EwelR6aHNUQXNMR19wYjNiOFZlejJza00?oc=5",
+            "published": "Tue, 29 Dec 2026 12:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5CbEUwa1pIdExyR2NHUTVjVFdNUnRFOXMxZEtNalNLc1BibnBWdzVYczNZbWZoaDBwWTBLd1QwbnU0cTBCMWttbEtFTjgwMFFQbVR1VHhudEl0VV9XS00tQjlMbElhZ1EwelR6aHNUQXNMR19wYjNiOFZlejJza00?oc=5\" target=\"_blank\">幅2m・長さ5.1m、しかもEV…レクサスの新型SUV「TZ」は誰が買うのか？ トヨタの狙いは「LM敬遠層」？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider Japan</font>",
             "site_name": "Business Insider Japan"
         },
         {
-            "id": 808466,
-            "title": "EVの充電は夜より昼がお得になることも!? 電力事情に合わせて充電時間を自動調整する新サービスとは？ - DXマガジン",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QSzhHRXA5V0NwTkwydTdmcnBIUnZhMnBTc1g5Y0YyTTBGeC1aQ25zYmRHQjF5OWk5RlFLZERjbjVtYlZPLWxqb0hR?oc=5",
-            "published": "Mon, 28 Dec 2026 12:13:08 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QSzhHRXA5V0NwTkwydTdmcnBIUnZhMnBTc1g5Y0YyTTBGeC1aQ25zYmRHQjF5OWk5RlFLZERjbjVtYlZPLWxqb0hR?oc=5\" target=\"_blank\">EVの充電は夜より昼がお得になることも!? 電力事情に合わせて充電時間を自動調整する新サービスとは？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DXマガジン</font>",
-            "site_name": "DXマガジン"
-        },
-        {
-            "id": 157785,
-            "title": "新ブランド「EMTA」の第一弾・軽EVが東京オートサロン2027で世界初公開！ 広がる軽EVの選択肢に期待（THE EV TIMES） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXBXeXVmbThUUTYzVFo4b1c3ZGlTZ0dXYlBuVERoNUFreVlKV2haNkVibnVHUXNiaWZxMW0xa3REOFdKUG54blBFcDVBZ2FlWHhWeFUwckRfNlR3UFJyOUNnV0hkVWVtUkZWWnFDbTlzOFZ2bWMzbTd4OVlXNnM?oc=5",
-            "published": "Mon, 28 Dec 2026 02:50:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRXBXeXVmbThUUTYzVFo4b1c3ZGlTZ0dXYlBuVERoNUFreVlKV2haNkVibnVHUXNiaWZxMW0xa3REOFdKUG54blBFcDVBZ2FlWHhWeFUwckRfNlR3UFJyOUNnV0hkVWVtUkZWWnFDbTlzOFZ2bWMzbTd4OVlXNnM?oc=5\" target=\"_blank\">新ブランド「EMTA」の第一弾・軽EVが東京オートサロン2027で世界初公開！ 広がる軽EVの選択肢に期待（THE EV TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 526584,
-            "title": "長城汽車、天津で初のＥＶ生産 - NNAアジア",
-            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41TzRPcUpUVUsyUGh4bzB2U09IcVlSUURXR0tUMDVhWFRiamM2MkxsVzE0RHBXQUxJVVdLMy1aRXpHTl9EcVE?oc=5",
-            "published": "Mon, 28 Dec 2026 15:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE41TzRPcUpUVUsyUGh4bzB2U09IcVlSUURXR0tUMDVhWFRiamM2MkxsVzE0RHBXQUxJVVdLMy1aRXpHTl9EcVE?oc=5\" target=\"_blank\">長城汽車、天津で初のＥＶ生産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NNAアジア</font>",
-            "site_name": "NNAアジア"
-        },
-        {
-            "id": 41442,
-            "title": "日産リーフの再生バッテリーでトラックをEV化!? ヤマトモビリティとフォーアールエナジーがEVコンバージョンを共同開発へ - https://fullload.bestcarweb.jp/",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05QlVNLU1IV0lCbmIxUncxMzUwUjRNT2VOTk0xZ0lOdUN6VHBmaDJqZkdRVHd1dDN4aVVEOEZDVnA1RXk0azZWTDAwNldHaXY0ZllDeQ?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE05QlVNLU1IV0lCbmIxUncxMzUwUjRNT2VOTk0xZ0lOdUN6VHBmaDJqZkdRVHd1dDN4aVVEOEZDVnA1RXk0azZWTDAwNldHaXY0ZllDeQ?oc=5\" target=\"_blank\">日産リーフの再生バッテリーでトラックをEV化!? ヤマトモビリティとフォーアールエナジーがEVコンバージョンを共同開発へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://fullload.bestcarweb.jp/</font>",
-            "site_name": "https://fullload.bestcarweb.jp/"
-        },
-        {
-            "id": 875729,
-            "title": "日産『リーフ』のリユース部品、トラックEVコンバージョン車に搭載へ…ヤマトモビリティとフォーアールエナジーが検討 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSl8wYkpjSERwXzFBaUJGNXRrbnk4T0xuM0kzNUdqQ3h5b2NXN1N4QkYwRkY5WHhYcm55dThDcDVLa25vQXRzbTA0Q0RGT2RsTWEyZzRoZ2h3aC1fV0xF?oc=5",
-            "published": "Mon, 28 Dec 2026 08:45:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSl8wYkpjSERwXzFBaUJGNXRrbnk4T0xuM0kzNUdqQ3h5b2NXN1N4QkYwRkY5WHhYcm55dThDcDVLa25vQXRzbTA0Q0RGT2RsTWEyZzRoZ2h3aC1fV0xF?oc=5\" target=\"_blank\">日産『リーフ』のリユース部品、トラックEVコンバージョン車に搭載へ…ヤマトモビリティとフォーアールエナジーが検討</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 42553,
-            "title": "トヨタの本気と破格の補助金 点検EV市場まとめ読み - 日経モビリティ - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91Y2FwQ3MtM0pJZmtEeldYdjljU1NGTFY4b0RFcEVIZEJQN2tpdy0yTURzT0tBX0pRZ2VvWkxXWjI0V3dnbFY2UWYwX0NWSHZwZ281ajBBVmM5bWNQSHhDMTFObi1WYmtYdUxPRWVsWWk2ZGxMWnNSTXRvaDRBN1k?oc=5",
-            "published": "Sun, 27 Dec 2026 20:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE91Y2FwQ3MtM0pJZmtEeldYdjljU1NGTFY4b0RFcEVIZEJQN2tpdy0yTURzT0tBX0pRZ2VvWkxXWjI0V3dnbFY2UWYwX0NWSHZwZ281ajBBVmM5bWNQSHhDMTFObi1WYmtYdUxPRWVsWWk2ZGxMWnNSTXRvaDRBN1k?oc=5\" target=\"_blank\">トヨタの本気と破格の補助金 点検EV市場まとめ読み - 日経モビリティ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-            "site_name": "日本経済新聞"
-        },
-        {
-            "id": 727758,
-            "title": "「「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで！2026年の注目トピック総まとめ【年間ランキング】」のアルバム - Webモーターマガジン",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96ZDhOYnZkLWJ0S3RDdnBlN2daeTdhbEZVVE9WTm55Z0xvM2MwdnBHRzhvNVNlaXNjVTJSLVgxZlJ3YlV2OUFoSFlweUZfNXZZSXZDQVNYTFpTbGFNOG5IazlOSW9LRWhrNDlB?oc=5",
-            "published": "Mon, 28 Dec 2026 18:13:09 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE96ZDhOYnZkLWJ0S3RDdnBlN2daeTdhbEZVVE9WTm55Z0xvM2MwdnBHRzhvNVNlaXNjVTJSLVgxZlJ3YlV2OUFoSFlweUZfNXZZSXZDQVNYTFpTbGFNOG5IazlOSW9LRWhrNDlB?oc=5\" target=\"_blank\">「「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで！2026年の注目トピック総まとめ【年間ランキング】」のアルバム</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
-            "site_name": "Webモーターマガジン"
-        },
-        {
-            "id": 153082,
-            "title": "いすゞ『エルガEV』18台、GREEN×EXPO 2027のシャトルバスに…2027年春に横浜で開催へ（レスポンス） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91NXNmaVFsSm9fYmlmTjRwZnVjVTA5VGkzQjVSeVhOV0dycW03dEFXVnZsd1VWTWtfU3lpV1hoczh4N2ExTm5OMEkxaGVaTGhLNk4zNllsTnFkaWNJdmFMVlJsdzBoalk5emtURXFGc2NzYkR4QTJUeEw4RG5jd1k?oc=5",
-            "published": "Mon, 28 Dec 2026 00:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE91NXNmaVFsSm9fYmlmTjRwZnVjVTA5VGkzQjVSeVhOV0dycW03dEFXVnZsd1VWTWtfU3lpV1hoczh4N2ExTm5OMEkxaGVaTGhLNk4zNllsTnFkaWNJdmFMVlJsdzBoalk5emtURXFGc2NzYkR4QTJUeEw4RG5jd1k?oc=5\" target=\"_blank\">いすゞ『エルガEV』18台、GREEN×EXPO 2027のシャトルバスに…2027年春に横浜で開催へ（レスポンス）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 60192,
-            "title": "680馬力のボルボEV「ES90」で東京→山梨の秘湯へ、渋滞や峠道よりも手こずった「意外な難関」とは？ - ダイヤモンド・オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNZkpTdWlpSTk3R0d3RlhZcFZIWHVxbll5aTJJZWxpMkJoc0tlcHh1bWExTS1lXzFpeFVMVVFuQ1FwM3MxR1ExSVlxTGg0UGJ4YVpkM3BB?oc=5",
-            "published": "Sun, 27 Dec 2026 23:05:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNZkpTdWlpSTk3R0d3RlhZcFZIWHVxbll5aTJJZWxpMkJoc0tlcHh1bWExTS1lXzFpeFVMVVFuQ1FwM3MxR1ExSVlxTGg0UGJ4YVpkM3BB?oc=5\" target=\"_blank\">680馬力のボルボEV「ES90」で東京→山梨の秘湯へ、渋滞や峠道よりも手こずった「意外な難関」とは？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ダイヤモンド・オンライン</font>",
-            "site_name": "ダイヤモンド・オンライン"
-        },
-        {
-            "id": 881565,
-            "title": "テラチャージ、EVユーザー向けサイト公開…「充電スポットマップ」で充電器を検索 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ejR0cnFqOXVDSzUxQmMxOHB6Mi1wVFNUSUcyYnJpcHQ0a3FqeVhFc0tQZjdDazM5RlFiMHJfcFczYnZjNi1HWEdWaTlwdWZkTWtjVnY4NnBEQzN0dXR3?oc=5",
-            "published": "Sun, 27 Dec 2026 23:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5ejR0cnFqOXVDSzUxQmMxOHB6Mi1wVFNUSUcyYnJpcHQ0a3FqeVhFc0tQZjdDazM5RlFiMHJfcFczYnZjNi1HWEdWaTlwdWZkTWtjVnY4NnBEQzN0dXR3?oc=5\" target=\"_blank\">テラチャージ、EVユーザー向けサイト公開…「充電スポットマップ」で充電器を検索</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 223195,
-            "title": "EMTAの軽自動車EVは脅威か? 中国工場で見た「日本品質」（マイナビニュース） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nSHpNRlh5SDZwN0hGZHY5NEdDYzEtdEVGUnpWbFh2bUkyNnFmb0psYVVXdEFtM3ZLYUtXU2lPZGxSOHN3dVJSNG9ObnBWd1dPVUJHek5hY0ZLNDFDSmpLcHR0UUdod2JjN1ZMMFQ2ekFXYmZwaC1QM3d5WUg3ZFk?oc=5",
-            "published": "Mon, 28 Dec 2026 03:11:14 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5nSHpNRlh5SDZwN0hGZHY5NEdDYzEtdEVGUnpWbFh2bUkyNnFmb0psYVVXdEFtM3ZLYUtXU2lPZGxSOHN3dVJSNG9ObnBWd1dPVUJHek5hY0ZLNDFDSmpLcHR0UUdod2JjN1ZMMFQ2ekFXYmZwaC1QM3d5WUg3ZFk?oc=5\" target=\"_blank\">EMTAの軽自動車EVは脅威か? 中国工場で見た「日本品質」（マイナビニュース）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 95650,
-            "title": "EMTAの軽自動車EVは脅威か? 中国工場で見た「日本品質」 (マイナビニュース) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTU5djVUMnpYaW11dzBtMWdheWpRaklYZkRGVExyZEt5V2NlWUo2RG56c3RDQUxKbkhRdUZENzNVQmRlNEdrS01hRnJVVDAwNUtYbl9uakoyM01oUlY0RHFseTFjUlM3MXlmTjJoNXE1TzhfbElFbTdaUFI2NHZaY0l5OXlMX0hibjIzWERn?oc=5",
-            "published": "Mon, 28 Dec 2026 03:11:14 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOcTU5djVUMnpYaW11dzBtMWdheWpRaklYZkRGVExyZEt5V2NlWUo2RG56c3RDQUxKbkhRdUZENzNVQmRlNEdrS01hRnJVVDAwNUtYbl9uakoyM01oUlY0RHFseTFjUlM3MXlmTjJoNXE1TzhfbElFbTdaUFI2NHZaY0l5OXlMX0hibjIzWERn?oc=5\" target=\"_blank\">EMTAの軽自動車EVは脅威か? 中国工場で見た「日本品質」 (マイナビニュース)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 263566,
-            "title": "万博ＥＶバス、 １ 億円で処分へ 大阪メトロ自費で、購入先は破産 - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1feGdNSDBjbmFmbTdkUmV3bHI2VU40YWpESXpQWWtjTW9kWE9hdHR0VUxzWV9IaFFjT3JQM0xSYWJpclhySkZBQXk3V1AyN2VaSTJGdG1qb0RvcmV4b01MTERRUQ?oc=5",
-            "published": "Sun, 27 Dec 2026 23:42:12 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1feGdNSDBjbmFmbTdkUmV3bHI2VU40YWpESXpQWWtjTW9kWE9hdHR0VUxzWV9IaFFjT3JQM0xSYWJpclhySkZBQXk3V1AyN2VaSTJGdG1qb0RvcmV4b01MTERRUQ?oc=5\" target=\"_blank\">万博ＥＶバス、 １ 億円で処分へ 大阪メトロ自費で、購入先は破産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-            "site_name": "山陽新聞"
-        },
-        {
-            "id": 455433,
-            "title": "「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで！2026年の注目トピック総まとめ【年間ランキング】 - Webモーターマガジン",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV1JEbFRiZnZGX09Hek1xX1BXNXhzWW5UT29yN3N6UVhzT1RJRDVIUWFQYkRCMkM5UzBMQkQ3WUZZV2xxRmtUaWRqakFINk5mSVV1NktqdzdJVDVRbl9QWjMzbzY3cjg3TDVLNGpIdUZ6U3c0enpiekRNUlJxSGM?oc=5",
-            "published": "Mon, 28 Dec 2026 18:13:08 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBiV1JEbFRiZnZGX09Hek1xX1BXNXhzWW5UT29yN3N6UVhzT1RJRDVIUWFQYkRCMkM5UzBMQkQ3WUZZV2xxRmtUaWRqakFINk5mSVV1NktqdzdJVDVRbl9QWjMzbzY3cjg3TDVLNGpIdUZ6U3c0enpiekRNUlJxSGM?oc=5\" target=\"_blank\">「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで！2026年の注目トピック総まとめ【年間ランキング】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
-            "site_name": "Webモーターマガジン"
-        },
-        {
-            "id": 672023,
-            "title": "VW新型EV「ID.クロス」、2026年ユーロNCAPで5つ星。2009年以来最大改定の新基準を突破、ベース仕様が4つ星に留まる理由 - LE VOLANT WEB",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlQUhWTzdoVjgwLUhqbXBNVHZna1h3anQ3NU9lYVZibVJqbjNYQVBkb0ZVZjlLMU5ZQzlsWjFFVzY5WTZrdnpIa3pHSnlqdEk?oc=5",
-            "published": "Sun, 27 Dec 2026 22:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlQUhWTzdoVjgwLUhqbXBNVHZna1h3anQ3NU9lYVZibVJqbjNYQVBkb0ZVZjlLMU5ZQzlsWjFFVzY5WTZrdnpIa3pHSnlqdEk?oc=5\" target=\"_blank\">VW新型EV「ID.クロス」、2026年ユーロNCAPで5つ星。2009年以来最大改定の新基準を突破、ベース仕様が4つ星に留まる理由</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LE VOLANT WEB</font>",
-            "site_name": "LE VOLANT WEB"
-        },
-        {
-            "id": 527920,
-            "title": "いすゞ『エルガEV』18台、GREEN×EXPO 2027のシャトルバスに…2027年春に横浜で開催へ 2枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlOUp3QTNWT1A0eEVhYkliVjdMek82RnNIb2pJSzZ4eUpWV05ZUTM2R2dGS1ZDUUk1WFJWVnJCX3BtNXNraGc5OHVCb29Hc0xVQjB2anNZZk5tLWJXM2JVVnVHLWFLYU90RUxTT3d1TTFNdw?oc=5",
-            "published": "Mon, 28 Dec 2026 00:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBlOUp3QTNWT1A0eEVhYkliVjdMek82RnNIb2pJSzZ4eUpWV05ZUTM2R2dGS1ZDUUk1WFJWVnJCX3BtNXNraGc5OHVCb29Hc0xVQjB2anNZZk5tLWJXM2JVVnVHLWFLYU90RUxTT3d1TTFNdw?oc=5\" target=\"_blank\">いすゞ『エルガEV』18台、GREEN×EXPO 2027のシャトルバスに…2027年春に横浜で開催へ 2枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 736361,
-            "title": "【忠武路から】中国EV覇権に対抗、生き残りを懸けた合従連衡 - 매일경제",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5abVBVeEhvZEdPNlRPek5kazBGQzRUS0J1REhsckUxYWx4YS11dXh1cFowUnJIM3VOc0FvX0UxaE1IV3FTWUFMZ3pJYzBFMkg3X3pWdkh3?oc=5",
-            "published": "Mon, 28 Dec 2026 08:02:17 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE5abVBVeEhvZEdPNlRPek5kazBGQzRUS0J1REhsckUxYWx4YS11dXh1cFowUnJIM3VOc0FvX0UxaE1IV3FTWUFMZ3pJYzBFMkg3X3pWdkh3?oc=5\" target=\"_blank\">【忠武路から】中国EV覇権に対抗、生き残りを懸けた合従連衡</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
-            "site_name": "매일경제"
-        },
-        {
-            "id": 411841,
-            "title": "ビンファストの新型SUVを目撃、VF 9並みの車格 MPV風のレンジエクステンダーEVか - https://access-online.net/",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzRfeS1IV2Mwa29BRnR3OGJQTnRnUGxYX3JpaVlleGJNMmRVcWJVSjBvR2ZZbHVCVktldUFoeUFXdk85X3ZrR2hVRXdfU3BBa2pwek9uMmo0Umg4dzc2MGwtWmN3Q28xVmhMUEdzTVRiLXFGR2M2cHo5eGFfTXZWOTJTYnFNdw?oc=5",
-            "published": "Mon, 28 Dec 2026 06:42:32 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzRfeS1IV2Mwa29BRnR3OGJQTnRnUGxYX3JpaVlleGJNMmRVcWJVSjBvR2ZZbHVCVktldUFoeUFXdk85X3ZrR2hVRXdfU3BBa2pwek9uMmo0Umg4dzc2MGwtWmN3Q28xVmhMUEdzTVRiLXFGR2M2cHo5eGFfTXZWOTJTYnFNdw?oc=5\" target=\"_blank\">ビンファストの新型SUVを目撃、VF 9並みの車格 MPV風のレンジエクステンダーEVか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">https://access-online.net/</font>",
-            "site_name": "https://access-online.net/"
-        },
-        {
-            "id": 172375,
-            "title": "MSI、ポータブルEV充電器「EZgo」に100V対応電源ケーブルセットが新登場！2026年12月24日より予約受付開始、2027年1月29日発売予定 - 大分合同新聞",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84ZjBBVkdpanlDNUU2ZEFfekxpMXF6QVI4YW8tNzV5aXJ6cjJNTUVDbEZNX0x3NFBDUWNKR0o0dzJzbFNmci14SVN3SUVKVmhOc3FBcnBtbGZZbDZPOWhYY3lKOFNOOExMUHN0eV9pZw?oc=5",
-            "published": "Mon, 28 Dec 2026 02:00:25 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE84ZjBBVkdpanlDNUU2ZEFfekxpMXF6QVI4YW8tNzV5aXJ6cjJNTUVDbEZNX0x3NFBDUWNKR0o0dzJzbFNmci14SVN3SUVKVmhOc3FBcnBtbGZZbDZPOWhYY3lKOFNOOExMUHN0eV9pZw?oc=5\" target=\"_blank\">MSI、ポータブルEV充電器「EZgo」に100V対応電源ケーブルセットが新登場！2026年12月24日より予約受付開始、2027年1月29日発売予定</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">大分合同新聞</font>",
-            "site_name": "大分合同新聞"
-        },
-        {
-            "id": 666105,
-            "title": "豊中市と吹田市、自動運転EVバスの実証を実施へ 千里中央駅と北千里駅を結ぶ - LIGARE（リガーレ）",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QUW00dFhYWS1kTnFUekd1OVVCdjNxTHNTbFB4MU11WVJLcTdiWFNZbm1iU3JBNlZ3WWRyZHJOTXAtNlQ5S09IVlNyMkNrTDd1eFE?oc=5",
-            "published": "Mon, 28 Dec 2026 05:32:16 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QUW00dFhYWS1kTnFUekd1OVVCdjNxTHNTbFB4MU11WVJLcTdiWFNZbm1iU3JBNlZ3WWRyZHJOTXAtNlQ5S09IVlNyMkNrTDd1eFE?oc=5\" target=\"_blank\">豊中市と吹田市、自動運転EVバスの実証を実施へ 千里中央駅と北千里駅を結ぶ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
-            "site_name": "LIGARE（リガーレ）"
-        },
-        {
-            "id": 416284,
-            "title": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyUTQ0Z2FyMDU4T0QyTmk5MU1PVzg3NTdGWDhkTzNjR29xWllndGZPVE5BTjFsdkp1bUJpU05YUEYxUUZuZzI1cWJJSlVBeVFIZDFPV1BtYmJUMksycnRR?oc=5",
-            "published": "Sun, 27 Dec 2026 21:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyUTQ0Z2FyMDU4T0QyTmk5MU1PVzg3NTdGWDhkTzNjR29xWllndGZPVE5BTjFsdkp1bUJpU05YUEYxUUZuZzI1cWJJSlVBeVFIZDFPV1BtYmJUMksycnRR?oc=5\" target=\"_blank\">BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 763620,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分（レスポンス） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeDk0NHRweTJ4ZWRHWkZMVDk2OFdCU3FfQ21jQjZmckwzSjhlaHRMTFJCNko3bGxVSXJRdTh5MXRQb3JueDJxZW16MlczX0pjRTBwam1qV0FfcGQ3YnpnV2tmcGpFWG14Nno1NXpqMHdhS1pKTVFhUjhEOHpSMkRtVHZNMXU0OVIwXzRTYmJR?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQeDk0NHRweTJ4ZWRHWkZMVDk2OFdCU3FfQ21jQjZmckwzSjhlaHRMTFJCNko3bGxVSXJRdTh5MXRQb3JueDJxZW16MlczX0pjRTBwam1qV0FfcGQ3YnpnV2tmcGpFWG14Nno1NXpqMHdhS1pKTVFhUjhEOHpSMkRtVHZNMXU0OVIwXzRTYmJR?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分（レスポンス）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 989601,
-            "title": "東洋のデトロイトで日中シェア競争激化 輸入EV、タイも規制に転換 (朝日新聞) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLS1DNjBKOWM3NVVKWklKSE5hTWNGNnBkTkdNSFBxZ2R1SXkwaWJzZGlQYnNEQW1WVVJ2b3dhMnV3VEF5a2ozS0pXYU9rdHZxNzZUN1FXcWZaejIzNDZDUmg4N0pJZ19XMkRnbW1vUW1FRV9GUkpLSGVmcWNuU0FkNDlMUXpZbEwyN2R0RWhn?oc=5",
-            "published": "Mon, 28 Dec 2026 02:36:05 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQLS1DNjBKOWM3NVVKWklKSE5hTWNGNnBkTkdNSFBxZ2R1SXkwaWJzZGlQYnNEQW1WVVJ2b3dhMnV3VEF5a2ozS0pXYU9rdHZxNzZUN1FXcWZaejIzNDZDUmg4N0pJZ19XMkRnbW1vUW1FRV9GUkpLSGVmcWNuU0FkNDlMUXpZbEwyN2R0RWhn?oc=5\" target=\"_blank\">東洋のデトロイトで日中シェア競争激化 輸入EV、タイも規制に転換 (朝日新聞)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 773562,
-            "title": "テラチャージ、EVユーザー向けサイト公開…「充電スポットマップ」で充電器を検索 (レスポンス) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUtSMlhjY2k1bGNfSUdjR1hWWS00ZDdFa2t5TEpDQWprdUFmNWJkVlZucktYRVBaX0x0TlZydkg0c1Nna1FUZFJHY0ZmWmdxUzI3THNFMGNUVVVnXzl4dkZFeHFOSllXdE9GSzhXbzJoVFM5TkZXRXVqMDdDS1BGUFhjTHFLV0VrV1lZZGpn?oc=5",
-            "published": "Mon, 28 Dec 2026 00:14:52 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUtSMlhjY2k1bGNfSUdjR1hWWS00ZDdFa2t5TEpDQWprdUFmNWJkVlZucktYRVBaX0x0TlZydkg0c1Nna1FUZFJHY0ZmWmdxUzI3THNFMGNUVVVnXzl4dkZFeHFOSllXdE9GSzhXbzJoVFM5TkZXRXVqMDdDS1BGUFhjTHFLV0VrV1lZZGpn?oc=5\" target=\"_blank\">テラチャージ、EVユーザー向けサイト公開…「充電スポットマップ」で充電器を検索 (レスポンス)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 947354,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 1枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2NS1mX3BkMllfdTRoRDdRMTRobUp5V0ZQNGl2ai1kQVBaSktNY0JEOU5rckI4cG5WVUgycDNaSUVPbHpGbktBNzVqczU0bjJncUUwNzV4Z2NBU1BVaHRkOGh0c08zVHZnU2Z1Rw?oc=5",
-            "published": "Mon, 28 Dec 2026 12:27:59 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFB2NS1mX3BkMllfdTRoRDdRMTRobUp5V0ZQNGl2ai1kQVBaSktNY0JEOU5rckI4cG5WVUgycDNaSUVPbHpGbktBNzVqczU0bjJncUUwNzV4Z2NBU1BVaHRkOGh0c08zVHZnU2Z1Rw?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 920030,
-            "title": "レアアースの安定確保を協議 日本とＥＵ、ＥＶ補助と包括で - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycHpiZFBXTi1IQWpoUVExZHk3MkoxRi0yWkV1M2xyUzQ4ZzZFRDhIVFFXcVY5UVN6SHpWek52WF9SMkxCdHE1ODBOVlpfS3lnaVVBb182b25TSDMxM1d6SmtISlYtSXY5NWpxbFYzTQ?oc=5",
-            "published": "Mon, 28 Dec 2026 00:03:18 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE0ycHpiZFBXTi1IQWpoUVExZHk3MkoxRi0yWkV1M2xyUzQ4ZzZFRDhIVFFXcVY5UVN6SHpWek52WF9SMkxCdHE1ODBOVlpfS3lnaVVBb182b25TSDMxM1d6SmtISlYtSXY5NWpxbFYzTQ?oc=5\" target=\"_blank\">レアアースの安定確保を協議 日本とＥＵ、ＥＶ補助と包括で</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-            "site_name": "山陽新聞"
-        },
-        {
-            "id": 734809,
-            "title": "EV補助1100億円、フィジカルAIに1兆2000億円…2027年度政府予算案 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PS0stTFdRQVMzc1JwdDVBUEtpT3pvYXBxRkRFOVBJWFYwalloVVB2Wkk1Rld2Qm0zTEg2alBtR2FqUHRWS1Zhei1WamVITVZDMUhsRXBXU2hMQ205cmpR?oc=5",
-            "published": "Sun, 27 Dec 2026 22:00:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PS0stTFdRQVMzc1JwdDVBUEtpT3pvYXBxRkRFOVBJWFYwalloVVB2Wkk1Rld2Qm0zTEg2alBtR2FqUHRWS1Zhei1WamVITVZDMUhsRXBXU2hMQ205cmpR?oc=5\" target=\"_blank\">EV補助1100億円、フィジカルAIに1兆2000億円…2027年度政府予算案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 598343,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 (レスポンス) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmZqTGxsUDZqWXExYTRVNktPdHFGRHlwcTJpeUM2YzBtNDNWM2dLeTVqMEEtYlJ2S1RDa3ZCQ1doUzJZekxuN3E2YW9CemFaWW83SW9weUt0M01ZN25aYWZhVER6c1M3d1hfNzBpWG1FTnpuWV9mNlE1N2J6bGxocDBhbzZXOEMxQ05qQ0d3?oc=5",
-            "published": "Mon, 28 Dec 2026 02:30:20 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNdmZqTGxsUDZqWXExYTRVNktPdHFGRHlwcTJpeUM2YzBtNDNWM2dLeTVqMEEtYlJ2S1RDa3ZCQ1doUzJZekxuN3E2YW9CemFaWW83SW9weUt0M01ZN25aYWZhVER6c1M3d1hfNzBpWG1FTnpuWV9mNlE1N2J6bGxocDBhbzZXOEMxQ05qQ0d3?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 (レスポンス)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 240908,
-            "title": "半導体、EV、電力設備、政府補助金 国際的な企業活動を取り巻く貿易・技術管理制度の変化 - 千葉テレビ放送株式会社",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE52cUQ4VU9CNnI1b0g5Nm42eHZ6OFQ5TnB1S0FJZmd4SVR4bU9DWXA5VjlHMWs3RlRLajZRVmxsZFE0MDl4SmRrRHhESC1QNHRicjlxdUdSREF1QVBKRE1v?oc=5",
-            "published": "Mon, 28 Dec 2026 10:12:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE52cUQ4VU9CNnI1b0g5Nm42eHZ6OFQ5TnB1S0FJZmd4SVR4bU9DWXA5VjlHMWs3RlRLajZRVmxsZFE0MDl4SmRrRHhESC1QNHRicjlxdUdSREF1QVBKRE1v?oc=5\" target=\"_blank\">半導体、EV、電力設備、政府補助金 国際的な企業活動を取り巻く貿易・技術管理制度の変化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">千葉テレビ放送株式会社</font>",
-            "site_name": "千葉テレビ放送株式会社"
-        },
-        {
-            "id": 372431,
-            "title": "EVの熱を測る･制御･逃がす フェローテックが一括提案 - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vS2pKZnFELVlUakVWTWFQelRPdUlXR3NIWF9CSXhkemdWMUZOOVB4TEVYUlBWVlMtRWFHU2ZiS0t5ZEFGNFZxbWtzRVhoQnJOcmFjWXRzYkxmcmk3TVdsR2dRNWlMZHNxYjNHMm10d3RBY1c1MmVDWks4LU40b0k?oc=5",
-            "published": "Sun, 27 Dec 2026 20:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5vS2pKZnFELVlUakVWTWFQelRPdUlXR3NIWF9CSXhkemdWMUZOOVB4TEVYUlBWVlMtRWFHU2ZiS0t5ZEFGNFZxbWtzRVhoQnJOcmFjWXRzYkxmcmk3TVdsR2dRNWlMZHNxYjNHMm10d3RBY1c1MmVDWks4LU40b0k?oc=5\" target=\"_blank\">EVの熱を測る･制御･逃がす フェローテックが一括提案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-            "site_name": "日本経済新聞"
-        },
-        {
-            "id": 494477,
-            "title": "中国EV大手BYD幹部、米国の排除法案に猛反発・市場開放と正当な競争を要求へ - Infoseek",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JWUVybldraU1rckM2aXNBX0w0UkxFNGxJcWZVaG5mMjRlTTFRQ3JOUGh3WE4xdHFQRy1QOW4xQVl5c3FRQlRXd0E4WjE1SjVoeUtNYWd2TkJmeU5WT0V2SHU2ZDRBNGZk0gFuQVVfeXFMTi1FUEZzUVFDTVQ5VnFlRDdwcG1weUlBZ3ZrbUdVTG9XUGw0UzFqdGVQY0NSZ2hqRDVXTEtFVngzYlNsTzVxMU5TVFBvazA1N241TVRxX015WE5WTE5QUklTbjVXSGd1UzVHcG5iM1E?oc=5",
-            "published": "Mon, 28 Dec 2026 11:30:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JWUVybldraU1rckM2aXNBX0w0UkxFNGxJcWZVaG5mMjRlTTFRQ3JOUGh3WE4xdHFQRy1QOW4xQVl5c3FRQlRXd0E4WjE1SjVoeUtNYWd2TkJmeU5WT0V2SHU2ZDRBNGZk0gFuQVVfeXFMTi1FUEZzUVFDTVQ5VnFlRDdwcG1weUlBZ3ZrbUdVTG9XUGw0UzFqdGVQY0NSZ2hqRDVXTEtFVngzYlNsTzVxMU5TVFBvazA1N241TVRxX015WE5WTE5QUklTbjVXSGd1UzVHcG5iM1E?oc=5\" target=\"_blank\">中国EV大手BYD幹部、米国の排除法案に猛反発・市場開放と正当な競争を要求へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-            "site_name": "Infoseek"
-        },
-        {
-            "id": 109669,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 2枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjR2trZl9DbTdyeU9uNkl6UUFWVW0yQlhvMmRaMzFqT2swaEdlZ2FqRHRodDdBZEUzcHlCZ2ZldEVLRDYtYmFBaUNwcXdVQzR6d3hHOHFJM093SjZSMXdlQmNiZVhTOGh6dnAtY2U0eFUtdw?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBjR2trZl9DbTdyeU9uNkl6UUFWVW0yQlhvMmRaMzFqT2swaEdlZ2FqRHRodDdBZEUzcHlCZ2ZldEVLRDYtYmFBaUNwcXdVQzR6d3hHOHFJM093SjZSMXdlQmNiZVhTOGh6dnAtY2U0eFUtdw?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 2枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 571492,
-            "title": "【月販目標の約4カ月分を先行受注】スズキ「eスカイ」はなぜ好発進？ 212万円から買える軽EVの価格と走り - carview!",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVG00MkFiT0tzM0taWUo4V1hyN3dRdWJtckhHT1RxLW8xUF9YNDhVck53Mk1tdG1MaW9CaXRGd1ozd3JkTlVaVU9SM0VWUzlRaDR0MFRMUXdUamxrVy1nXzdQVk52dHA3VkU4V1FjclBnaU1IbXN5RC1iVXkwT2JlUWk2YkFRNEFLZmQzdg?oc=5",
-            "published": "Sun, 27 Dec 2026 23:30:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPVG00MkFiT0tzM0taWUo4V1hyN3dRdWJtckhHT1RxLW8xUF9YNDhVck53Mk1tdG1MaW9CaXRGd1ozd3JkTlVaVU9SM0VWUzlRaDR0MFRMUXdUamxrVy1nXzdQVk52dHA3VkU4V1FjclBnaU1IbXN5RC1iVXkwT2JlUWk2YkFRNEFLZmQzdg?oc=5\" target=\"_blank\">【月販目標の約4カ月分を先行受注】スズキ「eスカイ」はなぜ好発進？ 212万円から買える軽EVの価格と走り</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-            "site_name": "carview!"
-        },
-        {
-            "id": 311023,
-            "title": "NEXCO東日本・西日本の公募に採択。高速道路SA・PAで国内初のNACS（テスラ規格）対応、最大400kWのEV超急速充電器「FLASH MARK.7」をパーキングエリア18箇所に計36基設置へ：山陽新聞デジタル｜さんデジ - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kYUgzUm11Y1dVRUdLeTFBSDNXSEExLVFsVkItMWdWVWQyaC12QlMzZjlHSHhYYldfNjBkNERtMTl4NVJRTW94Ung1QTUzbWVGbVdkV1pxQW1IeC1rSWh5djFodTVaWkE?oc=5",
-            "published": "Mon, 28 Dec 2026 18:04:47 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kYUgzUm11Y1dVRUdLeTFBSDNXSEExLVFsVkItMWdWVWQyaC12QlMzZjlHSHhYYldfNjBkNERtMTl4NVJRTW94Ung1QTUzbWVGbVdkV1pxQW1IeC1rSWh5djFodTVaWkE?oc=5\" target=\"_blank\">NEXCO東日本・西日本の公募に採択。高速道路SA・PAで国内初のNACS（テスラ規格）対応、最大400kWのEV超急速充電器「FLASH MARK.7」をパーキングエリア18箇所に計36基設置へ：山陽新聞デジタル｜さんデジ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-            "site_name": "山陽新聞"
-        },
-        {
-            "id": 487642,
-            "title": "いすゞ『エルガEV』18台、GREEN×EXPO 2027のシャトルバスに…2027年春に横浜で開催へ - carview!",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkMtVENtZ0dRRmYzbjVyYkhLUC14QWg2QUpIdnBsNGtPdUw0S3AwdTZWVnRkSm44RVNQWEN0YVlUcUhwUHpSU2h5WGx2WVNnd19TeEREcElPWW9pZ1hSUU12WF9qQW1CVk1pSFpUMGJ6WWlHdzlwOGNreTcxSVN5UXZOTGxlZXd0bFpZZzBrV01ubnZFOHJ3?oc=5",
-            "published": "Mon, 28 Dec 2026 00:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkMtVENtZ0dRRmYzbjVyYkhLUC14QWg2QUpIdnBsNGtPdUw0S3AwdTZWVnRkSm44RVNQWEN0YVlUcUhwUHpSU2h5WGx2WVNnd19TeEREcElPWW9pZ1hSUU12WF9qQW1CVk1pSFpUMGJ6WWlHdzlwOGNreTcxSVN5UXZOTGxlZXd0bFpZZzBrV01ubnZFOHJ3?oc=5\" target=\"_blank\">いすゞ『エルガEV』18台、GREEN×EXPO 2027のシャトルバスに…2027年春に横浜で開催へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-            "site_name": "carview!"
-        },
-        {
-            "id": 899944,
-            "title": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 (レスポンス) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRi1FWDR4cldNMkR2ZGQ1QmM0Zm9zME9pWlZpZW9GT1VHUWlmNUdBbU11ZmlnNVNYTjN3RUpYQnAzQ0R0WXZPMktDbUZnSmlOR3c4REMxVlhJT0hmTlBPT2lhVVBlQ0F4UlZ0WWJhcGRaYlVTN0RnQVBHeXoxcmVfdWZFdV85NnhKWmtpOEpn?oc=5",
-            "published": "Sun, 27 Dec 2026 22:23:49 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPRi1FWDR4cldNMkR2ZGQ1QmM0Zm9zME9pWlZpZW9GT1VHUWlmNUdBbU11ZmlnNVNYTjN3RUpYQnAzQ0R0WXZPMktDbUZnSmlOR3c4REMxVlhJT0hmTlBPT2lhVVBlQ0F4UlZ0WWJhcGRaYlVTN0RnQVBHeXoxcmVfdWZFdV85NnhKWmtpOEpn?oc=5\" target=\"_blank\">BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 (レスポンス)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 431419,
-            "title": "テラチャージ、EVユーザー向けサイト公開…「充電スポットマップ」で充電器を検索（レスポンス） | 自動車情報・ニュース - carview!",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTENhZ0FRczIzX1g3RmNKb1FsWEVGalMwcUdVRTN2Y0xDZW56T2lCVzM0NVE1emRLemJ0MkpFendZLUFzQW9SY2dILTMxRmdHU1B5aFVicmdaNDNyUHFNT2c5SWViSnJKTktBOHBkRTBVVHRCR3Jqb3hUNVhLSi04MG9QcDc3bTR5bXlSU0NPaUliUkM1Y1Nz?oc=5",
-            "published": "Sun, 27 Dec 2026 23:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOTENhZ0FRczIzX1g3RmNKb1FsWEVGalMwcUdVRTN2Y0xDZW56T2lCVzM0NVE1emRLemJ0MkpFendZLUFzQW9SY2dILTMxRmdHU1B5aFVicmdaNDNyUHFNT2c5SWViSnJKTktBOHBkRTBVVHRCR3Jqb3hUNVhLSi04MG9QcDc3bTR5bXlSU0NPaUliUkM1Y1Nz?oc=5\" target=\"_blank\">テラチャージ、EVユーザー向けサイト公開…「充電スポットマップ」で充電器を検索（レスポンス） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-            "site_name": "carview!"
-        },
-        {
-            "id": 85532,
-            "title": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 2枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbjJzS0JVNjdLaFh3RGxuQ1VDbGxrVTJZQXVmNjBSV3VvSmZSNUhVRFByemZNVUdtUlh5eERLZW9JdU55SDJrV3B6ZWlrSFIzTmlpeGh0dTV1TXN5b2ZUcHBvQVg0b2VuRmF6VXU1T1Z3OE9SYXNGNWxrS2tpSHJ0NFR5Qk5lMDJyc3hBMGFyZw?oc=5",
-            "published": "Sun, 27 Dec 2026 21:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNbjJzS0JVNjdLaFh3RGxuQ1VDbGxrVTJZQXVmNjBSV3VvSmZSNUhVRFByemZNVUdtUlh5eERLZW9JdU55SDJrV3B6ZWlrSFIzTmlpeGh0dTV1TXN5b2ZUcHBvQVg0b2VuRmF6VXU1T1Z3OE9SYXNGNWxrS2tpSHJ0NFR5Qk5lMDJyc3hBMGFyZw?oc=5\" target=\"_blank\">BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 2枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 972344,
-            "title": "スズキ初の軽EV 新型「e SKY」を11月16日に発売！ 価格は、212万円〜 - モーターファン",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3RHRsQlFjYl96VDVndnZuN0F3MnFqQUI5LVAtcEpVQ3d0cGJadm5sTVJXZ3c5MFQ0QnNPcFBVMVdZejBPZFJjOEEyZ0g0S3QzVG5zeWtVcVRDMzk2bF9LR0JxOGdXV2M?oc=5",
-            "published": "Mon, 28 Dec 2026 00:39:31 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3RHRsQlFjYl96VDVndnZuN0F3MnFqQUI5LVAtcEpVQ3d0cGJadm5sTVJXZ3c5MFQ0QnNPcFBVMVdZejBPZFJjOEEyZ0g0S3QzVG5zeWtVcVRDMzk2bF9LR0JxOGdXV2M?oc=5\" target=\"_blank\">スズキ初の軽EV 新型「e SKY」を11月16日に発売！ 価格は、212万円〜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
-            "site_name": "モーターファン"
-        },
-        {
-            "id": 905141,
-            "title": "スズキ初の軽EV 新型「e SKY」を11月16日に発売！ 価格は、212万円〜 - モーターファン",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vUV9YSVVsc2d2c1UyZS02akktNEFkTERZMWdiTDRtZ1pucTA4cUNGMjJNeWpyWU4xdFUyUU1KWDdVQ0ltZkpTNDI1TjRpSWVTUU1Pa0JOUzh4UQ?oc=5",
-            "published": "Mon, 28 Dec 2026 00:19:17 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vUV9YSVVsc2d2c1UyZS02akktNEFkTERZMWdiTDRtZ1pucTA4cUNGMjJNeWpyWU4xdFUyUU1KWDdVQ0ltZkpTNDI1TjRpSWVTUU1Pa0JOUzh4UQ?oc=5\" target=\"_blank\">スズキ初の軽EV 新型「e SKY」を11月16日に発売！ 価格は、212万円〜</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
-            "site_name": "モーターファン"
-        },
-        {
-            "id": 12583,
-            "title": "EV補助1100億円、フィジカルAIに1兆2000億円…2027年度政府予算案 1枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3BESm5pd0JJRTNucGt3bDBvc1psOXFzVmcxVUk1S0xlSy1DRE5tbk95WUVILWdBWjBsRWpwR0JLbXB3RDYxNlpNZnF0M21UaHpadXJhejA2SnI3djJzWlFaN19kU1RZUEt2X3h3VV8tajVQb19oU1VmaHBmWkJrMHdHSlNzbVl1MnhkSloyMEQ?oc=5",
-            "published": "Sun, 27 Dec 2026 22:00:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3BESm5pd0JJRTNucGt3bDBvc1psOXFzVmcxVUk1S0xlSy1DRE5tbk95WUVILWdBWjBsRWpwR0JLbXB3RDYxNlpNZnF0M21UaHpadXJhejA2SnI3djJzWlFaN19kU1RZUEt2X3h3VV8tajVQb19oU1VmaHBmWkJrMHdHSlNzbVl1MnhkSloyMEQ?oc=5\" target=\"_blank\">EV補助1100億円、フィジカルAIに1兆2000億円…2027年度政府予算案 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 636288,
-            "title": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 1枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3FyZF85T1p0VWdyYXF5WVhBUVBuSkwyb184ZTBxMzl4QnczMXFLc2RzdndxSzNNc3J3c0tyTnIxMzZaQ1pkM1Viay0ydFVRb1dTVW85OHk0c05HNng4SHV3SHJYS1EtdXMxdlBwMDg0RHZWYUt4aWk5TGpnU252ODF6Z1JDcTRMWHpZblFnVQ?oc=5",
-            "published": "Sun, 27 Dec 2026 21:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3FyZF85T1p0VWdyYXF5WVhBUVBuSkwyb184ZTBxMzl4QnczMXFLc2RzdndxSzNNc3J3c0tyTnIxMzZaQ1pkM1Viay0ydFVRb1dTVW85OHk0c05HNng4SHV3SHJYS1EtdXMxdlBwMDg0RHZWYUt4aWk5TGpnU252ODF6Z1JDcTRMWHpZblFnVQ?oc=5\" target=\"_blank\">BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 88429,
-            "title": "軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた - VAGUE(ヴァーグ)",
-            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HVlBHckVNb3NYWUNOMjVyWlhEajVuTVAzLWhtQzUtakJKOWlRZjE5MDBjZ2xSRzBPOTd6ZW9NUGdsTzlLUmc?oc=5",
-            "published": "Mon, 28 Dec 2026 03:11:32 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9HVlBHckVNb3NYWUNOMjVyWlhEajVuTVAzLWhtQzUtakJKOWlRZjE5MDBjZ2xSRzBPOTd6ZW9NUGdsTzlLUmc?oc=5\" target=\"_blank\">軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VAGUE(ヴァーグ)</font>",
-            "site_name": "VAGUE(ヴァーグ)"
-        },
-        {
-            "id": 70258,
-            "title": "セブン-イレブン、テスラのEV用急速充電設備を佐賀・山口・富山の3店舗に設置 - 千葉テレビ放送株式会社",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HS2FyaGxtdWFLN3hzZXRZc2stbE1uaDJfY2szNXYwckM0YURZVGpKVGRseWE3bkpSdFJzb3I3Wkk0a3pobE1LN0NjUVlUR3JXZW1GdnduNzM0QUVVNjhz?oc=5",
-            "published": "Mon, 28 Dec 2026 06:05:18 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HS2FyaGxtdWFLN3hzZXRZc2stbE1uaDJfY2szNXYwckM0YURZVGpKVGRseWE3bkpSdFJzb3I3Wkk0a3pobE1LN0NjUVlUR3JXZW1GdnduNzM0QUVVNjhz?oc=5\" target=\"_blank\">セブン-イレブン、テスラのEV用急速充電設備を佐賀・山口・富山の3店舗に設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">千葉テレビ放送株式会社</font>",
-            "site_name": "千葉テレビ放送株式会社"
-        },
-        {
-            "id": 953225,
-            "title": "中国のNIOとCATL、大型円筒形電池の開発・量産で協力強化 - 電波新聞デジタル",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ycEJIQ0VfQ0diSXRtMFd3X1N4YTZydE1pQ3dvNnJnc3NOeXVLNFdON29XaFlpczlHWEZZVXdpSTd0Z0cxckdmaG9IdjNfdXI2OHc?oc=5",
-            "published": "Mon, 28 Dec 2026 07:35:18 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0ycEJIQ0VfQ0diSXRtMFd3X1N4YTZydE1pQ3dvNnJnc3NOeXVLNFdON29XaFlpczlHWEZZVXdpSTd0Z0cxckdmaG9IdjNfdXI2OHc?oc=5\" target=\"_blank\">中国のNIOとCATL、大型円筒形電池の開発・量産で協力強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">電波新聞デジタル</font>",
-            "site_name": "電波新聞デジタル"
-        },
-        {
-            "id": 269797,
-            "title": "ラグジュアリーミニバンもEVの時代「メルセデス・ベンツ VLE」が生産開始「航続距離700km超」【動画】 - モーターファン",
-            "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNc0JPeHRCSFpyWHI0MlpfVTZtQkRPbXJYb2x3U0R4WXFjVW4wVW44NjdsMUtZTE1ZTVVKLTNxVmRrQnJvM3YwNnBHcjBSYzBvX1JfVVlXVVVCSXJOMXVRWGpjR2NQRGNrNkFzbnZmbUpsNDRVaTgzLTBranJxR1czTVZWNjB4VGJTTTUxQTBiWFBSNXZsYWROSlZfaUxHbXdnNmh1d2Z0YnJYU3RHSEJmZ1VzSkZhaC1tQVpEN2JmQ1U4VjhpemN5QWJZQUF0d1RyU3VqRllaMkxXbEU5YnpFUG1aNXYzLVo0OEY1VlRFa291ZFFqRElrd0RPT2NJbDR2X3VnWjhzdEF6Wk5jdzFlQmxzejFLYlBGMUNFczk5OHI0TkRQYnZtNkI3eldsRV9HdGQtT1Q3LURBRlVWN25Mcy1LUzFJYkVBVHJZdUZTSjFLT3dDOVk4?oc=5",
-            "published": "Mon, 28 Dec 2026 01:06:23 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wJBVV95cUxNc0JPeHRCSFpyWHI0MlpfVTZtQkRPbXJYb2x3U0R4WXFjVW4wVW44NjdsMUtZTE1ZTVVKLTNxVmRrQnJvM3YwNnBHcjBSYzBvX1JfVVlXVVVCSXJOMXVRWGpjR2NQRGNrNkFzbnZmbUpsNDRVaTgzLTBranJxR1czTVZWNjB4VGJTTTUxQTBiWFBSNXZsYWROSlZfaUxHbXdnNmh1d2Z0YnJYU3RHSEJmZ1VzSkZhaC1tQVpEN2JmQ1U4VjhpemN5QWJZQUF0d1RyU3VqRllaMkxXbEU5YnpFUG1aNXYzLVo0OEY1VlRFa291ZFFqRElrd0RPT2NJbDR2X3VnWjhzdEF6Wk5jdzFlQmxzejFLYlBGMUNFczk5OHI0TkRQYnZtNkI3eldsRV9HdGQtT1Q3LURBRlVWN25Mcy1LUzFJYkVBVHJZdUZTSjFLT3dDOVk4?oc=5\" target=\"_blank\">ラグジュアリーミニバンもEVの時代「メルセデス・ベンツ VLE」が生産開始「航続距離700km超」【動画】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
-            "site_name": "モーターファン"
-        },
-        {
-            "id": 785831,
-            "title": "BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応（レスポンス） | 自動車情報・ニュース - carview!",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNEVjeTZkT3g1ZWNIdTJMNEQ0ZVo0bkxoMC13US16SWVJQnZTQ245LUh0dkxrTTdMai1PTTNqNTNjNmhOSDFTWTV2Y2hRQXN4TVlhTlJMdlZERXMzaTJ6YUt2VU4tS1cwRURBVG0xa1RULWxnVlJIcDBzWDFnSjV3WTFXTEo2TzFQdDNGaUJ6NDJyNTFfWDJJ?oc=5",
-            "published": "Sun, 27 Dec 2026 21:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPNEVjeTZkT3g1ZWNIdTJMNEQ0ZVo0bkxoMC13US16SWVJQnZTQ245LUh0dkxrTTdMai1PTTNqNTNjNmhOSDFTWTV2Y2hRQXN4TVlhTlJMdlZERXMzaTJ6YUt2VU4tS1cwRURBVG0xa1RULWxnVlJIcDBzWDFnSjV3WTFXTEo2TzFQdDNGaUJ6NDJyNTFfWDJJ?oc=5\" target=\"_blank\">BYD AUTO 熊本、EV急速充電器「FLASH」設置へ…CHAdeMO・NACS両規格に対応（レスポンス） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-            "site_name": "carview!"
-        },
-        {
-            "id": 144321,
-            "title": "セブン-イレブン、テスラのEV用急速充電設備を佐賀・山口・富山の3店舗に設置 - au Webポータル",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZWFJQaThVNnJ1SWZSQmUxeWdJNy1UZTRuUTlxWWdycTFmNnhlOFBpNFBPZF9VYnVmanNCenU0MjBEZTNZQzJrMmdWQS1QYTN4NGotb29aczZnZ2MzcjlpbkxUc3NPSEFLRFBETWZB?oc=5",
-            "published": "Mon, 28 Dec 2026 06:05:17 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBZWFJQaThVNnJ1SWZSQmUxeWdJNy1UZTRuUTlxWWdycTFmNnhlOFBpNFBPZF9VYnVmanNCenU0MjBEZTNZQzJrMmdWQS1QYTN4NGotb29aczZnZ2MzcjlpbkxUc3NPSEFLRFBETWZB?oc=5\" target=\"_blank\">セブン-イレブン、テスラのEV用急速充電設備を佐賀・山口・富山の3店舗に設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
-            "site_name": "au Webポータル"
-        },
-        {
-            "id": 66496,
-            "title": "最高益の会社がPER6.8倍は「普通あり得ない」…資産2億円の個人投資家が語る、自動車関連株に買いが戻る条件と中国EVの脅威 (みんかぶマガジン) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNDlKNnJZeXRpdXd1RXoyd3RNMWRKejByNnFQQXU3bDRpUXhKeVFCTnhKQTV5a1JkbXVhYzZNYzFqM1JlYmRWdjRBWS10RTVtUXI0SHY5ZE1KOURFdFU1aV92clJWcHlJeDJZd1VtTHA5NE5nRmZTS1AxN1h1akRYVVJWdlBCNjNnZWdCYUR3?oc=5",
-            "published": "Mon, 28 Dec 2026 09:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPNDlKNnJZeXRpdXd1RXoyd3RNMWRKejByNnFQQXU3bDRpUXhKeVFCTnhKQTV5a1JkbXVhYzZNYzFqM1JlYmRWdjRBWS10RTVtUXI0SHY5ZE1KOURFdFU1aV92clJWcHlJeDJZd1VtTHA5NE5nRmZTS1AxN1h1akRYVVJWdlBCNjNnZWdCYUR3?oc=5\" target=\"_blank\">最高益の会社がPER6.8倍は「普通あり得ない」…資産2億円の個人投資家が語る、自動車関連株に買いが戻る条件と中国EVの脅威 (みんかぶマガジン)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 101852,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 - au Webポータル",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KeTBrS3o0bF9GVFZ4SkFJbnM3eU9CT2h0Z2tvNURhUjdScmFTd2RHbWdNTElUZFV2bmlXU0U4aHJ6ODlQei1pRFZ4N256ckkwazFjdC12b0FKeEdvZFdQTi1FdzVtV3pVTzIyQTdn?oc=5",
-            "published": "Mon, 28 Dec 2026 01:18:30 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5KeTBrS3o0bF9GVFZ4SkFJbnM3eU9CT2h0Z2tvNURhUjdScmFTd2RHbWdNTElUZFV2bmlXU0U4aHJ6ODlQei1pRFZ4N256ckkwazFjdC12b0FKeEdvZFdQTi1FdzVtV3pVTzIyQTdn?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
-            "site_name": "au Webポータル"
-        },
-        {
-            "id": 655184,
-            "title": "三菱自動車もホンダも中国を捨てて本当によかった…\"勝ちすぎたドイツ車メーカー\"が辿った悲劇的な結末【中国EVの闇3選】 - PRESIDENT Online（プレジデントオンライン）",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5manBneGQtSm4yQTVKbm52ZTE1dlVoUWZqeTU4SXVrVlhmX3JJMVVBQzZNODNERkZhNU0tWUpyWS1iTVVFZ0NZSzJIb0tQWTdPNzVsdlFSbm8?oc=5",
-            "published": "Sun, 27 Dec 2026 21:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE5manBneGQtSm4yQTVKbm52ZTE1dlVoUWZqeTU4SXVrVlhmX3JJMVVBQzZNODNERkZhNU0tWUpyWS1iTVVFZ0NZSzJIb0tQWTdPNzVsdlFSbm8?oc=5\" target=\"_blank\">三菱自動車もホンダも中国を捨てて本当によかった…\"勝ちすぎたドイツ車メーカー\"が辿った悲劇的な結末【中国EVの闇3選】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PRESIDENT Online（プレジデントオンライン）</font>",
-            "site_name": "PRESIDENT Online（プレジデントオンライン）"
-        },
-        {
-            "id": 682728,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 7枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVRFdVFZby1GX196S2d1ak5EUm9seXpyV3ljRmpLa1M2VGl4QmlzYzJGVUcyeTllUGUwSTd1WTViOElOSUwtcmFtTlA2YTUzZlJ5X1huUmQ3NFNrQ2pXNmJqaXhNcE82aFNNNFkydG9BNi1hVTkyNU43cXJsOHhHblpNUTVfSXJ5bEtmOXBYTQ?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPQVRFdVFZby1GX196S2d1ak5EUm9seXpyV3ljRmpLa1M2VGl4QmlzYzJGVUcyeTllUGUwSTd1WTViOElOSUwtcmFtTlA2YTUzZlJ5X1huUmQ3NFNrQ2pXNmJqaXhNcE82aFNNNFkydG9BNi1hVTkyNU43cXJsOHhHblpNUTVfSXJ5bEtmOXBYTQ?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 7枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 431060,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 10枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWxWS19DdjRYSU94bFdfRmdqRzZPNnJHalhZdl82bXdqRWotNzhlOUViUWd4UDNZUDdJR0JpcnhTLVFQR2VrY0VxLWRUU1NJWlFFalpRb191VHdtbUZVd0JvN1BCMDhMQTBTWElvTl9uT1E1OVltbjlKZkNIV1FqVkVQdnd2a0ZnX0NHS3JJMA?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWxWS19DdjRYSU94bFdfRmdqRzZPNnJHalhZdl82bXdqRWotNzhlOUViUWd4UDNZUDdJR0JpcnhTLVFQR2VrY0VxLWRUU1NJWlFFalpRb191VHdtbUZVd0JvN1BCMDhMQTBTWElvTl9uT1E1OVltbjlKZkNIV1FqVkVQdnd2a0ZnX0NHS3JJMA?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 10枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 958598,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 3枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjlFSFhxVVpCMmpmcUdFV0VoZ2tKUjQyUVlTLTlMYkNNOFNRV3BVb3RobTZQejFMV2JhUUpXYlNCS1h1Z1JPRnZmQzQ3bTU3Mktad0t4aUo3ODZZLXM1X3lIM0J1akVwVXhRREs1cjUtOHNkUHlOUXRVUWU1RU5SRWxTOVBOclZ5aXpLbXhScw?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNYjlFSFhxVVpCMmpmcUdFV0VoZ2tKUjQyUVlTLTlMYkNNOFNRV3BVb3RobTZQejFMV2JhUUpXYlNCS1h1Z1JPRnZmQzQ3bTU3Mktad0t4aUo3ODZZLXM1X3lIM0J1akVwVXhRREs1cjUtOHNkUHlOUXRVUWU1RU5SRWxTOVBOclZ5aXpLbXhScw?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 3枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 83744,
-            "title": "ＥＶバギー運動場疾走　坂出工高「自動車部」　坂出中でものづくりＰＲ｜四国新聞WEB朝刊 - 四国新聞",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZDdBNnBPQXJac3YxVXdhMmxpd1k5UUgyQ1AyRzdFY25XMW94d2lWOTNPQzRwQkpmNzAzVElESlZwRWQ4T1FoWUtSYmlkMU9pTFk4RVVEb0N5UE5XQ2VUOEQtdDhNX2Y5SmRyeVA3WUxsQ0JEdHg00gF8QVVfeXFMTXlfRXJtNGRwY0tkUG5TSmw1UEJGQzc2ZGNuNFFJTnN3RU1VdEhFTC05bExRVnpTUkNjRG80Ty1jcXdKcWVicWhhc0VNRzNZQncxVVZTeXJWM0lKQWhyWGlLcEUyRHh2bThUbjRSMTFiNnBhZkRZVVF4LVI3Mg?oc=5",
-            "published": "Sun, 27 Dec 2026 22:57:45 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZDdBNnBPQXJac3YxVXdhMmxpd1k5UUgyQ1AyRzdFY25XMW94d2lWOTNPQzRwQkpmNzAzVElESlZwRWQ4T1FoWUtSYmlkMU9pTFk4RVVEb0N5UE5XQ2VUOEQtdDhNX2Y5SmRyeVA3WUxsQ0JEdHg00gF8QVVfeXFMTXlfRXJtNGRwY0tkUG5TSmw1UEJGQzc2ZGNuNFFJTnN3RU1VdEhFTC05bExRVnpTUkNjRG80Ty1jcXdKcWVicWhhc0VNRzNZQncxVVZTeXJWM0lKQWhyWGlLcEUyRHh2bThUbjRSMTFiNnBhZkRZVVF4LVI3Mg?oc=5\" target=\"_blank\">ＥＶバギー運動場疾走　坂出工高「自動車部」　坂出中でものづくりＰＲ｜四国新聞WEB朝刊</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">四国新聞</font>",
-            "site_name": "四国新聞"
-        },
-        {
-            "id": 101285,
-            "title": "画像 | 人気ミドルサイズSUVに初のピュアEV追加､メルセデス･ベンツ新型｢GLCエレクトリック｣に見るマルチパスウェイ戦略 - 東洋経済オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vdXhNZW1kcjA5SF9WMnhfd0lrTXMxYlluUUtERENRdTk2Rnl6N3B5cEszbHJNQmtiYW5EM1ZaRXBBdG5MdVNRVDFFcWxOTXk0bVFxVjBiOTlXSFBoX1E?oc=5",
-            "published": "Mon, 28 Dec 2026 04:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vdXhNZW1kcjA5SF9WMnhfd0lrTXMxYlluUUtERENRdTk2Rnl6N3B5cEszbHJNQmtiYW5EM1ZaRXBBdG5MdVNRVDFFcWxOTXk0bVFxVjBiOTlXSFBoX1E?oc=5\" target=\"_blank\">画像 | 人気ミドルサイズSUVに初のピュアEV追加､メルセデス･ベンツ新型｢GLCエレクトリック｣に見るマルチパスウェイ戦略</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-            "site_name": "東洋経済オンライン"
-        },
-        {
-            "id": 207752,
-            "title": "BYD、中国の車300万台余りに都市部自動運転SW無料開放 - 조선일보",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVhxSmYzR3lXRWhBb3B5U3dYaG9NMy0yVHRZOVhvUUVwaUk2allEd1lmd2pqMGpBd08yRlBnMTlEUUZKbmI3bzVvZVYtOFRXRGNyMUJ3Y3haMjJNRzAxaThxcFp1cWZmRzNxSGxwcmtOdnp3NjZyY1B3a1p2dk1vVA?oc=5",
-            "published": "Mon, 28 Dec 2026 15:31:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVhxSmYzR3lXRWhBb3B5U3dYaG9NMy0yVHRZOVhvUUVwaUk2allEd1lmd2pqMGpBd08yRlBnMTlEUUZKbmI3bzVvZVYtOFRXRGNyMUJ3Y3haMjJNRzAxaThxcFp1cWZmRzNxSGxwcmtOdnp3NjZyY1B3a1p2dk1vVA?oc=5\" target=\"_blank\">BYD、中国の車300万台余りに都市部自動運転SW無料開放</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">조선일보</font>",
-            "site_name": "조선일보"
-        },
-        {
-            "id": 593618,
-            "title": "新ブランド「EMTA」、販売店調印式を開催…第一弾モデルは東京オートサロン2027で世界初公開 1枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1JTQ0MwOFMwZDhpX1FWN2ZXbHZQdUYzZlljb2V1MjFlcURzTzB5MjdEcmJ6Ym43a0JVRktmdUJZZmZibmx5TzdiUnNZblNNeXBQVTNPYUlaU3l1R3FueXdJYWctVnJsZ0lkV3lmN0NsOWZLMS1iOS1HTnp5SGZKTGo0MmRsTWN6Z19xTUNSUTM?oc=5",
-            "published": "Mon, 28 Dec 2026 04:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOc1JTQ0MwOFMwZDhpX1FWN2ZXbHZQdUYzZlljb2V1MjFlcURzTzB5MjdEcmJ6Ym43a0JVRktmdUJZZmZibmx5TzdiUnNZblNNeXBQVTNPYUlaU3l1R3FueXdJYWctVnJsZ0lkV3lmN0NsOWZLMS1iOS1HTnp5SGZKTGo0MmRsTWN6Z19xTUNSUTM?oc=5\" target=\"_blank\">新ブランド「EMTA」、販売店調印式を開催…第一弾モデルは東京オートサロン2027で世界初公開 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 886782,
-            "title": "バスの運転手不足を解決する切り札になるか!? 大阪の街を走る自動運転EVバス、1月から実証へ - DXマガジン",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tY1NoemlldFdmT3o1WjlPMUQ3TEtibTVQYkgzVnQybG1EZ2dDMnlEWE5acDlzR1pVSllLMG8yVE1VLXk2OFlyck9R?oc=5",
-            "published": "Mon, 28 Dec 2026 08:23:34 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tY1NoemlldFdmT3o1WjlPMUQ3TEtibTVQYkgzVnQybG1EZ2dDMnlEWE5acDlzR1pVSllLMG8yVE1VLXk2OFlyck9R?oc=5\" target=\"_blank\">バスの運転手不足を解決する切り札になるか!? 大阪の街を走る自動運転EVバス、1月から実証へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DXマガジン</font>",
-            "site_name": "DXマガジン"
-        },
-        {
-            "id": 191742,
-            "title": "「ハンドルのない車」が日本の道路に？ 国交省が自動運転車のルールを変更 - ASCII.jp",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMEt4ck1qaGhuZklvWEZqY2NJREVwZDU2QWg4RF9oNXVfN28wTHhLWGtlWDR5SWdUY0xyczNqbEN4VDF0dHphNFQyVWtCTWhqNmNsNg?oc=5",
-            "published": "Mon, 28 Dec 2026 03:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aMEt4ck1qaGhuZklvWEZqY2NJREVwZDU2QWg4RF9oNXVfN28wTHhLWGtlWDR5SWdUY0xyczNqbEN4VDF0dHphNFQyVWtCTWhqNmNsNg?oc=5\" target=\"_blank\">「ハンドルのない車」が日本の道路に？ 国交省が自動運転車のルールを変更</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ASCII.jp</font>",
-            "site_name": "ASCII.jp"
-        },
-        {
-            "id": 278500,
-            "title": "軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた（VAGUE） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQai04VFByOEdvNXBCZXFlblZmT2l5SGU3RjM2U0s2dEVrcC02c0FMQ2lZdUx6azdILWppS1VLRmJhZ0QzS0M2MFVKeDIybVNPb2Z1T0dyR0pIQ0pjQURuWjBycnFXLTVRYlFxSzlrY0dZS2dSMmRjcXdvOUVSYnhIVjc5Mm40RzhB?oc=5",
-            "published": "Mon, 28 Dec 2026 03:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQai04VFByOEdvNXBCZXFlblZmT2l5SGU3RjM2U0s2dEVrcC02c0FMQ2lZdUx6azdILWppS1VLRmJhZ0QzS0M2MFVKeDIybVNPb2Z1T0dyR0pIQ0pjQURuWjBycnFXLTVRYlFxSzlrY0dZS2dSMmRjcXdvOUVSYnhIVjc5Mm40RzhB?oc=5\" target=\"_blank\">軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた（VAGUE）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 497951,
-            "title": "セブン-イレブン、テスラのEV用急速充電設備を佐賀・山口・富山の3店舗に設置 - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERKR21nQ0IyWWRuVl9RdTFyQU1ZWV8tdkJUelFUVzR2WmtNSWJoRGZjN3F3SDlHX3FPb0w0bVJSeFJpd3Ixb1U3amxzZlc1Tk1UT2VlV0F1bThnSWRhdHVja3VyUWdleDdXNFpmNl80MF8zTmdmWWhXd1J0RWU2atIBhgFBVV95cUxQSzZoNEVOM2NtcUotSWtWRW5qWFRLNUtqRVpmWG5ESzVldUhTSDQtdUJlMzhrRkRvU3dyME9YQkh5X3FDY3pTOE5uSDNTTUVUcm51bG1LMGJ4d3dIRk56QW9pTERYbkNJYnlqN0U2YTYyVzFXM3lPV1lZbEdNaEdHQmNwOTM5Zw?oc=5",
-            "published": "Mon, 28 Dec 2026 06:15:28 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPVERKR21nQ0IyWWRuVl9RdTFyQU1ZWV8tdkJUelFUVzR2WmtNSWJoRGZjN3F3SDlHX3FPb0w0bVJSeFJpd3Ixb1U3amxzZlc1Tk1UT2VlV0F1bThnSWRhdHVja3VyUWdleDdXNFpmNl80MF8zTmdmWWhXd1J0RWU2atIBhgFBVV95cUxQSzZoNEVOM2NtcUotSWtWRW5qWFRLNUtqRVpmWG5ESzVldUhTSDQtdUJlMzhrRkRvU3dyME9YQkh5X3FDY3pTOE5uSDNTTUVUcm51bG1LMGJ4d3dIRk56QW9pTERYbkNJYnlqN0U2YTYyVzFXM3lPV1lZbEdNaEdHQmNwOTM5Zw?oc=5\" target=\"_blank\">セブン-イレブン、テスラのEV用急速充電設備を佐賀・山口・富山の3店舗に設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
-            "site_name": "ｄメニューニュース"
-        },
-        {
-            "id": 537303,
-            "title": "本格的に到来した「電動化の波」 BMW M3 / メルセデス・ベンツ Cクラス / ホンダ・スーパーワン ドア8枚のジェットウェイ【翻訳担当が振り返る2026年】 - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmeV9OajY5ZlY5dlNSdC1XTzVVYWRpbm9fVXUwMV9WUWRuUHc3MWpZS20zZVhEa2JlblMwUUxWZXFnN0piQ19NRGtOV3lxTzZ2YVluVm16VlVydkNBTG5iNzhJcXB5U1d3aGx1akJoNW1YVTB4WWxWOXJ6WUhDdTA?oc=5",
-            "published": "Mon, 28 Dec 2026 08:05:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBmeV9OajY5ZlY5dlNSdC1XTzVVYWRpbm9fVXUwMV9WUWRuUHc3MWpZS20zZVhEa2JlblMwUUxWZXFnN0piQ19NRGtOV3lxTzZ2YVluVm16VlVydkNBTG5iNzhJcXB5U1d3aGx1akJoNW1YVTB4WWxWOXJ6WUhDdTA?oc=5\" target=\"_blank\">本格的に到来した「電動化の波」 BMW M3 / メルセデス・ベンツ Cクラス / ホンダ・スーパーワン ドア8枚のジェットウェイ【翻訳担当が振り返る2026年】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 286069,
-            "title": "VW新型EV「ID.クロス」、2026年ユーロNCAPで5つ星。2009年以来最大改定の新基準を突破、ベース仕様が4つ星に留まる理由 - carview!",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjZ3R01QdmxGWExnZHQ2eFU1Q0prU3RhMl90Y2RrR3oxdWh0dmxpSEt2UXBmd2xPUTY1UXNQYVpTMUo3UV9uU3lRLWdqa1Z6aHhBNlp2R19xUzl4THlKUExtdktTZk81WUdRbkdzMnV0WmFndE00OERMd0ctQWllcmJvLUFsUE93WHdRTTJWYWNGVnh3bFVV?oc=5",
-            "published": "Sun, 27 Dec 2026 22:00:19 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxORjZ3R01QdmxGWExnZHQ2eFU1Q0prU3RhMl90Y2RrR3oxdWh0dmxpSEt2UXBmd2xPUTY1UXNQYVpTMUo3UV9uU3lRLWdqa1Z6aHhBNlp2R19xUzl4THlKUExtdktTZk81WUdRbkdzMnV0WmFndE00OERMd0ctQWllcmJvLUFsUE93WHdRTTJWYWNGVnh3bFVV?oc=5\" target=\"_blank\">VW新型EV「ID.クロス」、2026年ユーロNCAPで5つ星。2009年以来最大改定の新基準を突破、ベース仕様が4つ星に留まる理由</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-            "site_name": "carview!"
-        },
-        {
-            "id": 909166,
-            "title": "トヨタ「\"軽より小さな\"クルマ」まもなく生産終了！ 全長2.4m「1人乗りボディ」採用した\"後輪駆動\"モデル 16年の歴史に幕を下ろすCOMSとは - くるまのニュース",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0TF9KODA5cmtDOG45WWUwVTB2b08yWmkyZHY5YmhBTnJGQnNnYnFMNGQ3ZUpJdHg1ZGMxRDk0Nk1FYVVMYWhmMVJfUQ?oc=5",
-            "published": "Mon, 28 Dec 2026 07:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0TF9KODA5cmtDOG45WWUwVTB2b08yWmkyZHY5YmhBTnJGQnNnYnFMNGQ3ZUpJdHg1ZGMxRDk0Nk1FYVVMYWhmMVJfUQ?oc=5\" target=\"_blank\">トヨタ「\"軽より小さな\"クルマ」まもなく生産終了！ 全長2.4m「1人乗りボディ」採用した\"後輪駆動\"モデル 16年の歴史に幕を下ろすCOMSとは</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">くるまのニュース</font>",
-            "site_name": "くるまのニュース"
-        },
-        {
-            "id": 820111,
-            "title": "本格的に到来した「電動化の波」 BMW M3 / メルセデス・ベンツ Cクラス / ホンダ・スーパーワン ドア8枚のジェットウェイ【翻訳担当が振り返る2026年】 - AUTOCAR JAPAN",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jM2RyZW5IWEdOakNHaHB3RGs0X3V2cjdPNkRFMno0X2tEdHhfejQ1SEp2dkc4ZUFHeTFicmJ0QWcyZG9MY0hkVEt1Zw?oc=5",
-            "published": "Mon, 28 Dec 2026 08:05:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jM2RyZW5IWEdOakNHaHB3RGs0X3V2cjdPNkRFMno0X2tEdHhfejQ1SEp2dkc4ZUFHeTFicmJ0QWcyZG9MY0hkVEt1Zw?oc=5\" target=\"_blank\">本格的に到来した「電動化の波」 BMW M3 / メルセデス・ベンツ Cクラス / ホンダ・スーパーワン ドア8枚のジェットウェイ【翻訳担当が振り返る2026年】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
-            "site_name": "AUTOCAR JAPAN"
-        },
-        {
-            "id": 628146,
-            "title": "ボルボEX30クロスカントリーRWDに試乗！　599万円で乗り心地向上と航続530kmを実現【動画】 - WEB CARTOP",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkQyN1NHRTIyZUNZUTNJOTQ4SzdqSzBkaGtFdFRRYXN5b2ZacFYwSlJfWURQNXFRbjFNNzBTZk5yb2l5MC1lbTdpUmNXNFU0YW1r0gFYQVVfeXFMTXhtVDl3cEs5UmlUdzBXUzFGWDdORjFuX1ZEeWpqTUdpdmN5YXoxTFBSODA0Q3dxMUtPS0RrZ1h2VWdnN1BzaWxlWHZCNVBFUHlfblJwY0gxcQ?oc=5",
-            "published": "Mon, 28 Dec 2026 09:00:38 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE13YkQyN1NHRTIyZUNZUTNJOTQ4SzdqSzBkaGtFdFRRYXN5b2ZacFYwSlJfWURQNXFRbjFNNzBTZk5yb2l5MC1lbTdpUmNXNFU0YW1r0gFYQVVfeXFMTXhtVDl3cEs5UmlUdzBXUzFGWDdORjFuX1ZEeWpqTUdpdmN5YXoxTFBSODA0Q3dxMUtPS0RrZ1h2VWdnN1BzaWxlWHZCNVBFUHlfblJwY0gxcQ?oc=5\" target=\"_blank\">ボルボEX30クロスカントリーRWDに試乗！　599万円で乗り心地向上と航続530kmを実現【動画】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEB CARTOP</font>",
-            "site_name": "WEB CARTOP"
-        },
-        {
-            "id": 889109,
-            "title": "【重要】EV急速充電器「FLASH」一部時間帯のご利用休止について（アネスト岩田ターンパイク箱根スカイラウンジ・1月2日） - Infoseek",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DX3pLTlN0b1JScmdrdDBoQlBOckFQY3ZuVGFkYzdsY2UzVVQyUWtYekloYWVFdl93U0RoaHpIWWNQa1ZDR1dEcEI0Q0JXTmoxbzNDcW9ONzFuVGtWSFVGcUMwWTZKNjNrOUNVR1VSZXJWdw?oc=5",
-            "published": "Mon, 28 Dec 2026 01:43:52 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9DX3pLTlN0b1JScmdrdDBoQlBOckFQY3ZuVGFkYzdsY2UzVVQyUWtYekloYWVFdl93U0RoaHpIWWNQa1ZDR1dEcEI0Q0JXTmoxbzNDcW9ONzFuVGtWSFVGcUMwWTZKNjNrOUNVR1VSZXJWdw?oc=5\" target=\"_blank\">【重要】EV急速充電器「FLASH」一部時間帯のご利用休止について（アネスト岩田ターンパイク箱根スカイラウンジ・1月2日）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-            "site_name": "Infoseek"
-        },
-        {
-            "id": 76444,
-            "title": "「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで！2026年の注目トピック総まとめ【年間ランキング】 - Webモーターマガジン",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUG9LYXBVeTRKZU5oT0V5SzhIWFNCMUNqZXZaaDA0VmRwQWpPQXpLb2VrMTh2eThQVEJYR29NQjY0YWEwV1c4RFZmYTJNSFhsUVZDcVdvV0pLbzVhSHMtZkRYcVlNREJIV0FwZkRRV0VjWFFLcHhSdVdwLUY5SEE?oc=5",
-            "published": "Mon, 28 Dec 2026 03:52:17 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9uUG9LYXBVeTRKZU5oT0V5SzhIWFNCMUNqZXZaaDA0VmRwQWpPQXpLb2VrMTh2eThQVEJYR29NQjY0YWEwV1c4RFZmYTJNSFhsUVZDcVdvV0pLbzVhSHMtZkRYcVlNREJIV0FwZkRRV0VjWFFLcHhSdVdwLUY5SEE?oc=5\" target=\"_blank\">「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで！2026年の注目トピック総まとめ【年間ランキング】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Webモーターマガジン</font>",
-            "site_name": "Webモーターマガジン"
-        },
-        {
-            "id": 413392,
-            "title": "BYDのステラ・リー氏、マスク氏の2011年の嘲笑を一蹴「気にしない」 - BigGo ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uck92c0V1OWFtWTRkVFNaV0dEUHJmdy03dnF6RDdqYy05M1d6V2FWc3poak1CZEwyM0VQRHJrYzZRS1ZSY2dsY3R2MjFvbFcxanBzNWhBc3FySUlGaXhKMjZuTnd5S3pNNTI4a1FwM0Y5bmVG?oc=5",
-            "published": "Mon, 28 Dec 2026 16:55:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1uck92c0V1OWFtWTRkVFNaV0dEUHJmdy03dnF6RDdqYy05M1d6V2FWc3poak1CZEwyM0VQRHJrYzZRS1ZSY2dsY3R2MjFvbFcxanBzNWhBc3FySUlGaXhKMjZuTnd5S3pNNTI4a1FwM0Y5bmVG?oc=5\" target=\"_blank\">BYDのステラ・リー氏、マスク氏の2011年の嘲笑を一蹴「気にしない」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BigGo ファイナンス</font>",
-            "site_name": "BigGo ファイナンス"
-        },
-        {
-            "id": 617289,
-            "title": "ただのノスタルジーではない 自動車デザイナーが語る『レトロブーム』の真相（前編） 「簡単に模倣できないカード」 - AUTOCAR JAPAN",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTWW9HS0ViMXRTTEpwMTJ0WURpZEVoUTRuRkN0ZjBxR0NxM1IwZFBnRmxVR0JfT08tTFRrZjEzSngxTTJoWVI0aUhIOA?oc=5",
-            "published": "Mon, 28 Dec 2026 03:05:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTWW9HS0ViMXRTTEpwMTJ0WURpZEVoUTRuRkN0ZjBxR0NxM1IwZFBnRmxVR0JfT08tTFRrZjEzSngxTTJoWVI0aUhIOA?oc=5\" target=\"_blank\">ただのノスタルジーではない 自動車デザイナーが語る『レトロブーム』の真相（前編） 「簡単に模倣できないカード」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
-            "site_name": "AUTOCAR JAPAN"
-        },
-        {
-            "id": 182851,
-            "title": "軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた (VAGUE) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjN1WGdJYTBhSndaUWNNRExIQU1ob1hSWGtzWDIwVzVlNl9RYWJNX1pseVdXcnM3bGdWNkd1OTNqRUUwcVc0cWF0R19ZdktFSF9RV1g1dHVONExTdnVrMERDVjV6M2cwN1FEcFktTXNyYTRjZHhlbmhhQXk4ZGx5Y0toT2pzTGVqcUtFb3ZB?oc=5",
-            "published": "Mon, 28 Dec 2026 03:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxORjN1WGdJYTBhSndaUWNNRExIQU1ob1hSWGtzWDIwVzVlNl9RYWJNX1pseVdXcnM3bGdWNkd1OTNqRUUwcVc0cWF0R19ZdktFSF9RV1g1dHVONExTdnVrMERDVjV6M2cwN1FEcFktTXNyYTRjZHhlbmhhQXk4ZGx5Y0toT2pzTGVqcUtFb3ZB?oc=5\" target=\"_blank\">軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた (VAGUE)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 608724,
-            "title": "ホンダ新型「N-BOX」登場へ！ 大人気「軽スライドドア\"ワゴン\"」に新モデル2028年登場…どんな車になるのか - くるまのニュース",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WV2xYd3RfRlNvdGQ2Y0tMUkdlQWdWaTBfdV9HMXlYQVpRd3hHX0M2eVc5ZWJudmpuSUdQLWdDSUdBQUM2aWxkT2wwSQ?oc=5",
-            "published": "Mon, 28 Dec 2026 06:30:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WV2xYd3RfRlNvdGQ2Y0tMUkdlQWdWaTBfdV9HMXlYQVpRd3hHX0M2eVc5ZWJudmpuSUdQLWdDSUdBQUM2aWxkT2wwSQ?oc=5\" target=\"_blank\">ホンダ新型「N-BOX」登場へ！ 大人気「軽スライドドア\"ワゴン\"」に新モデル2028年登場…どんな車になるのか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">くるまのニュース</font>",
-            "site_name": "くるまのニュース"
-        },
-        {
-            "id": 491769,
-            "title": "軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた - au Webポータル",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMlAxeFRPMDRwZWtod2FRYjhsN3haU0kwU2c5VlJIdzE4UldweS1HdWdSR3RwVFNHWWJqNkZCUVkzdzNzYTI5cnotampIUVNzMzZkRFFWR09Qd195SG0xaGNmMDB0YlJLTFpZZEVR?oc=5",
-            "published": "Mon, 28 Dec 2026 03:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1iMlAxeFRPMDRwZWtod2FRYjhsN3haU0kwU2c5VlJIdzE4UldweS1HdWdSR3RwVFNHWWJqNkZCUVkzdzNzYTI5cnotampIUVNzMzZkRFFWR09Qd195SG0xaGNmMDB0YlJLTFpZZEVR?oc=5\" target=\"_blank\">軽以外のクルマからの乗り換えも!? 発売5か月が経過したBYD初の軽EV「ラッコ」 いま買ったら納車はいつになる？ 販売店に聞いてみた</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
-            "site_name": "au Webポータル"
-        },
-        {
-            "id": 222962,
-            "title": "ホンダ新型「N-BOX」登場へ！ 大人気「軽スライドドア“ワゴン”」に新モデル2028年登場…どんな車になるのか - au Webポータル",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BQjRHRVNrVGpSaV93Q3hOTUlEWEl6c3hjcmlsbTRPamhjay1UTy15bGlNaVNQbkxaNXBqRTlnbFJVbzdiSUllZ0Y5QUZqRmlxdkZCYWtfNm1aRWxielhKY2pPNno4VTNxa3pQZFNn?oc=5",
-            "published": "Mon, 28 Dec 2026 06:30:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1BQjRHRVNrVGpSaV93Q3hOTUlEWEl6c3hjcmlsbTRPamhjay1UTy15bGlNaVNQbkxaNXBqRTlnbFJVbzdiSUllZ0Y5QUZqRmlxdkZCYWtfNm1aRWxielhKY2pPNno4VTNxa3pQZFNn?oc=5\" target=\"_blank\">ホンダ新型「N-BOX」登場へ！ 大人気「軽スライドドア“ワゴン”」に新モデル2028年登場…どんな車になるのか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
-            "site_name": "au Webポータル"
-        },
-        {
-            "id": 795681,
-            "title": "画像19 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説 - ウォーカープラス",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wajYtNUF1TVNYMmd2LTNnc0lvYTMtZUM4SjBmUEtZX08wWXgwa3dCcnZuYXhQMHI2allDWkJ0QkMteEhxTVB4MHhoVS1yNDZfejUwVUdOYl9oT296SDVoYWdwSVo3b2NIUUhqaGpB?oc=5",
-            "published": "Mon, 28 Dec 2026 02:38:11 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9wajYtNUF1TVNYMmd2LTNnc0lvYTMtZUM4SjBmUEtZX08wWXgwa3dCcnZuYXhQMHI2allDWkJ0QkMteEhxTVB4MHhoVS1yNDZfejUwVUdOYl9oT296SDVoYWdwSVo3b2NIUUhqaGpB?oc=5\" target=\"_blank\">画像19 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
-            "site_name": "ウォーカープラス"
-        },
-        {
-            "id": 798395,
-            "title": "マイクロEV市場 - 世界市場規模、シェア、動向および成長レポート、2026年～2034年 - アットプレス",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kZ0Q4VE1waWZvdGYwN3A1QTFfOUJKX1Fzd2E2RGRGaGZVQ19TbE5RSHJQN3NFOFBHSE1qX0ZNVi1McEpwNzVNSlJ0NmlUUlE?oc=5",
-            "published": "Mon, 28 Dec 2026 04:19:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kZ0Q4VE1waWZvdGYwN3A1QTFfOUJKX1Fzd2E2RGRGaGZVQ19TbE5RSHJQN3NFOFBHSE1qX0ZNVi1McEpwNzVNSlJ0NmlUUlE?oc=5\" target=\"_blank\">マイクロEV市場 - 世界市場規模、シェア、動向および成長レポート、2026年～2034年</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アットプレス</font>",
-            "site_name": "アットプレス"
-        },
-        {
-            "id": 799980,
-            "title": "BYD社長「勝負にならない」 読まれた記事2026〜総合編 - 日経モビリティ - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZZDlXLXg4NXlZbHFFMjhOUDJFWE1TLXVldVRYa0RubmxiQjBfSFlVcE1fVTJ0RDJSX2x5UVhGbTlTeTV2cS1EVVpPNm9lYTR0Z19kNTQ2LXJuOV96b0JCUWFXMjU3WnBTVTJ3TFRuRWw1NmRtTFhYbmdUbkthZU0?oc=5",
-            "published": "Sun, 27 Dec 2026 20:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZZDlXLXg4NXlZbHFFMjhOUDJFWE1TLXVldVRYa0RubmxiQjBfSFlVcE1fVTJ0RDJSX2x5UVhGbTlTeTV2cS1EVVpPNm9lYTR0Z19kNTQ2LXJuOV96b0JCUWFXMjU3WnBTVTJ3TFRuRWw1NmRtTFhYbmdUbkthZU0?oc=5\" target=\"_blank\">BYD社長「勝負にならない」 読まれた記事2026〜総合編 - 日経モビリティ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日本経済新聞</font>",
-            "site_name": "日本経済新聞"
-        },
-        {
-            "id": 789022,
-            "title": "VWの中国製SUV、約1870万円でも600台超の注文 航続距離は1651km - 週刊アスキー",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Z0xxUWxIUmdOUTl3LXpZMGF0eEhmMFd0OGRTTUd1eURIZGFrZG41UW1xcGtkN0VPOXVRaHR3MWFmWmpCcldjT1JHeGhoVHRYaDNlSklTN2t4UDNZeXc?oc=5",
-            "published": "Mon, 28 Dec 2026 03:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Z0xxUWxIUmdOUTl3LXpZMGF0eEhmMFd0OGRTTUd1eURIZGFrZG41UW1xcGtkN0VPOXVRaHR3MWFmWmpCcldjT1JHeGhoVHRYaDNlSklTN2t4UDNZeXc?oc=5\" target=\"_blank\">VWの中国製SUV、約1870万円でも600台超の注文 航続距離は1651km</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">週刊アスキー</font>",
-            "site_name": "週刊アスキー"
-        },
-        {
-            "id": 507031,
-            "title": "ただのノスタルジーではない 自動車デザイナーが語る『レトロブーム』の真相（前編） 「簡単に模倣できないカード」 - AUTOCAR JAPAN",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wQ1FKRjRFd3haaUR4T190bTRncUpjaTVYbUZxWVZ0TmhpejhWa0JuM0prRFFrblRNSjQ2ZVIyOEtZMGRWZ29NQkNfRkg?oc=5",
-            "published": "Mon, 28 Dec 2026 03:05:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wQ1FKRjRFd3haaUR4T190bTRncUpjaTVYbUZxWVZ0TmhpejhWa0JuM0prRFFrblRNSjQ2ZVIyOEtZMGRWZ29NQkNfRkg?oc=5\" target=\"_blank\">ただのノスタルジーではない 自動車デザイナーが語る『レトロブーム』の真相（前編） 「簡単に模倣できないカード」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
-            "site_name": "AUTOCAR JAPAN"
-        },
-        {
-            "id": 17061,
-            "title": "日本のEV新車販売比率5.5％、ドイツ38.0％ 補助金だけでは埋まらない差 (2026年12月28日掲載) - ライブドアニュース",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BODZhWXRrTG90U05neUl0cFI2MDhJZEFlaUNWS0NBT1JiS2htT1dsWHIzQjBkXzA1elhCSGxCT0M4d3J6Yms5Vnp4VTZyYm8xcl91ajlRYWFqVWVPRFE?oc=5",
-            "published": "Mon, 28 Dec 2026 01:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BODZhWXRrTG90U05neUl0cFI2MDhJZEFlaUNWS0NBT1JiS2htT1dsWHIzQjBkXzA1elhCSGxCT0M4d3J6Yms5Vnp4VTZyYm8xcl91ajlRYWFqVWVPRFE?oc=5\" target=\"_blank\">日本のEV新車販売比率5.5％、ドイツ38.0％ 補助金だけでは埋まらない差 (2026年12月28日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-            "site_name": "ライブドアニュース"
-        },
-        {
-            "id": 336381,
-            "title": "高速道路を走るだけでクルマが充電される!? トヨタやホンダも参画、充電の常識を変える新技術とは？ - DXマガジン",
-            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UVFdqVWt3ZlV6ZnBWX183bFFIZzZZcWx2U2lSTGpPS241X0w1dk1Tc2lEVV92amcyNC01Z1dRVnRwcDdpdXdkeFdB?oc=5",
-            "published": "Mon, 28 Dec 2026 04:37:23 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UVFdqVWt3ZlV6ZnBWX183bFFIZzZZcWx2U2lSTGpPS241X0w1dk1Tc2lEVV92amcyNC01Z1dRVnRwcDdpdXdkeFdB?oc=5\" target=\"_blank\">高速道路を走るだけでクルマが充電される!? トヨタやホンダも参画、充電の常識を変える新技術とは？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DXマガジン</font>",
-            "site_name": "DXマガジン"
-        },
-        {
-            "id": 335911,
-            "title": "免許不要の電動四輪「ELEGRAN」に 全長186cmのロングボディ「フルロング」新発売 - Newscast.jp",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ScTlBakNxYlRMODZIUUhXN0cyUjdQQThlZEt3cnAxR0FSR3RZM1gxUzlFNmJ6QmtYZDRqdUNWLW9MaG95eG5DTGRUUzh4eWM?oc=5",
-            "published": "Mon, 28 Dec 2026 02:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ScTlBakNxYlRMODZIUUhXN0cyUjdQQThlZEt3cnAxR0FSR3RZM1gxUzlFNmJ6QmtYZDRqdUNWLW9MaG95eG5DTGRUUzh4eWM?oc=5\" target=\"_blank\">免許不要の電動四輪「ELEGRAN」に 全長186cmのロングボディ「フルロング」新発売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newscast.jp</font>",
-            "site_name": "Newscast.jp"
-        },
-        {
-            "id": 300679,
-            "title": "小鵬汽車が中国広州でロボタクシー運行、システムと車両外販で事業者と協議 - LIGARE（リガーレ）",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBycHNWNlhUbmt1WS1rdkFMT2FieGFtYXl5ODF1MTk5bkZCTFd4dTNENWJ1SHRPMUsyMlNUbUVDRlRLTm5SbUltU21iYUJVeHc0bm55NDZkb1lKSW8ydVE?oc=5",
-            "published": "Mon, 28 Dec 2026 05:32:16 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBycHNWNlhUbmt1WS1rdkFMT2FieGFtYXl5ODF1MTk5bkZCTFd4dTNENWJ1SHRPMUsyMlNUbUVDRlRLTm5SbUltU21iYUJVeHc0bm55NDZkb1lKSW8ydVE?oc=5\" target=\"_blank\">小鵬汽車が中国広州でロボタクシー運行、システムと車両外販で事業者と協議</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
-            "site_name": "LIGARE（リガーレ）"
-        },
-        {
-            "id": 642779,
-            "title": "とんでもなく速い! だけど心に余裕? ボルボ「ES90」に試乗（マイナビニュース） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbktXZjZBeTVXbzlRb2RuVW9zV1NvNUNXWHY1NnBKQy0wcmxEM3FCd2toM0dnaDBQSUlKa29JSkRSQ3dOSGRpMWtGS2VLVS1OY19fdTN2YWFWTFlpU094OWFhU1BfM08tNU5WQUk3Rk9MeEppVldMNGhla3dhVms?oc=5",
-            "published": "Mon, 28 Dec 2026 02:31:15 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbktXZjZBeTVXbzlRb2RuVW9zV1NvNUNXWHY1NnBKQy0wcmxEM3FCd2toM0dnaDBQSUlKa29JSkRSQ3dOSGRpMWtGS2VLVS1OY19fdTN2YWFWTFlpU094OWFhU1BfM08tNU5WQUk3Rk9MeEppVldMNGhla3dhVms?oc=5\" target=\"_blank\">とんでもなく速い! だけど心に余裕? ボルボ「ES90」に試乗（マイナビニュース）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 161975,
-            "title": "Leapmotor、年販100万台を前倒し達成 2027年は140万台目標 - 디지털투데이",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnhxanlEb3kwSGdXNVY0eVhqVEpGSkRxVGZyMUlCRmNVeWZSNDBUYWJ2WnIybkNNMXhHOWcxSEdOcGlVYUhXcTN0eDE4d211NlBqb0NkR3BMNlRDSEEyUWVCb2Z5Y2xGLVJzdXB5NDZkQ2dsZUt3ZDdBWkF3UjRidlFWYmVzS05pRXFLamwwemJYakdLNGxqazJBYXNlcmhxS0dfUzBlNXAzSUZta016U3lTT3JUZw?oc=5",
-            "published": "Mon, 28 Dec 2026 05:54:41 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQMnhxanlEb3kwSGdXNVY0eVhqVEpGSkRxVGZyMUlCRmNVeWZSNDBUYWJ2WnIybkNNMXhHOWcxSEdOcGlVYUhXcTN0eDE4d211NlBqb0NkR3BMNlRDSEEyUWVCb2Z5Y2xGLVJzdXB5NDZkQ2dsZUt3ZDdBWkF3UjRidlFWYmVzS05pRXFLamwwemJYakdLNGxqazJBYXNlcmhxS0dfUzBlNXAzSUZta016U3lTT3JUZw?oc=5\" target=\"_blank\">Leapmotor、年販100万台を前倒し達成 2027年は140万台目標</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털투데이</font>",
-            "site_name": "디지털투데이"
-        },
-        {
-            "id": 494949,
-            "title": "｢買うならトヨタ一択｣日本車好き40代男性が《中国のEV》を長時間ドライブ､運転後に口にした｢正直な感想｣の写真一覧 - 東洋経済オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05TzV2akh5dko4OUR6Q293Qm42VnRvZzZQaGIwNlJtdTBFVC1nZWp3QnhKa240aUZqalhUeG9CLUtld01NRTEzWUJ2T1dSS3BjSkdCVVI5Ui1aOU5yV0E?oc=5",
-            "published": "Mon, 28 Dec 2026 04:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE05TzV2akh5dko4OUR6Q293Qm42VnRvZzZQaGIwNlJtdTBFVC1nZWp3QnhKa240aUZqalhUeG9CLUtld01NRTEzWUJ2T1dSS3BjSkdCVVI5Ui1aOU5yV0E?oc=5\" target=\"_blank\">｢買うならトヨタ一択｣日本車好き40代男性が《中国のEV》を長時間ドライブ､運転後に口にした｢正直な感想｣の写真一覧</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-            "site_name": "東洋経済オンライン"
-        },
-        {
-            "id": 848300,
-            "title": "画像 | 第36回RJCカーオブザイヤー決定――｢e SKY｣｢RACCO｣が示す軽EV時代の幕開けと選考委員として感じたクルマの多様性 - 東洋経済オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTblhSblRiWGpUd2RRNkVIM3Zndi1RSUxQQlE0Nm5HWlpPUlVvQXNGcTkzUzFramI0Q1pYbXBMM0lmQ0J4RExnOEpZYWVCbnFvYnZmMmNjdWt4SFJLSHc?oc=5",
-            "published": "Mon, 28 Dec 2026 05:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTblhSblRiWGpUd2RRNkVIM3Zndi1RSUxQQlE0Nm5HWlpPUlVvQXNGcTkzUzFramI0Q1pYbXBMM0lmQ0J4RExnOEpZYWVCbnFvYnZmMmNjdWt4SFJLSHc?oc=5\" target=\"_blank\">画像 | 第36回RJCカーオブザイヤー決定――｢e SKY｣｢RACCO｣が示す軽EV時代の幕開けと選考委員として感じたクルマの多様性</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-            "site_name": "東洋経済オンライン"
-        },
-        {
-            "id": 708965,
-            "title": "ただのノスタルジーではない 自動車デザイナーが語る『レトロブーム』の真相（前編） 「簡単に模倣できないカード」 - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5udUZEWUdYLUUyaTE1czhZalduOEp2NTRGbE1rdU1UUDg5MGM5NWl1aXlJSlJJVHloQ1Vjc0lPZVQtd1hsU2RtZTA0TC16eFdMMkhlLUszV21RX09zc0VwOGZUR3pYdnVPUjgyNlRDVjVpT0IxTE1lWExiV05QWWs?oc=5",
-            "published": "Mon, 28 Dec 2026 03:05:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5udUZEWUdYLUUyaTE1czhZalduOEp2NTRGbE1rdU1UUDg5MGM5NWl1aXlJSlJJVHloQ1Vjc0lPZVQtd1hsU2RtZTA0TC16eFdMMkhlLUszV21RX09zc0VwOGZUR3pYdnVPUjgyNlRDVjVpT0IxTE1lWExiV05QWWs?oc=5\" target=\"_blank\">ただのノスタルジーではない 自動車デザイナーが語る『レトロブーム』の真相（前編） 「簡単に模倣できないカード」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 770557,
-            "title": "「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで!2026年の注目トピック総まとめ【年間ランキング】 - 株式会社モーターマガジン社",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1feHE1OWVTQUlUSzR3Q0xHSmFBUERDYXZLeE9WRnBXaHdvdEVaTXJuaTZfNVhsd2NHTXl2YXI1d1NiYmwtMkNwZFV0NUY3NFNTLVhvMklCZE9taXlOa1E?oc=5",
-            "published": "Mon, 28 Dec 2026 03:05:09 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1feHE1OWVTQUlUSzR3Q0xHSmFBUERDYXZLeE9WRnBXaHdvdEVaTXJuaTZfNVhsd2NHTXl2YXI1d1NiYmwtMkNwZFV0NUY3NFNTLVhvMklCZE9taXlOa1E?oc=5\" target=\"_blank\">「後ろ姿のクセが強すぎる」53年前の日産サニーから、太陽光だけで最大40km走る3人乗りEVまで!2026年の注目トピック総まとめ【年間ランキング】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">株式会社モーターマガジン社</font>",
-            "site_name": "株式会社モーターマガジン社"
-        },
-        {
-            "id": 574722,
-            "title": "自動車業界だけのトレンドではない 自動車デザイナーが語る『レトロブーム』の真相（後編） 懐かしいデザインはなぜ若者にもウケるのか - AUTOCAR JAPAN",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQNzlzNzlyRnRSdXRsOXVlVkwyWWJ4WkEwMkFkeVkxSUdJdmFaa0VBNDlNLUg2eVNGekhTclF1RV8tXzdRY2dxZW1Rcw?oc=5",
-            "published": "Mon, 28 Dec 2026 03:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQNzlzNzlyRnRSdXRsOXVlVkwyWWJ4WkEwMkFkeVkxSUdJdmFaa0VBNDlNLUg2eVNGekhTclF1RV8tXzdRY2dxZW1Rcw?oc=5\" target=\"_blank\">自動車業界だけのトレンドではない 自動車デザイナーが語る『レトロブーム』の真相（後編） 懐かしいデザインはなぜ若者にもウケるのか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
-            "site_name": "AUTOCAR JAPAN"
-        },
-        {
-            "id": 458957,
-            "title": "電動ミニジープ「NEXT CRUISER」、神奈川県三浦市のガイドツアーに採用…自ら運転して海岸線や自然景観を巡る - CAR CARE PLUS",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5feUxiTU9QSkgzMy1oWGlRcjZFckx0NTl2U0RqckVsV2o1eUlKUENCSElFaFRlbmZqblhaMlN3NW9oaTB1T2xDNXhHTDFFMGhNcV8yb2gtQS1RUVdTcEI2NlVR?oc=5",
-            "published": "Mon, 28 Dec 2026 12:00:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5feUxiTU9QSkgzMy1oWGlRcjZFckx0NTl2U0RqckVsV2o1eUlKUENCSElFaFRlbmZqblhaMlN3NW9oaTB1T2xDNXhHTDFFMGhNcV8yb2gtQS1RUVdTcEI2NlVR?oc=5\" target=\"_blank\">電動ミニジープ「NEXT CRUISER」、神奈川県三浦市のガイドツアーに採用…自ら運転して海岸線や自然景観を巡る</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CAR CARE PLUS</font>",
-            "site_name": "CAR CARE PLUS"
-        },
-        {
-            "id": 520016,
-            "title": "VWの中国製SUV、約1870万円でも600台超の注文 航続距離は1651km (アスキー) - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWxtd0R6T0lieWhZTXZIRXpoTERJbER0WmdvU1RySENRVlZ3V1htNzhqeEVDODR1UzV0Y3ZUQldkYi1ZdXFSYmt1WjJHRU41NEd4aWhYRml5YlYtTWY2VHpCUTBXaEh1XzRqRThOaUFSUF8wemFpTDVUcXpxTkdlcXhFOUxFTkZfa1R6aFJ3?oc=5",
-            "published": "Mon, 28 Dec 2026 03:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWxtd0R6T0lieWhZTXZIRXpoTERJbER0WmdvU1RySENRVlZ3V1htNzhqeEVDODR1UzV0Y3ZUQldkYi1ZdXFSYmt1WjJHRU41NEd4aWhYRml5YlYtTWY2VHpCUTBXaEh1XzRqRThOaUFSUF8wemFpTDVUcXpxTkdlcXhFOUxFTkZfa1R6aFJ3?oc=5\" target=\"_blank\">VWの中国製SUV、約1870万円でも600台超の注文 航続距離は1651km (アスキー)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 739239,
-            "title": "EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sOFZNMFFabzNQa1JQNThWU3p0VTF5TUlESFk3SHVubzFfOEZDN0h6VzRzOXcwbXlNWjFzVTA5MTNka2JWRHhBTFIzZi0tbGRsOHpxOUFQU2xGbDNuWWhZdW1zNUVaQjZYcGFB?oc=5",
-            "published": "Tue, 29 Dec 2026 02:00:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9sOFZNMFFabzNQa1JQNThWU3p0VTF5TUlESFk3SHVubzFfOEZDN0h6VzRzOXcwbXlNWjFzVTA5MTNka2JWRHhBTFIzZi0tbGRsOHpxOUFQU2xGbDNuWWhZdW1zNUVaQjZYcGFB?oc=5\" target=\"_blank\">EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-            "site_name": "PR TIMES"
-        },
-        {
-            "id": 315450,
-            "title": "同じEVなのになぜ補助金に大差？BYDの事例で読み解く日本の制度【再掲】 - 36Kr Japan",
-            "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBRQk9tV29XSHFPVDJnblJNT0J3aHdOc0FCMGNmRTB2dGQtd29EdUttZU85eVhWOV9zaHMw?oc=5",
-            "published": "Mon, 28 Dec 2026 23:02:16 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFBRQk9tV29XSHFPVDJnblJNT0J3aHdOc0FCMGNmRTB2dGQtd29EdUttZU85eVhWOV9zaHMw?oc=5\" target=\"_blank\">同じEVなのになぜ補助金に大差？BYDの事例で読み解く日本の制度【再掲】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr Japan</font>",
+            "id": 199733,
+            "title": "中国のEV充電設備、2600万基突破 27年末の整備目標の93％に到達 - 36Kr Japan",
+            "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vTENacVlDWFJkNU1BRlBjLWJFcTFDMjlnTmpMSUN5LU5Lc0VfMm9lUk96MXM3UEwzZDJF?oc=5",
+            "published": "Tue, 29 Dec 2026 09:03:07 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9vTENacVlDWFJkNU1BRlBjLWJFcTFDMjlnTmpMSUN5LU5Lc0VfMm9lUk96MXM3UEwzZDJF?oc=5\" target=\"_blank\">中国のEV充電設備、2600万基突破 27年末の整備目標の93％に到達</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr Japan</font>",
             "site_name": "36Kr Japan"
         },
         {
-            "id": 132124,
-            "title": "スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】（MotorFan） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHpXRm1XQVlPU1FOamMtaEQ2NHdXVTllVTRULS1oUlhvblNQN2FKRnhFOGZvWHZHWHNpMGkzNVFkYldaU2dGNlJ0ZTZmQk01bmpOQk96R3RrRVk1a0x5WlpGUGFUdU9xRXp6Vkd2RWNnamFzM2JlcDhMSVdSalk?oc=5",
-            "published": "Tue, 29 Dec 2026 03:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9VbHpXRm1XQVlPU1FOamMtaEQ2NHdXVTllVTRULS1oUlhvblNQN2FKRnhFOGZvWHZHWHNpMGkzNVFkYldaU2dGNlJ0ZTZmQk01bmpOQk96R3RrRVk1a0x5WlpGUGFUdU9xRXp6Vkd2RWNnamFzM2JlcDhMSVdSalk?oc=5\" target=\"_blank\">スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】（MotorFan）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "id": 318453,
+            "title": "CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒 - 日刊自動車新聞",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5",
+            "published": "Tue, 29 Dec 2026 10:18:58 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OLVlrTjdzZGVaOUVuU3RNd3RaMHI1VmZ0eHNmWWpiYW9oNm9DbGNCTlJKVjB4UEdMN3JiZWg3QThKa0laU1R1NFJLQkpoUGJwZHc?oc=5\" target=\"_blank\">CEV補助金の申請受け付け、早ければ12月上旬にも終了 販売好調なEVは反動減に警戒</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
+            "site_name": "日刊自動車新聞"
+        },
+        {
+            "id": 335064,
+            "title": "【一覧表】軽EVは国の補助金を引くといくら？日産サクラは199万600円、最安はスズキ e SKYの167万円。5車種を比較（2027年度予算案）（LIMO） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uaEIzS19VMFpybzZhU3IxU2JhR0ZlMlZiRWhZN1BDX3UwTWpUWEtLNk5sWG5sNzRUaTE3V3B2aEFCR2VPZmstMS00UW84Xy1weUV4Q1lzWWZRYVBfQjU2Wm1oYmNId3ozU1ROcFpwWV9mQll3N0poMkJXR2Rna0U?oc=5",
+            "published": "Tue, 29 Dec 2026 09:29:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1uaEIzS19VMFpybzZhU3IxU2JhR0ZlMlZiRWhZN1BDX3UwTWpUWEtLNk5sWG5sNzRUaTE3V3B2aEFCR2VPZmstMS00UW84Xy1weUV4Q1lzWWZRYVBfQjU2Wm1oYmNId3ozU1ROcFpwWV9mQll3N0poMkJXR2Rna0U?oc=5\" target=\"_blank\">【一覧表】軽EVは国の補助金を引くといくら？日産サクラは199万600円、最安はスズキ e SKYの167万円。5車種を比較（2027年度予算案）（LIMO）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 207590,
+            "title": "メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ【EV総合研究所リアルEVライフ：エピソード7】 - THE EV TIMES | ニュースを、ライフへ。EVを、もっと身近で、もっと楽しい存在 - THE EV TIMES",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbFF6X2RRMzdDZV9iSkxXQW4wZUNxRGxjN2xtLUJHRWJ4bHduMkx0T2xQZzcyNjgtUmU5b0F2MVJoQ3JzckdmdTJYQVByeUk?oc=5",
+            "published": "Tue, 29 Dec 2026 02:46:45 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbFF6X2RRMzdDZV9iSkxXQW4wZUNxRGxjN2xtLUJHRWJ4bHduMkx0T2xQZzcyNjgtUmU5b0F2MVJoQ3JzckdmdTJYQVByeUk?oc=5\" target=\"_blank\">メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ【EV総合研究所リアルEVライフ：エピソード7】 - THE EV TIMES | ニュースを、ライフへ。EVを、もっと身近で、もっと楽しい存在</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">THE EV TIMES</font>",
+            "site_name": "THE EV TIMES"
+        },
+        {
+            "id": 59584,
+            "title": "台湾のCruise10、物流向けEVの新たな開発成果を発表 - 時事ドットコム",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NSFB5QVlMVlJqdGk0R2pCakhCYnRxb09zcmU4R3RfdU1xR2ZwRlZaRHBTOUh3dXVoN19BblJrMDJUWlVSSjZPMHRwd0RPSUszZWNobkctNWtQMGRU?oc=5",
+            "published": "Tue, 29 Dec 2026 08:21:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NSFB5QVlMVlJqdGk0R2pCakhCYnRxb09zcmU4R3RfdU1xR2ZwRlZaRHBTOUh3dXVoN19BblJrMDJUWlVSSjZPMHRwd0RPSUszZWNobkctNWtQMGRU?oc=5\" target=\"_blank\">台湾のCruise10、物流向けEVの新たな開発成果を発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">時事ドットコム</font>",
+            "site_name": "時事ドットコム"
+        },
+        {
+            "id": 68601,
+            "title": "EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。|【業界先取り】業界ニュース・自動車ニュース2026国産車から輸入車まで【MOTA】 - MOTA",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0MGxGM2N5MW9paGFUQUs4T1FXTmo0UTZTWlZrWWtRckJDekVtZGdaNThxYW9yRHpaZEVqUGxSN3I1b19aUnUxZDBB?oc=5",
+            "published": "Tue, 29 Dec 2026 05:08:15 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0MGxGM2N5MW9paGFUQUs4T1FXTmo0UTZTWlZrWWtRckJDekVtZGdaNThxYW9yRHpaZEVqUGxSN3I1b19aUnUxZDBB?oc=5\" target=\"_blank\">EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。|【業界先取り】業界ニュース・自動車ニュース2026国産車から輸入車まで【MOTA】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MOTA</font>",
+            "site_name": "MOTA"
+        },
+        {
+            "id": 482649,
+            "title": "中国車メーカーのEU関税回避策：スペインでEV生産 - WSJ",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORElsOHJzNjNyR3hCcFZzRUsxWUpNRmtKRGkxblk0LXNuWVZMbUdsZFFlRkR5NXljRTJXcng2Y0Z2Q1FyVzk4X1VkbGJfa1VSUzVBTmhlQ1E1c0ZHVzZ5aWJ6VEFhbFdFVG10SlI1TUhBalUtV2YtMWVfZHRuNUhxQnpxalRvTTJjWGRJQWRSSkszQk1ndi1Manh3dUx3TXJ3T3pxTVp5QVRqQW9sMGc?oc=5",
+            "published": "Tue, 29 Dec 2026 03:26:32 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxORElsOHJzNjNyR3hCcFZzRUsxWUpNRmtKRGkxblk0LXNuWVZMbUdsZFFlRkR5NXljRTJXcng2Y0Z2Q1FyVzk4X1VkbGJfa1VSUzVBTmhlQ1E1c0ZHVzZ5aWJ6VEFhbFdFVG10SlI1TUhBalUtV2YtMWVfZHRuNUhxQnpxalRvTTJjWGRJQWRSSkszQk1ndi1Manh3dUx3TXJ3T3pxTVp5QVRqQW9sMGc?oc=5\" target=\"_blank\">中国車メーカーのEU関税回避策：スペインでEV生産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+            "site_name": "WSJ"
+        },
+        {
+            "id": 475790,
+            "title": "スズキ、初の軽ＥＶ発売へ 航続距離、小回り重視 - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpdEpWbVdLZ3RVVE9CT2MwaWFDVE1ybEMtNjIxZVU2U0h3dUN2ZUtLb09fQWx3UkFob28xRlFvWms2VEh3eXBuNjNFVFdSdXFDSHBwZEJHdkp0UQ?oc=5",
+            "published": "Tue, 29 Dec 2026 04:10:33 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpdEpWbVdLZ3RVVE9CT2MwaWFDVE1ybEMtNjIxZVU2U0h3dUN2ZUtLb09fQWx3UkFob28xRlFvWms2VEh3eXBuNjNFVFdSdXFDSHBwZEJHdkp0UQ?oc=5\" target=\"_blank\">スズキ、初の軽ＥＶ発売へ 航続距離、小回り重視</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+            "site_name": "山陽新聞"
+        },
+        {
+            "id": 538523,
+            "title": "万博輸送を担ったEVバス 大阪メトロが“自社負担”で完全破棄へ製造元の破産で「バスの墓場」に - 乗りものニュース",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BWjkxX3ZmN195RlB1a1RrYm9ZLVBXS3c0eVd4UWZ3TldCd1kwT2FLaGpNSGJZUWtwNWt4bi0yYnA3eFhPYU5HWHJR?oc=5",
+            "published": "Tue, 29 Dec 2026 04:12:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5BWjkxX3ZmN195RlB1a1RrYm9ZLVBXS3c0eVd4UWZ3TldCd1kwT2FLaGpNSGJZUWtwNWt4bi0yYnA3eFhPYU5HWHJR?oc=5\" target=\"_blank\">万博輸送を担ったEVバス 大阪メトロが“自社負担”で完全破棄へ製造元の破産で「バスの墓場」に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">乗りものニュース</font>",
+            "site_name": "乗りものニュース"
+        },
+        {
+            "id": 239135,
+            "title": "BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qRDdCYWdTNmpERWF6bnpYY1RCM2duNjlpcTlfajZWd2g1Ty1FeGcxbW00UmFRMGxKTFRnSzFXa2dld3F5bUlUUG93OGFtXzFuNzNoOFFDZkhsZVQtMWdF?oc=5",
+            "published": "Tue, 29 Dec 2026 03:45:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qRDdCYWdTNmpERWF6bnpYY1RCM2duNjlpcTlfajZWd2g1Ty1FeGcxbW00UmFRMGxKTFRnSzFXa2dld3F5bUlUUG93OGFtXzFuNzNoOFFDZkhsZVQtMWdF?oc=5\" target=\"_blank\">BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 368382,
+            "title": "プレスリリース：EV急速充電器「FLASH」が全47都道府県で稼働。12月28日（月）の沖縄県での稼働開始により、北海道から沖縄まで“会員登録なしで使える”急速充電を全国に（PR TIMES） - 毎日新聞",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpcmIxeDlQb0Nzem0tNVFxM21xb212Y3FuRFo1VkJpVW1IZm9sMjVtN0tObnp4WHg2X2c3WnFhOVFDSVhQRExGRjNVSjlmRVMxUmNwZ0dKTzNndjdseDk5SVhhcDY3ckhn?oc=5",
+            "published": "Tue, 29 Dec 2026 04:23:08 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpcmIxeDlQb0Nzem0tNVFxM21xb212Y3FuRFo1VkJpVW1IZm9sMjVtN0tObnp4WHg2X2c3WnFhOVFDSVhQRExGRjNVSjlmRVMxUmNwZ0dKTzNndjdseDk5SVhhcDY3ckhn?oc=5\" target=\"_blank\">プレスリリース：EV急速充電器「FLASH」が全47都道府県で稼働。12月28日（月）の沖縄県での稼働開始により、北海道から沖縄まで“会員登録なしで使える”急速充電を全国に（PR TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">毎日新聞</font>",
+            "site_name": "毎日新聞"
+        },
+        {
+            "id": 698820,
+            "title": "中国、下取りなしでもEV補助金復活｜最大32万円、ガソリン車は対象外 - トランスカー",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96U25KaWNXWWFpUEdBbURuaGRBMXQ4LXpxT0ZEcTlrVmdoRUFBbkRnVHdnOTRCeWVDbVp1QWpYTUlqLVNpMzRoMzdmYkZEWGFhX25yd1I5STU0NmlpZXd0YQ?oc=5",
+            "published": "Tue, 29 Dec 2026 15:16:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE96U25KaWNXWWFpUEdBbURuaGRBMXQ4LXpxT0ZEcTlrVmdoRUFBbkRnVHdnOTRCeWVDbVp1QWpYTUlqLVNpMzRoMzdmYkZEWGFhX25yd1I5STU0NmlpZXd0YQ?oc=5\" target=\"_blank\">中国、下取りなしでもEV補助金復活｜最大32万円、ガソリン車は対象外</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">トランスカー</font>",
+            "site_name": "トランスカー"
+        },
+        {
+            "id": 517604,
+            "title": "フォロフライの商用EV「F11VS」、初の自治体導入 福岡県広川町へ寄贈、災害時は避難所の電源に - LIGARE（リガーレ）",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVEI4cXZqVV9fcVkwZnh6bmZtTjc2OFYwNEVRaTlLLV8tRXpGSHdiYzJrU2h2XzBWRWdiN3RRY05kS2Y0R0laa2lhY2h5SklVNVNDMTF3?oc=5",
+            "published": "Tue, 29 Dec 2026 05:15:50 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVEI4cXZqVV9fcVkwZnh6bmZtTjc2OFYwNEVRaTlLLV8tRXpGSHdiYzJrU2h2XzBWRWdiN3RRY05kS2Y0R0laa2lhY2h5SklVNVNDMTF3?oc=5\" target=\"_blank\">フォロフライの商用EV「F11VS」、初の自治体導入 福岡県広川町へ寄贈、災害時は避難所の電源に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
+            "site_name": "LIGARE（リガーレ）"
+        },
+        {
+            "id": 341828,
+            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 - kakaku.com",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZ3pXelNUaHRreFZoRFNQMjQ1Y3ota09JREJIbzNnSU1KSHZ2cnNmeTFSaHEyVWV3MEtjZUJHaVRRODl1SUpCdElqdzFtM3M4UTZpeWlCaHJZVnpHd2tOSFJOcUhlaTYwYmpiM09Jaw?oc=5",
+            "published": "Tue, 29 Dec 2026 02:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZ3pXelNUaHRreFZoRFNQMjQ1Y3ota09JREJIbzNnSU1KSHZ2cnNmeTFSaHEyVWV3MEtjZUJHaVRRODl1SUpCdElqdzFtM3M4UTZpeWlCaHJZVnpHd2tOSFJOcUhlaTYwYmpiM09Jaw?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kakaku.com</font>",
+            "site_name": "kakaku.com"
+        },
+        {
+            "id": 699770,
+            "title": "1,300万円超のレクサス3列EVに試乗 静かな「移動ラウンジ」は走りの刺激より快適さを選んだ（MEN’S CLUB） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNDJqU3Y1SkFBdFJKV0lMT29FSWl4VVIwMFVkYk8zck5pc2RUVVZjOTc0MkdnT2JnclJ4Q01kQWdqazFiQjdMdWJzS2g0dEt6YTBaNC0xOURMSDRJYURpejh3SXZjeF9YNjZKZ00yTUlpV2JjNkhGWTlWYU1HbTQ?oc=5",
+            "published": "Tue, 29 Dec 2026 08:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1wNDJqU3Y1SkFBdFJKV0lMT29FSWl4VVIwMFVkYk8zck5pc2RUVVZjOTc0MkdnT2JnclJ4Q01kQWdqazFiQjdMdWJzS2g0dEt6YTBaNC0xOURMSDRJYURpejh3SXZjeF9YNjZKZ00yTUlpV2JjNkhGWTlWYU1HbTQ?oc=5\" target=\"_blank\">1,300万円超のレクサス3列EVに試乗 静かな「移動ラウンジ」は走りの刺激より快適さを選んだ（MEN’S CLUB）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
             "site_name": "Yahoo!ニュース"
         },
         {
@@ -835,12 +139,132 @@
             "site_name": "レスポンス（Response.jp）"
         },
         {
-            "id": 341828,
-            "title": "アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分 - kakaku.com",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZ3pXelNUaHRreFZoRFNQMjQ1Y3ota09JREJIbzNnSU1KSHZ2cnNmeTFSaHEyVWV3MEtjZUJHaVRRODl1SUpCdElqdzFtM3M4UTZpeWlCaHJZVnpHd2tOSFJOcUhlaTYwYmpiM09Jaw?oc=5",
-            "published": "Tue, 29 Dec 2026 02:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZ3pXelNUaHRreFZoRFNQMjQ1Y3ota09JREJIbzNnSU1KSHZ2cnNmeTFSaHEyVWV3MEtjZUJHaVRRODl1SUpCdElqdzFtM3M4UTZpeWlCaHJZVnpHd2tOSFJOcUhlaTYwYmpiM09Jaw?oc=5\" target=\"_blank\">アウディの新型コンパクトEV『A2 e-tron』、双方向充電でV2LとV2Hに対応…急速充電は最短24分</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">kakaku.com</font>",
-            "site_name": "kakaku.com"
+            "id": 790961,
+            "title": "ＥＶ新税、最大９４００円に ２８年５月、重量税に上乗せ - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMmR4OEpwdlhBT1ZtTnYweWFJV2F4UjJ0UEVrUVNLdlpoZnZVY245Vk4yNno4NG9jM3RWc3B0ZWFsLVE3VWVrYkNEUkxEQTVoNzdQX3pBVkFwa09SS3lfdGRieEtNcXE4eTRPZ0pyWGhPQnM?oc=5",
+            "published": "Tue, 29 Dec 2026 00:25:32 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE9pMmR4OEpwdlhBT1ZtTnYweWFJV2F4UjJ0UEVrUVNLdlpoZnZVY245Vk4yNno4NG9jM3RWc3B0ZWFsLVE3VWVrYkNEUkxEQTVoNzdQX3pBVkFwa09SS3lfdGRieEtNcXE4eTRPZ0pyWGhPQnM?oc=5\" target=\"_blank\">ＥＶ新税、最大９４００円に ２８年５月、重量税に上乗せ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
+            "site_name": "山陽新聞"
+        },
+        {
+            "id": 680580,
+            "title": "EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感（週プレNEWS） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wWEZfY01KSl9RMm9EeW15Y09GWjFxN1RHSUlEVWxRSUJwUy1Eb05uUWJBRmptZkJkYlFuU1NmNWlIQXM4TkdTU3MyNkU4ODFPaDdncTZtNVpOd2xJYXFxXzdRSTJrWEJqVFAzTjVQLUhkcmNPeDd3NDRocUdXT0E?oc=5",
+            "published": "Mon, 28 Dec 2026 23:12:47 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5wWEZfY01KSl9RMm9EeW15Y09GWjFxN1RHSUlEVWxRSUJwUy1Eb05uUWJBRmptZkJkYlFuU1NmNWlIQXM4TkdTU3MyNkU4ODFPaDdncTZtNVpOd2xJYXFxXzdRSTJrWEJqVFAzTjVQLUhkcmNPeDd3NDRocUdXT0E?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感（週プレNEWS）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 549489,
+            "title": "BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初 2枚目の写真・画像 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFhUaFhhOVpJTmV3Ny11NldUczBxV2xYczFURjVEa0xzOUxzalFoT29JYWo3R1dURVJXMGFvM2pJZTFMQ1c4OVEtODdFMUlPT19oY3M1TXh4NU9BbjZtZFBFVEJWUXdBOVpyOGJXOUhMUHJ2ZlQxX1ZIWFRKUmFJRlVKZVZZcmdEY295Sy16d05GM1c5SENXb1p0SEFjaWVueGQtQU1WNEFSd2lPWE1LMklkUUpuYlRqYkw5VTduWGE1NEMtbXdhemhRc29SV0E?oc=5",
+            "published": "Tue, 29 Dec 2026 03:45:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNOFhUaFhhOVpJTmV3Ny11NldUczBxV2xYczFURjVEa0xzOUxzalFoT29JYWo3R1dURVJXMGFvM2pJZTFMQ1c4OVEtODdFMUlPT19oY3M1TXh4NU9BbjZtZFBFVEJWUXdBOVpyOGJXOUhMUHJ2ZlQxX1ZIWFRKUmFJRlVKZVZZcmdEY295Sy16d05GM1c5SENXb1p0SEFjaWVueGQtQU1WNEFSd2lPWE1LMklkUUpuYlRqYkw5VTduWGE1NEMtbXdhemhRc29SV0E?oc=5\" target=\"_blank\">BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初 2枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 912323,
+            "title": "新型キャンピングカーからEV、防災まで。創業31年のトイファクトリーが、旅の可能性をさらに広げた2026年を振り返り。ものづくりを原点に、次の挑戦へ(画像ギャラリー No.29) - MOTA",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWmo5V3pGVWZLZ1pZSm5BQ19DdjVQNHo0SzEzMElKWXNCZkFWOG50aVRLVnBXRC1WU3FWNUtuMXd3bElHRW5fdk5lZGU4a29TemFhWVVoaDAtOUszQVE?oc=5",
+            "published": "Tue, 29 Dec 2026 08:36:18 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrWmo5V3pGVWZLZ1pZSm5BQ19DdjVQNHo0SzEzMElKWXNCZkFWOG50aVRLVnBXRC1WU3FWNUtuMXd3bElHRW5fdk5lZGU4a29TemFhWVVoaDAtOUszQVE?oc=5\" target=\"_blank\">新型キャンピングカーからEV、防災まで。創業31年のトイファクトリーが、旅の可能性をさらに広げた2026年を振り返り。ものづくりを原点に、次の挑戦へ(画像ギャラリー No.29)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MOTA</font>",
+            "site_name": "MOTA"
+        },
+        {
+            "id": 315450,
+            "title": "同じEVなのになぜ補助金に大差？BYDの事例で読み解く日本の制度【再掲】 - 36Kr Japan",
+            "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBRQk9tV29XSHFPVDJnblJNT0J3aHdOc0FCMGNmRTB2dGQtd29EdUttZU85eVhWOV9zaHMw?oc=5",
+            "published": "Mon, 28 Dec 2026 23:02:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFBRQk9tV29XSHFPVDJnblJNT0J3aHdOc0FCMGNmRTB2dGQtd29EdUttZU85eVhWOV9zaHMw?oc=5\" target=\"_blank\">同じEVなのになぜ補助金に大差？BYDの事例で読み解く日本の制度【再掲】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">36Kr Japan</font>",
+            "site_name": "36Kr Japan"
+        },
+        {
+            "id": 130163,
+            "title": "BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初 (レスポンス) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2pfM1ljYUNEWTF0T0VEZjYtWHJtd0FTejdyNU1td0tDdnJUbURfcVBjd3R2UXN5cDVabXhGSjJYMUpnOTRuSFFCZDdMZGtkR0FRNmROZnYyVGd0NTFmS291RWItdG9WWmlobWJacDd6MXJJUE13SzJHakZNcjg5YXg4MGZfNm44eG1QdlFR?oc=5",
+            "published": "Tue, 29 Dec 2026 03:45:02 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNa2pfM1ljYUNEWTF0T0VEZjYtWHJtd0FTejdyNU1td0tDdnJUbURfcVBjd3R2UXN5cDVabXhGSjJYMUpnOTRuSFFCZDdMZGtkR0FRNmROZnYyVGd0NTFmS291RWItdG9WWmlobWJacDd6MXJJUE13SzJHakZNcjg5YXg4MGZfNm44eG1QdlFR?oc=5\" target=\"_blank\">BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初 (レスポンス)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 123825,
+            "title": "トヨタ車体の1人乗りEVコムス、生産終了へ｜価格96万円〜、代わりの車は - トランスカー",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qRWh5QUlvUHp3QmxOVTNtSHlTdklKc1RQcVRPa2Q0Y3BSWDd2bWF3Q2dtN09ReWpqd0VRSTQzSUp6aEh4Si1lUzRCM3RUTHBaVjB5ZGVrSmFWOUlXUGNGUjF4U0NMTXVlN0piY1RJZjJILVp3cEJF?oc=5",
+            "published": "Tue, 29 Dec 2026 15:17:25 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9qRWh5QUlvUHp3QmxOVTNtSHlTdklKc1RQcVRPa2Q0Y3BSWDd2bWF3Q2dtN09ReWpqd0VRSTQzSUp6aEh4Si1lUzRCM3RUTHBaVjB5ZGVrSmFWOUlXUGNGUjF4U0NMTXVlN0piY1RJZjJILVp3cEJF?oc=5\" target=\"_blank\">トヨタ車体の1人乗りEVコムス、生産終了へ｜価格96万円〜、代わりの車は</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">トランスカー</font>",
+            "site_name": "トランスカー"
+        },
+        {
+            "id": 977910,
+            "title": "【特集】転換期を迎えるベトナム自動車市場、EVシフトと中国勢の攻勢［会員限定］ - VIETJOベトナムニュース",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84SF9pVGVBdW5IRTVuQnRvTWdpRk1jaDVyb3FuaEFYdHhzM29aVDZDelVjc0ctUzBQUUdiQlJLd2RsakplbXNSQlQyNk1QSHZUYlU3bFdyeThMNWxLX0ltY0VVaw?oc=5",
+            "published": "Tue, 29 Dec 2026 05:29:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE84SF9pVGVBdW5IRTVuQnRvTWdpRk1jaDVyb3FuaEFYdHhzM29aVDZDelVjc0ctUzBQUUdiQlJLd2RsakplbXNSQlQyNk1QSHZUYlU3bFdyeThMNWxLX0ltY0VVaw?oc=5\" target=\"_blank\">【特集】転換期を迎えるベトナム自動車市場、EVシフトと中国勢の攻勢［会員限定］</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VIETJOベトナムニュース</font>",
+            "site_name": "VIETJOベトナムニュース"
+        },
+        {
+            "id": 419527,
+            "title": "メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ【EV総合研究所リアルEVライフ：エピソード7】（THE EV TIMES） | 自動車情報・ニュース - carview!",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWRqaHBseU00NTAzaHE5Wm53NHE2LTVlcHR1cEY4Rk9zVl9MRWVvX0NqUmNwdUl5S21NR1BrQmhDMVpHM0I4cWY5eXc4Tl9UT2RDUGFCaTRGVHB1dlY4M0xmUkxsZ3RGMGpidVNHQVZFVnZaUDVJT3pYb1VEVEJETnJOVlduTTBn?oc=5",
+            "published": "Tue, 29 Dec 2026 02:40:14 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYWRqaHBseU00NTAzaHE5Wm53NHE2LTVlcHR1cEY4Rk9zVl9MRWVvX0NqUmNwdUl5S21NR1BrQmhDMVpHM0I4cWY5eXc4Tl9UT2RDUGFCaTRGVHB1dlY4M0xmUkxsZ3RGMGpidVNHQVZFVnZaUDVJT3pYb1VEVEJETnJOVlduTTBn?oc=5\" target=\"_blank\">メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ【EV総合研究所リアルEVライフ：エピソード7】（THE EV TIMES） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+            "site_name": "carview!"
+        },
+        {
+            "id": 25923,
+            "title": "スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】 - モーターファン",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YWHIxQ245RjhTSHM5TjNJanBFMjFQQVg3d0FMd1h2cDFCYVdNSE15cnlZX2JhenM1Ql9OTEQ0ZldVYUcyMDBCLXNSeFhDUQ?oc=5",
+            "published": "Tue, 29 Dec 2026 03:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YWHIxQ245RjhTSHM5TjNJanBFMjFQQVg3d0FMd1h2cDFCYVdNSE15cnlZX2JhenM1Ql9OTEQ0ZldVYUcyMDBCLXNSeFhDUQ?oc=5\" target=\"_blank\">スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
+            "site_name": "モーターファン"
+        },
+        {
+            "id": 962688,
+            "title": "フォルクスワーゲン アップ！がEVで復活、車名はID. アップ｜欧州で2027年発売 - トランスカー",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX3NVYWFxZ2VoV3lNMF9OQlM4QnhHQ3ZNeElVU3N4TjhjNUpoX2hqVFVSdlBadVc2eG8yVTdnN01YVkNmUEJUTzM5SnlMMmpGQVRGUVdXZFY1bE5iY1lNLVV3dw?oc=5",
+            "published": "Tue, 29 Dec 2026 13:53:15 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZX3NVYWFxZ2VoV3lNMF9OQlM4QnhHQ3ZNeElVU3N4TjhjNUpoX2hqVFVSdlBadVc2eG8yVTdnN01YVkNmUEJUTzM5SnlMMmpGQVRGUVdXZFY1bE5iY1lNLVV3dw?oc=5\" target=\"_blank\">フォルクスワーゲン アップ！がEVで復活、車名はID. アップ｜欧州で2027年発売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">トランスカー</font>",
+            "site_name": "トランスカー"
+        },
+        {
+            "id": 502604,
+            "title": "テラチャージ、ミスターマックスでEV急速充電器を稼働…東京・熊本・大分・宮崎の4店舗に (レスポンス) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjFmbkF6VlBlQjMzZ29VUExwVVBNbi1aS2hSSVlnZGdzVjE3aTRWdzE2SjV2d0s1d3FIYkZKY3MtZHlzcC1qVUViTVpyZ3dxZkpGYjBzUzRPbmdxOTVGa1N0THo4SG16Y1ZNVk1HUFJWcFlKQnYzUG9wOE44SWFVZXlUN21JZzYtamVHMG5B?oc=5",
+            "published": "Tue, 29 Dec 2026 03:15:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjFmbkF6VlBlQjMzZ29VUExwVVBNbi1aS2hSSVlnZGdzVjE3aTRWdzE2SjV2d0s1d3FIYkZKY3MtZHlzcC1qVUViTVpyZ3dxZkpGYjBzUzRPbmdxOTVGa1N0THo4SG16Y1ZNVk1HUFJWcFlKQnYzUG9wOE44SWFVZXlUN21JZzYtamVHMG5B?oc=5\" target=\"_blank\">テラチャージ、ミスターマックスでEV急速充電器を稼働…東京・熊本・大分・宮崎の4店舗に (レスポンス)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 22577,
+            "title": "EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に - 千葉テレビ放送株式会社",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwaEdna2xuV3ZIanhmQXNjRWZ0WVV2TTBTeTdQV1BVaG5RS21VSS1xWFRJVHl5NGYwYWJIT0FvNE1FekhmVWlHTHlGNHNGWnl4UEE1dGhwNTR2dmRrVm9J?oc=5",
+            "published": "Tue, 29 Dec 2026 06:39:14 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwaEdna2xuV3ZIanhmQXNjRWZ0WVV2TTBTeTdQV1BVaG5RS21VSS1xWFRJVHl5NGYwYWJIT0FvNE1FekhmVWlHTHlGNHNGWnl4UEE1dGhwNTR2dmRrVm9J?oc=5\" target=\"_blank\">EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">千葉テレビ放送株式会社</font>",
+            "site_name": "千葉テレビ放送株式会社"
+        },
+        {
+            "id": 208302,
+            "title": "万博輸送を担ったEVバス 大阪メトロが“自社負担”で完全破棄へ製造元の破産で「バスの墓場」に - carview!",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU8yVlZRdmp0anZLS1J6S2dOaVo2ZDRBZ19OSENERGVpNHZHVzBCWlZIcVZNTjVRVFd6Uk1zbHR1OE1ZQl9sM3JWS0ZKdE9fcHNEa2lFMDZkUXQ2cGg4Vy14endwd2g4WjdVSnVOSElIakRrNUZ4bjljaUFWZkgtb1o0TURaYlc5WG1GSE5QSXJXLUZhbDRN?oc=5",
+            "published": "Tue, 29 Dec 2026 04:12:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU8yVlZRdmp0anZLS1J6S2dOaVo2ZDRBZ19OSENERGVpNHZHVzBCWlZIcVZNTjVRVFd6Uk1zbHR1OE1ZQl9sM3JWS0ZKdE9fcHNEa2lFMDZkUXQ2cGg4Vy14endwd2g4WjdVSnVOSElIakRrNUZ4bjljaUFWZkgtb1o0TURaYlc5WG1GSE5QSXJXLUZhbDRN?oc=5\" target=\"_blank\">万博輸送を担ったEVバス 大阪メトロが“自社負担”で完全破棄へ製造元の破産で「バスの墓場」に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
+            "site_name": "carview!"
+        },
+        {
+            "id": 427207,
+            "title": "【湯河原町】ターンパイク箱根スカイラウンジのEV充電器、1月2日午後に利用休止 - 湘南人",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5OG15eXdONkVkTURwZl9aQUprNEdVaHJzdWF4eFNBV2l2ZFNMSmdhcWpMOS1sVWVHbnlPNXg0cVpQbzNjVUhmREJHVU1kOUF6Y2FqS0ttYTg5TmNYZnlBa2lYQ0V3dEY4R3c?oc=5",
+            "published": "Mon, 28 Dec 2026 22:55:25 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFA5OG15eXdONkVkTURwZl9aQUprNEdVaHJzdWF4eFNBV2l2ZFNMSmdhcWpMOS1sVWVHbnlPNXg0cVpQbzNjVUhmREJHVU1kOUF6Y2FqS0ttYTg5TmNYZnlBa2lYQ0V3dEY4R3c?oc=5\" target=\"_blank\">【湯河原町】ターンパイク箱根スカイラウンジのEV充電器、1月2日午後に利用休止</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">湘南人</font>",
+            "site_name": "湘南人"
+        },
+        {
+            "id": 907541,
+            "title": "万博輸送を担ったEVバス 大阪メトロが“自社負担”で完全破棄へ製造元の破産で「バスの墓場」に - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFZxdnU3cXVwQlozRnBKYmZUWklmNldjUmh2X042YVJUaHR2LTUwS3pNLUZyZzE5R2trWjVFTkgyVFVYd3pDUW5oVEZ4dWJvZmdlbzRvMm5LQ2ZkdndHMkhVMkdzcWsyeHA5cGhhOGFTN2ZRc0dYSS1ZOFRVY1BXdmcteld0cF9LNVEyUXN3?oc=5",
+            "published": "Tue, 29 Dec 2026 04:12:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFZxdnU3cXVwQlozRnBKYmZUWklmNldjUmh2X042YVJUaHR2LTUwS3pNLUZyZzE5R2trWjVFTkgyVFVYd3pDUW5oVEZ4dWJvZmdlbzRvMm5LQ2ZkdndHMkhVMkdzcWsyeHA5cGhhOGFTN2ZRc0dYSS1ZOFRVY1BXdmcteld0cF9LNVEyUXN3?oc=5\" target=\"_blank\">万博輸送を担ったEVバス 大阪メトロが“自社負担”で完全破棄へ製造元の破産で「バスの墓場」に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
         },
         {
             "id": 904705,
@@ -851,20 +275,84 @@
             "site_name": "BigGo ファイナンス"
         },
         {
-            "id": 207590,
-            "title": "メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ【EV総合研究所リアルEVライフ：エピソード7】 - THE EV TIMES | ニュースを、ライフへ。EVを、もっと身近で、もっと楽しい存在 - THE EV TIMES",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbFF6X2RRMzdDZV9iSkxXQW4wZUNxRGxjN2xtLUJHRWJ4bHduMkx0T2xQZzcyNjgtUmU5b0F2MVJoQ3JzckdmdTJYQVByeUk?oc=5",
-            "published": "Tue, 29 Dec 2026 02:46:45 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WbFF6X2RRMzdDZV9iSkxXQW4wZUNxRGxjN2xtLUJHRWJ4bHduMkx0T2xQZzcyNjgtUmU5b0F2MVJoQ3JzckdmdTJYQVByeUk?oc=5\" target=\"_blank\">メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ【EV総合研究所リアルEVライフ：エピソード7】 - THE EV TIMES | ニュースを、ライフへ。EVを、もっと身近で、もっと楽しい存在</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">THE EV TIMES</font>",
-            "site_name": "THE EV TIMES"
+            "id": 649442,
+            "title": "中国、2027年に向けEV・新エネルギー車の「以旧換新」支援を強化 - 中国経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sUXRnM3JZb25BSXRIdktDVU4wRGNWcEZNbkNLWlkxYkpnc1BFQmptSEFndGVDRThPdTREX0RHbzR4eDh4MjBCZGdNWQ?oc=5",
+            "published": "Tue, 29 Dec 2026 11:13:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1sUXRnM3JZb25BSXRIdktDVU4wRGNWcEZNbkNLWlkxYkpnc1BFQmptSEFndGVDRThPdTREX0RHbzR4eDh4MjBCZGdNWQ?oc=5\" target=\"_blank\">中国、2027年に向けEV・新エネルギー車の「以旧換新」支援を強化</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">中国経済新聞</font>",
+            "site_name": "中国経済新聞"
         },
         {
-            "id": 482649,
-            "title": "中国車メーカーのEU関税回避策：スペインでEV生産 - WSJ",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORElsOHJzNjNyR3hCcFZzRUsxWUpNRmtKRGkxblk0LXNuWVZMbUdsZFFlRkR5NXljRTJXcng2Y0Z2Q1FyVzk4X1VkbGJfa1VSUzVBTmhlQ1E1c0ZHVzZ5aWJ6VEFhbFdFVG10SlI1TUhBalUtV2YtMWVfZHRuNUhxQnpxalRvTTJjWGRJQWRSSkszQk1ndi1Manh3dUx3TXJ3T3pxTVp5QVRqQW9sMGc?oc=5",
-            "published": "Tue, 29 Dec 2026 03:23:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxORElsOHJzNjNyR3hCcFZzRUsxWUpNRmtKRGkxblk0LXNuWVZMbUdsZFFlRkR5NXljRTJXcng2Y0Z2Q1FyVzk4X1VkbGJfa1VSUzVBTmhlQ1E1c0ZHVzZ5aWJ6VEFhbFdFVG10SlI1TUhBalUtV2YtMWVfZHRuNUhxQnpxalRvTTJjWGRJQWRSSkszQk1ndi1Manh3dUx3TXJ3T3pxTVp5QVRqQW9sMGc?oc=5\" target=\"_blank\">中国車メーカーのEU関税回避策：スペインでEV生産</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-            "site_name": "WSJ"
+            "id": 780670,
+            "title": "EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 (週プレNEWS) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGw4a01XQjNuUnFIWEk2ejJRY2ZsVjFXbHQwZ3BmN1AzQ0JXelJ4Q0xDd29WQ3NHUVExQ3ZmWkxFNURic3dTbC1pV3d2ZzFvX29oY1VXVWtSbTFjNEtPdUNvQWFMRVBqSWVPZXJ0S25aOFhyaVRSckZwLXhhZGZLVGpoaG90VXNxNTgxRUNB?oc=5",
+            "published": "Mon, 28 Dec 2026 23:12:47 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGw4a01XQjNuUnFIWEk2ejJRY2ZsVjFXbHQwZ3BmN1AzQ0JXelJ4Q0xDd29WQ3NHUVExQ3ZmWkxFNURic3dTbC1pV3d2ZzFvX29oY1VXVWtSbTFjNEtPdUNvQWFMRVBqSWVPZXJ0S25aOFhyaVRSckZwLXhhZGZLVGpoaG90VXNxNTgxRUNB?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 (週プレNEWS)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 235570,
+            "title": "同じEVなのになぜ補助金に大差？BYDの事例で読み解く日本の制度【再掲】 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3FzYWdUNVBnS2VGUC1HWDJEaWpTMGEyLXpDZkRDTGpyQTRfakdmWXdxaDF5aWF1ZGh4cFlfSGZ1bkZLNjlCUUNSSHNTV0lHSU9FS3VqYmdfcGphZnpPZG9KT1hZemJtR0ZkMXZ6cENsUlFmQXh6TFoxc2dCajBjODlxQ1QzRGItT1JrQmNB?oc=5",
+            "published": "Tue, 29 Dec 2026 01:23:37 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3FzYWdUNVBnS2VGUC1HWDJEaWpTMGEyLXpDZkRDTGpyQTRfakdmWXdxaDF5aWF1ZGh4cFlfSGZ1bkZLNjlCUUNSSHNTV0lHSU9FS3VqYmdfcGphZnpPZG9KT1hZemJtR0ZkMXZ6cENsUlFmQXh6TFoxc2dCajBjODlxQ1QzRGItT1JrQmNB?oc=5\" target=\"_blank\">同じEVなのになぜ補助金に大差？BYDの事例で読み解く日本の制度【再掲】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 903748,
+            "title": "静岡雙葉高生のマシン、聖地鈴鹿で躍動 知識ゼロから手作りEVレース挑戦 工業高や社会人と渡り合う - 静岡新聞DIGITAL",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ROHFlQlhaOXNpcVhwS2g1WXlCUHNHX3dGTGVNRU1rdFY3WXRZOS1kN0hoczVjMG1WbVFxRHhiTUtOamM3aXVJMEpoemNwZw?oc=5",
+            "published": "Tue, 29 Dec 2026 11:15:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ROHFlQlhaOXNpcVhwS2g1WXlCUHNHX3dGTGVNRU1rdFY3WXRZOS1kN0hoczVjMG1WbVFxRHhiTUtOamM3aXVJMEpoemNwZw?oc=5\" target=\"_blank\">静岡雙葉高生のマシン、聖地鈴鹿で躍動 知識ゼロから手作りEVレース挑戦 工業高や社会人と渡り合う</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">静岡新聞DIGITAL</font>",
+            "site_name": "静岡新聞DIGITAL"
+        },
+        {
+            "id": 394444,
+            "title": "EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に - au Webポータル",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1QTJRRUMzY3FjTzFjOFBvX2M4ZnV4RWhIdnJ3VnpkOTJwNER6RktHZkNqNXU0SVNZS091RHFJdVV2aHlsTjZiUWZzcUV0cDhUUlJNVEl3dVJ5eEVEZVpOV0VkTXhGaHdDUzQtYzl3?oc=5",
+            "published": "Tue, 29 Dec 2026 06:06:18 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFA1QTJRRUMzY3FjTzFjOFBvX2M4ZnV4RWhIdnJ3VnpkOTJwNER6RktHZkNqNXU0SVNZS091RHFJdVV2aHlsTjZiUWZzcUV0cDhUUlJNVEl3dVJ5eEVEZVpOV0VkTXhGaHdDUzQtYzl3?oc=5\" target=\"_blank\">EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
+            "site_name": "au Webポータル"
+        },
+        {
+            "id": 262278,
+            "title": "BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初 - au Webポータル",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qV2VCQndMU3JDbkZNM1FBU29ndXdqN1Z4NEhERzNfaFNzckFlZ3pnY3NjWEZHNXBadzlXaDROcTBfeWlUYkVDVHJFOFM4TkNfUDdOLUJYVlNzQjBibkdPc25FcnhpQVpGbTljaWJ3?oc=5",
+            "published": "Tue, 29 Dec 2026 04:18:25 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9qV2VCQndMU3JDbkZNM1FBU29ndXdqN1Z4NEhERzNfaFNzckFlZ3pnY3NjWEZHNXBadzlXaDROcTBfeWlUYkVDVHJFOFM4TkNfUDdOLUJYVlNzQjBibkdPc25FcnhpQVpGbTljaWJ3?oc=5\" target=\"_blank\">BYD AUTO 金沢、EV急速充電器「FLASH」2基設置へ…BYD AUTO店舗では初</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
+            "site_name": "au Webポータル"
+        },
+        {
+            "id": 133399,
+            "title": "スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】 (MotorFan) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHdyTnZDbWJLOWw0NlZLbVE5VjJ5SVZHdWxyLXd5Mk9CMXBRZ1JIXy05ZkRlOHZnT2h4akdBVUlKWlcyVzZyNC1tV0Z2OTFtY1RGVGtUS1hKNlB1T2ZFSEduUFFFWnF0TE9DdDB2bF9wLUpJQm1OWHZ3MDZZREwwSDViNmxJdUZqMDljcGJ3?oc=5",
+            "published": "Tue, 29 Dec 2026 03:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHdyTnZDbWJLOWw0NlZLbVE5VjJ5SVZHdWxyLXd5Mk9CMXBRZ1JIXy05ZkRlOHZnT2h4akdBVUlKWlcyVzZyNC1tV0Z2OTFtY1RGVGtUS1hKNlB1T2ZFSEduUFFFWnF0TE9DdDB2bF9wLUpJQm1OWHZ3MDZZREwwSDViNmxJdUZqMDljcGJ3?oc=5\" target=\"_blank\">スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】 (MotorFan)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 739675,
+            "title": "テラチャージ、ミスターマックスでEV急速充電器を稼働…東京・熊本・大分・宮崎の4店舗に 1枚目の写真・画像 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWJPUkpkeHA1SklVMTdEaU5ocTFFaGVvVjJ3a3haaFRUUTNKZXJqS2c5d3hhTkF6NUp0cXo1NEtpZGdCMFFrUE9xSjRtUzI5LTl3ZjU5Z2w4LUFxTkNBbzhTcjRSY0l6M0FnekhQRnY0TzQyOUNybUpvdGE5dVpEQTA3ajZCUHRMWFhGRHd5VQ?oc=5",
+            "published": "Tue, 29 Dec 2026 03:15:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWJPUkpkeHA1SklVMTdEaU5ocTFFaGVvVjJ3a3haaFRUUTNKZXJqS2c5d3hhTkF6NUp0cXo1NEtpZGdCMFFrUE9xSjRtUzI5LTl3ZjU5Z2w4LUFxTkNBbzhTcjRSY0l6M0FnekhQRnY0TzQyOUNybUpvdGE5dVpEQTA3ajZCUHRMWFhGRHd5VQ?oc=5\" target=\"_blank\">テラチャージ、ミスターマックスでEV急速充電器を稼働…東京・熊本・大分・宮崎の4店舗に 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 188327,
+            "title": "軽EVの国の補助金、補助後の最安はスズキ e SKYの「167万円」で日産サクラは199万600円。2027年度予算案の補助額を5車種で比べた - LIMO | くらしとお金の経済メディア",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPSzZraFhzMmtaMU1oZnlJVVdJenBQMDZQOHNwSFNIWDRJS2l6Xy1HUWJCMkp2b1NiN1F1M3pkcGJCNVZvZ0V2U3E2V2I?oc=5",
+            "published": "Tue, 29 Dec 2026 09:29:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPSzZraFhzMmtaMU1oZnlJVVdJenBQMDZQOHNwSFNIWDRJS2l6Xy1HUWJCMkp2b1NiN1F1M3pkcGJCNVZvZ0V2U3E2V2I?oc=5\" target=\"_blank\">軽EVの国の補助金、補助後の最安はスズキ e SKYの「167万円」で日産サクラは199万600円。2027年度予算案の補助額を5車種で比べた</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIMO | くらしとお金の経済メディア</font>",
+            "site_name": "LIMO | くらしとお金の経済メディア"
+        },
+        {
+            "id": 391587,
+            "title": "新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発（レスポンス） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVWY1SDRXTzRXQjhWUDNYa0NWeXRfNWxuLUpsekZpV3FCT3BEOGZGMjhHaTJTTmVDRVJuMV9PZFVPX3p3aDRVXzlqcl9majN5RUp4TEgzZHdMenZ1cllqRlh1NXJtV0FWcGJ1WlhDWEZWd0pLVFhsNmxFR0lHd2c?oc=5",
+            "published": "Mon, 28 Dec 2026 22:00:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVWY1SDRXTzRXQjhWUDNYa0NWeXRfNWxuLUpsekZpV3FCT3BEOGZGMjhHaTJTTmVDRVJuMV9PZFVPX3p3aDRVXzlqcl9majN5RUp4TEgzZHdMenZ1cllqRlh1NXJtV0FWcGJ1WlhDWEZWd0pLVFhsNmxFR0lHd2c?oc=5\" target=\"_blank\">新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発（レスポンス）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
         },
         {
             "id": 102712,
@@ -875,12 +363,20 @@
             "site_name": "静岡新聞DIGITAL"
         },
         {
-            "id": 517604,
-            "title": "フォロフライの商用EV「F11VS」、初の自治体導入 福岡県広川町へ寄贈、災害時は避難所の電源に - LIGARE（リガーレ）",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVEI4cXZqVV9fcVkwZnh6bmZtTjc2OFYwNEVRaTlLLV8tRXpGSHdiYzJrU2h2XzBWRWdiN3RRY05kS2Y0R0laa2lhY2h5SklVNVNDMTF3?oc=5",
-            "published": "Mon, 28 Dec 2026 23:50:04 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BVEI4cXZqVV9fcVkwZnh6bmZtTjc2OFYwNEVRaTlLLV8tRXpGSHdiYzJrU2h2XzBWRWdiN3RRY05kS2Y0R0laa2lhY2h5SklVNVNDMTF3?oc=5\" target=\"_blank\">フォロフライの商用EV「F11VS」、初の自治体導入 福岡県広川町へ寄贈、災害時は避難所の電源に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LIGARE（リガーレ）</font>",
-            "site_name": "LIGARE（リガーレ）"
+            "id": 987768,
+            "title": "EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に - Infoseek",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MaUstY0xRdlRHQzk3TFNUVmFaRUtRY3pLTXp2bmFRUzF2b3g3aUlERkRkVDlpVmNzOEM2ZmwzU1RPdDhiZktxMlpBRUVuZnIyOGhQTjAyWEZhankteDVz0gFkQVVfeXFMTjJiejVvMzJhS1dWY2hCMWYzTjZFR2R4X3h0SVp1NXhXVGU4cTVGX3R2R09peXpNVzk2RHlNalJ0REx6bU9KNnJlNDNOQ2VhS1lQWHZjYVllSnUtWmthbDEzVUpiZA?oc=5",
+            "published": "Tue, 29 Dec 2026 06:26:18 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5MaUstY0xRdlRHQzk3TFNUVmFaRUtRY3pLTXp2bmFRUzF2b3g3aUlERkRkVDlpVmNzOEM2ZmwzU1RPdDhiZktxMlpBRUVuZnIyOGhQTjAyWEZhankteDVz0gFkQVVfeXFMTjJiejVvMzJhS1dWY2hCMWYzTjZFR2R4X3h0SVp1NXhXVGU4cTVGX3R2R09peXpNVzk2RHlNalJ0REx6bU9KNnJlNDNOQ2VhS1lQWHZjYVllSnUtWmthbDEzVUpiZA?oc=5\" target=\"_blank\">EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+            "site_name": "Infoseek"
+        },
+        {
+            "id": 568569,
+            "title": "転換期を迎えるベトナム自動車市場、EVシフトと中国勢の攻勢 - Viet-kabu.com",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WUR5UVFZYmQxNk1hbFpfcW0tQ2ZTVzBTM2dBVTFNWlliQ0tNUmRZcTV5OHFXdl9jRDBEX2xtYWdkMlpVX2o2YkZDRW9oa1JkWGFjSU1INTEwZnVFQkFaZzB5VHpTUzR1?oc=5",
+            "published": "Tue, 29 Dec 2026 05:29:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WUR5UVFZYmQxNk1hbFpfcW0tQ2ZTVzBTM2dBVTFNWlliQ0tNUmRZcTV5OHFXdl9jRDBEX2xtYWdkMlpVX2o2YkZDRW9oa1JkWGFjSU1INTEwZnVFQkFaZzB5VHpTUzR1?oc=5\" target=\"_blank\">転換期を迎えるベトナム自動車市場、EVシフトと中国勢の攻勢</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Viet-kabu.com</font>",
+            "site_name": "Viet-kabu.com"
         },
         {
             "id": 921677,
@@ -891,35 +387,27 @@
             "site_name": "CAR CARE PLUS"
         },
         {
-            "id": 441147,
-            "title": "欧州製ＥＶ優遇 ＥＵ、日韓部品巡り対立 - 読売新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKc2tGWG5RY19PSUJTaTUxakFfZWt2V3dWekNncWdrTlJpTXd2OFpFeHVUWXpiSFg2UlB0MlpUTm1CdnZPYm5LbUFGbmFwQm16ZHFDNTZlTm4yRE81RC1ucDlkdHE?oc=5",
-            "published": "Mon, 28 Dec 2026 20:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKc2tGWG5RY19PSUJTaTUxakFfZWt2V3dWekNncWdrTlJpTXd2OFpFeHVUWXpiSFg2UlB0MlpUTm1CdnZPYm5LbUFGbmFwQm16ZHFDNTZlTm4yRE81RC1ucDlkdHE?oc=5\" target=\"_blank\">欧州製ＥＶ優遇 ＥＵ、日韓部品巡り対立</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
-            "site_name": "読売新聞"
+            "id": 572209,
+            "title": "インテリジェントEVプラットフォームの世界市場（2026年～2032年）、市場規模（バッテリー式電気自動車、ハイブリッド電気自動車）・分析レポートを発表 - アットプレス",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fRTFFSjRDb2xuT0FfMjEwaHRqM3k2ak43UzBxc2pvXzVoRHV1UmItVEcxMUdzVkRIeTk1NVdVX2w1dlpmM1M1bk9uQl81d1U?oc=5",
+            "published": "Tue, 29 Dec 2026 06:30:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fRTFFSjRDb2xuT0FfMjEwaHRqM3k2ak43UzBxc2pvXzVoRHV1UmItVEcxMUdzVkRIeTk1NVdVX2w1dlpmM1M1bk9uQl81d1U?oc=5\" target=\"_blank\">インテリジェントEVプラットフォームの世界市場（2026年～2032年）、市場規模（バッテリー式電気自動車、ハイブリッド電気自動車）・分析レポートを発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アットプレス</font>",
+            "site_name": "アットプレス"
         },
         {
-            "id": 692294,
-            "title": "EV急速充電器「FLASH」が全47都道府県で稼働。12月28日（月）の沖縄県での稼働開始により、北海道から沖縄まで“会員登録なしで使える”急速充電を全国に - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBZd2toZVRuMVlfNnFOSzZMUnhwSzdLYmJ6YmlURk8ycFYxMm00c1p3VWdZSkJOZ0tVdUZEeXFQZUJqd0lCb1g1NlNQTmNJbEFORnNfSDR5bDdzdFNENFpzeV9NdTlyMEd5b1Fn?oc=5",
-            "published": "Tue, 29 Dec 2026 01:30:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBZd2toZVRuMVlfNnFOSzZMUnhwSzdLYmJ6YmlURk8ycFYxMm00c1p3VWdZSkJOZ0tVdUZEeXFQZUJqd0lCb1g1NlNQTmNJbEFORnNfSDR5bDdzdFNENFpzeV9NdTlyMEd5b1Fn?oc=5\" target=\"_blank\">EV急速充電器「FLASH」が全47都道府県で稼働。12月28日（月）の沖縄県での稼働開始により、北海道から沖縄まで“会員登録なしで使える”急速充電を全国に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-            "site_name": "PR TIMES"
+            "id": 746326,
+            "title": "テラチャージ、ミスターマックスでEV急速充電器を稼働…東京・熊本・大分・宮崎の4店舗に 2枚目の写真・画像 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFdaelVyLUw4Q05TU3AzLVFwbjg1V3pMSVhJMVR0R01GaUg5ekRsQ2VhanMwbW1VMldUNjQ5bnhXWDlnSk1STnV6YUpLZTI3eXQ1aHA1U1czNWlNRW9pSUFLNGlrNlluMUEtUUJPV3ZqeDBxS2tTUFU2Rng3TGNPTGtvUTB3b1BGM2poNzVwWEdqTkMyLUR1bnBZWUt0ZWRIV3BmdDljenIwNWNVTUpKS21xallpWUdrMmVIT29taGdzdmRfdTdDWHN0TlNSWm8?oc=5",
+            "published": "Tue, 29 Dec 2026 03:15:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPeFdaelVyLUw4Q05TU3AzLVFwbjg1V3pMSVhJMVR0R01GaUg5ekRsQ2VhanMwbW1VMldUNjQ5bnhXWDlnSk1STnV6YUpLZTI3eXQ1aHA1U1czNWlNRW9pSUFLNGlrNlluMUEtUUJPV3ZqeDBxS2tTUFU2Rng3TGNPTGtvUTB3b1BGM2poNzVwWEdqTkMyLUR1bnBZWUt0ZWRIV3BmdDljenIwNWNVTUpKS21xallpWUdrMmVIT29taGdzdmRfdTdDWHN0TlNSWm8?oc=5\" target=\"_blank\">テラチャージ、ミスターマックスでEV急速充電器を稼働…東京・熊本・大分・宮崎の4店舗に 2枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
         },
         {
-            "id": 564278,
-            "title": "EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感（週プレNEWS） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeE42OFRpYnFQRkF2TDRnN095RjZMYVkwYmZrX0xiVUJLSlZlQ3NBVl9laXVaNTBKeTVmVFo0X1VUYWpZTGsxd1NLWTVnZllnd0xpUEdDNllyZFB5cmxKTFdDckxVc20wcDNyZkRkekc2NTNSaVBWb2c3V3VYU21BWmt3VFlWZnlF?oc=5",
-            "published": "Mon, 28 Dec 2026 23:12:47 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeE42OFRpYnFQRkF2TDRnN095RjZMYVkwYmZrX0xiVUJLSlZlQ3NBVl9laXVaNTBKeTVmVFo0X1VUYWpZTGsxd1NLWTVnZllnd0xpUEdDNllyZFB5cmxKTFdDckxVc20wcDNyZkRkekc2NTNSaVBWb2c3V3VYU21BWmt3VFlWZnlF?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感（週プレNEWS）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
-        },
-        {
-            "id": 391587,
-            "title": "新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発（レスポンス） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVWY1SDRXTzRXQjhWUDNYa0NWeXRfNWxuLUpsekZpV3FCT3BEOGZGMjhHaTJTTmVDRVJuMV9PZFVPX3p3aDRVXzlqcl9majN5RUp4TEgzZHdMenZ1cllqRlh1NXJtV0FWcGJ1WlhDWEZWd0pLVFhsNmxFR0lHd2c?oc=5",
-            "published": "Mon, 28 Dec 2026 22:11:25 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZVWY1SDRXTzRXQjhWUDNYa0NWeXRfNWxuLUpsekZpV3FCT3BEOGZGMjhHaTJTTmVDRVJuMV9PZFVPX3p3aDRVXzlqcl9majN5RUp4TEgzZHdMenZ1cllqRlh1NXJtV0FWcGJ1WlhDWEZWd0pLVFhsNmxFR0lHd2c?oc=5\" target=\"_blank\">新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発（レスポンス）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "id": 76736,
+            "title": "米当局、テスラ車370万台調査 電動ドア不具合、対象拡大（時事通信） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DUFJ5T3BpZnUwR3Q2d1NnZWIzOVNIMlVDX3lnUF80eUN3RHFhdWx5VERxWTJDdnc1b0JnUXlTNjRTajZXRGpWckZ6RE5PT2lTMW9NU0xweHd0ang0S0tIM1UtM0ZrU3hkTXpiVm9EdEJvVHIxZWhCdG9SMGJwZU0?oc=5",
+            "published": "Tue, 29 Dec 2026 13:14:27 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5DUFJ5T3BpZnUwR3Q2d1NnZWIzOVNIMlVDX3lnUF80eUN3RHFhdWx5VERxWTJDdnc1b0JnUXlTNjRTajZXRGpWckZ6RE5PT2lTMW9NU0xweHd0ang0S0tIM1UtM0ZrU3hkTXpiVm9EdEJvVHIxZWhCdG9SMGJwZU0?oc=5\" target=\"_blank\">米当局、テスラ車370万台調査 電動ドア不具合、対象拡大（時事通信）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
             "site_name": "Yahoo!ニュース"
         },
         {
@@ -931,6 +419,102 @@
             "site_name": "Yahoo!ニュース"
         },
         {
+            "id": 808466,
+            "title": "EVの充電は夜より昼がお得になることも!? 電力事情に合わせて充電時間を自動調整する新サービスとは？ - DXマガジン",
+            "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QSzhHRXA5V0NwTkwydTdmcnBIUnZhMnBTc1g5Y0YyTTBGeC1aQ25zYmRHQjF5OWk5RlFLZERjbjVtYlZPLWxqb0hR?oc=5",
+            "published": "Mon, 28 Dec 2026 20:57:47 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE5QSzhHRXA5V0NwTkwydTdmcnBIUnZhMnBTc1g5Y0YyTTBGeC1aQ25zYmRHQjF5OWk5RlFLZERjbjVtYlZPLWxqb0hR?oc=5\" target=\"_blank\">EVの充電は夜より昼がお得になることも!? 電力事情に合わせて充電時間を自動調整する新サービスとは？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DXマガジン</font>",
+            "site_name": "DXマガジン"
+        },
+        {
+            "id": 232786,
+            "title": "世界初「観音開きスライドドア」搭載ミニバンが凄い！ 全長4.6m超えボディに「めちゃ広ッ室内」実現！ アレンジできる\"電動回転シート\"＆便利な冷蔵庫も装備したジーカー「MIX」中国モデルとは - くるまのニュース",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fZ3NkRjdoOWotWC00Vnc3YTEyWU1YR2pwYWNUZGZvZS1WZG9yWVdVVnZYOXZ3dzlaZkxtLWZPS0hOTjdla3o2VWs3dw?oc=5",
+            "published": "Tue, 29 Dec 2026 11:10:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fZ3NkRjdoOWotWC00Vnc3YTEyWU1YR2pwYWNUZGZvZS1WZG9yWVdVVnZYOXZ3dzlaZkxtLWZPS0hOTjdla3o2VWs3dw?oc=5\" target=\"_blank\">世界初「観音開きスライドドア」搭載ミニバンが凄い！ 全長4.6m超えボディに「めちゃ広ッ室内」実現！ アレンジできる\"電動回転シート\"＆便利な冷蔵庫も装備したジーカー「MIX」中国モデルとは</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">くるまのニュース</font>",
+            "site_name": "くるまのニュース"
+        },
+        {
+            "id": 435539,
+            "title": "画像 | V10エンジン音まで鳴る！ レクサス新型6人乗りEV｢TZ｣がただのファミリーカーじゃなかったワケ - 東洋経済オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUllOLXhHeWRmTUEwRFVoWnhHdFhrMktaaW1la2NWSHJHVzNJSUZFcmdYMEVodzhKdHZJdzl4ZHluSkRZLUF1cHZYM3dlaVp2dTI2X0M1TEJ5WUNrbnRZ?oc=5",
+            "published": "Tue, 29 Dec 2026 05:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUllOLXhHeWRmTUEwRFVoWnhHdFhrMktaaW1la2NWSHJHVzNJSUZFcmdYMEVodzhKdHZJdzl4ZHluSkRZLUF1cHZYM3dlaVp2dTI2X0M1TEJ5WUNrbnRZ?oc=5\" target=\"_blank\">画像 | V10エンジン音まで鳴る！ レクサス新型6人乗りEV｢TZ｣がただのファミリーカーじゃなかったワケ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
+            "site_name": "東洋経済オンライン"
+        },
+        {
+            "id": 593241,
+            "title": "EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 - au Webポータル",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSXZlajZZSXQ5WDNaRWdpWjI2VVBIS3AtckVoUmxlSldvUjFuaFF1bnNXcy1qemFlTWhLS2NXSmdqTk5XdENCVDl3SmttTWdSdDZyODZDZWsxOG1NZjhlRThHMmJXVzk3WjVacU1n?oc=5",
+            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSXZlajZZSXQ5WDNaRWdpWjI2VVBIS3AtckVoUmxlSldvUjFuaFF1bnNXcy1qemFlTWhLS2NXSmdqTk5XdENCVDl3SmttTWdSdDZyODZDZWsxOG1NZjhlRThHMmJXVzk3WjVacU1n?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
+            "site_name": "au Webポータル"
+        },
+        {
+            "id": 441147,
+            "title": "ＥＵが検討の欧州製ＥＶ優遇、日本と韓国の部品巡り加盟国内で意見が対立 - 読売新聞",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKc2tGWG5RY19PSUJTaTUxakFfZWt2V3dWekNncWdrTlJpTXd2OFpFeHVUWXpiSFg2UlB0MlpUTm1CdnZPYm5LbUFGbmFwQm16ZHFDNTZlTm4yRE81RC1ucDlkdHE?oc=5",
+            "published": "Mon, 28 Dec 2026 20:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKc2tGWG5RY19PSUJTaTUxakFfZWt2V3dWekNncWdrTlJpTXd2OFpFeHVUWXpiSFg2UlB0MlpUTm1CdnZPYm5LbUFGbmFwQm16ZHFDNTZlTm4yRE81RC1ucDlkdHE?oc=5\" target=\"_blank\">ＥＵが検討の欧州製ＥＶ優遇、日本と韓国の部品巡り加盟国内で意見が対立</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
+            "site_name": "読売新聞"
+        },
+        {
+            "id": 506345,
+            "title": "メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ（THE EV TIMES） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BU0JEeENOdHR3c0Zya3dIUjhMTERkckwtLV83SU9VNnBQM2RKT0xlU3Y3MHJpX0VCRTc1RzFqbklzQWZ0NGxreXB1QjBHdjNLeGU4LXZjTzJ0T1pFTVVINHg5SVIwWUZKazh3T25SQ1E4SzlFRHBPVlJqUzZYSXc?oc=5",
+            "published": "Tue, 29 Dec 2026 02:50:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9BU0JEeENOdHR3c0Zya3dIUjhMTERkckwtLV83SU9VNnBQM2RKT0xlU3Y3MHJpX0VCRTc1RzFqbklzQWZ0NGxreXB1QjBHdjNLeGU4LXZjTzJ0T1pFTVVINHg5SVIwWUZKazh3T25SQ1E4SzlFRHBPVlJqUzZYSXc?oc=5\" target=\"_blank\">メーカーの垣根を越えて声を枯らした一日！「X Takeover Japan 2026」にヒョンデオーナーズクラブとして出展して実感した、仲間と一緒に汗をかく楽しさ（THE EV TIMES）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 40873,
+            "title": "新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発 (レスポンス) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVFUTUNUelllcl9ZeEhMTmZVTFVGUTJSN0tGd05PR3lsMlBTNmY3QjRqVmoxTFdwN2dFVU1WdlIzT29RMFhQV3RGajVGak5xVEVBMGw3LXVlSU1WTE52SVlFWnRkUk9fOUpQM1pkN3dFbEVQbXRBSzJYYUVJTm95MVZrdndtelBvZUtSRGZB?oc=5",
+            "published": "Mon, 28 Dec 2026 23:27:21 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVFUTUNUelllcl9ZeEhMTmZVTFVGUTJSN0tGd05PR3lsMlBTNmY3QjRqVmoxTFdwN2dFVU1WdlIzT29RMFhQV3RGajVGak5xVEVBMGw3LXVlSU1WTE52SVlFWnRkUk9fOUpQM1pkN3dFbEVQbXRBSzJYYUVJTm95MVZrdndtelBvZUtSRGZB?oc=5\" target=\"_blank\">新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発 (レスポンス)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 739795,
+            "title": "EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。 - イザ！",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1taFV1TDNiRjVpRjc3UGJZd05qSFMyM0dzOHhSUjZpU2czWVo2R1BzWldvcWNSTnptVEJ6SklCeENJM0E1TEIyWkMydlpnRldyN3RYamdxdTViMHJ6UE9Ca2FTMFY3NXBtWEQ0LW5tTGJ5V05yMzRiY29B?oc=5",
+            "published": "Tue, 29 Dec 2026 02:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1taFV1TDNiRjVpRjc3UGJZd05qSFMyM0dzOHhSUjZpU2czWVo2R1BzWldvcWNSTnptVEJ6SklCeENJM0E1TEIyWkMydlpnRldyN3RYamdxdTViMHJ6UE9Ca2FTMFY3NXBtWEQ0LW5tTGJ5V05yMzRiY29B?oc=5\" target=\"_blank\">EVエコホーム、「かんたん自動見積」を全面リニューアル。個人情報の入力なしで、EV充電器・V2H（充放電システム）・蓄電池の概算金額と補助金適用後の目安をその場で表示。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">イザ！</font>",
+            "site_name": "イザ！"
+        },
+        {
+            "id": 582091,
+            "title": "EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に - ライブドアニュース",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94M2JCaFhPMGJRRFZFMDdBTGlNS1M2M2l4TGFMckh4Vl9IbGNobWFXVFRzWkRURTdCZmpYdDVhMmtxREpIdmdZLS1fbjhPeGV6Y1puWjhFcFdqUm9BeEJZ?oc=5",
+            "published": "Tue, 29 Dec 2026 06:26:18 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE94M2JCaFhPMGJRRFZFMDdBTGlNS1M2M2l4TGFMckh4Vl9IbGNobWFXVFRzWkRURTdCZmpYdDVhMmtxREpIdmdZLS1fbjhPeGV6Y1puWjhFcFdqUm9BeEJZ?oc=5\" target=\"_blank\">EV急速充電器「FLASH」が沖縄でも開始―設置拠点は全国350か所以上に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+            "site_name": "ライブドアニュース"
+        },
+        {
+            "id": 269797,
+            "title": "ラグジュアリーミニバンもEVの時代「メルセデス・ベンツ VLE」が生産開始「航続距離700km超」【動画】 - モーターファン",
+            "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNc0JPeHRCSFpyWHI0MlpfVTZtQkRPbXJYb2x3U0R4WXFjVW4wVW44NjdsMUtZTE1ZTVVKLTNxVmRrQnJvM3YwNnBHcjBSYzBvX1JfVVlXVVVCSXJOMXVRWGpjR2NQRGNrNkFzbnZmbUpsNDRVaTgzLTBranJxR1czTVZWNjB4VGJTTTUxQTBiWFBSNXZsYWROSlZfaUxHbXdnNmh1d2Z0YnJYU3RHSEJmZ1VzSkZhaC1tQVpEN2JmQ1U4VjhpemN5QWJZQUF0d1RyU3VqRllaMkxXbEU5YnpFUG1aNXYzLVo0OEY1VlRFa291ZFFqRElrd0RPT2NJbDR2X3VnWjhzdEF6Wk5jdzFlQmxzejFLYlBGMUNFczk5OHI0TkRQYnZtNkI3eldsRV9HdGQtT1Q3LURBRlVWN25Mcy1LUzFJYkVBVHJZdUZTSjFLT3dDOVk4?oc=5",
+            "published": "Tue, 29 Dec 2026 00:11:56 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wJBVV95cUxNc0JPeHRCSFpyWHI0MlpfVTZtQkRPbXJYb2x3U0R4WXFjVW4wVW44NjdsMUtZTE1ZTVVKLTNxVmRrQnJvM3YwNnBHcjBSYzBvX1JfVVlXVVVCSXJOMXVRWGpjR2NQRGNrNkFzbnZmbUpsNDRVaTgzLTBranJxR1czTVZWNjB4VGJTTTUxQTBiWFBSNXZsYWROSlZfaUxHbXdnNmh1d2Z0YnJYU3RHSEJmZ1VzSkZhaC1tQVpEN2JmQ1U4VjhpemN5QWJZQUF0d1RyU3VqRllaMkxXbEU5YnpFUG1aNXYzLVo0OEY1VlRFa291ZFFqRElrd0RPT2NJbDR2X3VnWjhzdEF6Wk5jdzFlQmxzejFLYlBGMUNFczk5OHI0TkRQYnZtNkI3eldsRV9HdGQtT1Q3LURBRlVWN25Mcy1LUzFJYkVBVHJZdUZTSjFLT3dDOVk4?oc=5\" target=\"_blank\">ラグジュアリーミニバンもEVの時代「メルセデス・ベンツ VLE」が生産開始「航続距離700km超」【動画】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
+            "site_name": "モーターファン"
+        },
+        {
+            "id": 149554,
+            "title": "画像 | V10エンジン音まで鳴る！ レクサス新型6人乗りEV｢TZ｣がただのファミリーカーじゃなかったワケ - 東洋経済オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00b3JpUmNZSUwwMGxlLU1FLU85b0VwRlNUN3lOa0dOLTc0UDNZY3AwVWhhWEFJMXlhWU5ZaG1TSFhNVUljbHd3VDBkTy1RcGFqdGJKOTNBYw?oc=5",
+            "published": "Tue, 29 Dec 2026 02:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE00b3JpUmNZSUwwMGxlLU1FLU85b0VwRlNUN3lOa0dOLTc0UDNZY3AwVWhhWEFJMXlhWU5ZaG1TSFhNVUljbHd3VDBkTy1RcGFqdGJKOTNBYw?oc=5\" target=\"_blank\">画像 | V10エンジン音まで鳴る！ レクサス新型6人乗りEV｢TZ｣がただのファミリーカーじゃなかったワケ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
+            "site_name": "東洋経済オンライン"
+        },
+        {
+            "id": 485137,
+            "title": "日産「サクラ」乗りがスズキ「e SKY」に試乗! 何が違う?（マイナビニュース） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaktCU2NTenF1OHJpWnF1Q2ZNTW9GUm40M0hlMGRBRnh2ZFVUOTdpOHlyWVhuR1o0ZG43SlZsV29pTzBJWUhjUHNfR3NTOVpYXzJzR2ZXVnprcklEamtuYmZIbHlVR3Q0a2xNSlExZ09MUWpWMlpMWUxnSEJrR1U5THVpeXVsdklU?oc=5",
+            "published": "Tue, 29 Dec 2026 02:31:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaktCU2NTenF1OHJpWnF1Q2ZNTW9GUm40M0hlMGRBRnh2ZFVUOTdpOHlyWVhuR1o0ZG43SlZsV29pTzBJWUhjUHNfR3NTOVpYXzJzR2ZXVnprcklEamtuYmZIbHlVR3Q0a2xNSlExZ09MUWpWMlpMWUxnSEJrR1U5THVpeXVsdklU?oc=5\" target=\"_blank\">日産「サクラ」乗りがスズキ「e SKY」に試乗! 何が違う?（マイナビニュース）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
             "id": 138694,
             "title": "新型軽EV『e SKY』、スズキ車で初の高エネルギー吸収型ハイテン採用…日本製鉄と共同開発 4枚目の写真・画像 - レスポンス（Response.jp）",
             "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUTU4SENJRVlRUktreThUZE53aDV3YW80bnRpM0dRbkNwbXNjTnNZWEhlYnh6a0w2OV85bklXQXMwem5YUlE3OXhhXzN4TXpNOFlWcTdQZTJMUV9NS2VZOUdvSXRsSExHcFJiTXoyUGo3a0NiQ2FPN1lYS19ycDUteFZKMGp3cGlEMDdzcGpPOA?oc=5",
@@ -939,12 +523,12 @@
             "site_name": "レスポンス（Response.jp）"
         },
         {
-            "id": 665925,
-            "title": "日産「サクラ」乗りがスズキ「e SKY」に試乗! 何が違う?（マイナビニュース） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16UTVYSFhGY0t2QUhLMF9QVEl6a2dDdHJZX0xCSjRWMS1uTWdrNXpSTmI2ejV6dmduQ0UxbjhKcWRyWUlMeXpvbXRGRjNyX2JuX3lvQ2tVT0Rqb3ZaNVdZdUFrVmdmNDB5X2VCQ0tTYjB5M0dKQ0YtcVpiWU5YR2s?oc=5",
-            "published": "Tue, 29 Dec 2026 02:31:16 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE16UTVYSFhGY0t2QUhLMF9QVEl6a2dDdHJZX0xCSjRWMS1uTWdrNXpSTmI2ejV6dmduQ0UxbjhKcWRyWUlMeXpvbXRGRjNyX2JuX3lvQ2tVT0Rqb3ZaNVdZdUFrVmdmNDB5X2VCQ0tTYjB5M0dKQ0YtcVpiWU5YR2s?oc=5\" target=\"_blank\">日産「サクラ」乗りがスズキ「e SKY」に試乗! 何が違う?（マイナビニュース）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
-            "site_name": "Yahoo!ニュース"
+            "id": 795681,
+            "title": "画像19 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説 - ウォーカープラス",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wajYtNUF1TVNYMmd2LTNnc0lvYTMtZUM4SjBmUEtZX08wWXgwa3dCcnZuYXhQMHI2allDWkJ0QkMteEhxTVB4MHhoVS1yNDZfejUwVUdOYl9oT296SDVoYWdwSVo3b2NIUUhqaGpB?oc=5",
+            "published": "Tue, 29 Dec 2026 04:10:51 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9wajYtNUF1TVNYMmd2LTNnc0lvYTMtZUM4SjBmUEtZX08wWXgwa3dCcnZuYXhQMHI2allDWkJ0QkMteEhxTVB4MHhoVS1yNDZfejUwVUdOYl9oT296SDVoYWdwSVo3b2NIUUhqaGpB?oc=5\" target=\"_blank\">画像19 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
+            "site_name": "ウォーカープラス"
         },
         {
             "id": 698360,
@@ -955,12 +539,28 @@
             "site_name": "Newscast.jp"
         },
         {
-            "id": 384979,
-            "title": "画像 | V10エンジン音まで鳴る！ レクサス新型6人乗りEV｢TZ｣がただのファミリーカーじゃなかったワケ - 東洋経済オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82OGtrOWYzeFVtYXRmUFROeDlmckRYOWpvcHRmZURqUGR2NHBuUmw2LVFvUURqdkFXSTdzSjFhVWdEYlVKSWRwdGRjdmhTa2RGQkNBSFlNdjdsZ0c4WWhv?oc=5",
-            "published": "Mon, 28 Dec 2026 23:50:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE82OGtrOWYzeFVtYXRmUFROeDlmckRYOWpvcHRmZURqUGR2NHBuUmw2LVFvUURqdkFXSTdzSjFhVWdEYlVKSWRwdGRjdmhTa2RGQkNBSFlNdjdsZ0c4WWhv?oc=5\" target=\"_blank\">画像 | V10エンジン音まで鳴る！ レクサス新型6人乗りEV｢TZ｣がただのファミリーカーじゃなかったワケ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-            "site_name": "東洋経済オンライン"
+            "id": 943385,
+            "title": "新GTSの価値はアクセルレスポンスにあり！ 「ポルシェマカンGTSエレクトリック」に試乗【写真・2枚目】 - モーターファン",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OUnktNjlObHJJdE9adkhKQnZMZHVPLTVNRHlEaFJnNEFLTXBCcld6Q2ZqaDNhcFYxdGs5cXl5TVo5dlhObFhFRlpyb1ozc3Rmb0Jjekx5WVlFdGpqQ09BbEdZRmk5dw?oc=5",
+            "published": "Tue, 29 Dec 2026 00:10:30 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OUnktNjlObHJJdE9adkhKQnZMZHVPLTVNRHlEaFJnNEFLTXBCcld6Q2ZqaDNhcFYxdGs5cXl5TVo5dlhObFhFRlpyb1ozc3Rmb0Jjekx5WVlFdGpqQ09BbEdZRmk5dw?oc=5\" target=\"_blank\">新GTSの価値はアクセルレスポンスにあり！ 「ポルシェマカンGTSエレクトリック」に試乗【写真・2枚目】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
+            "site_name": "モーターファン"
+        },
+        {
+            "id": 299912,
+            "title": "EV補助金、12月25日登録分から再開へ 当面の上限は130万円→78万円に - 千葉テレビ放送株式会社",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93MUNEQTAzX2dORjFjVU1lNnJUUnduT3k2amhoaFhXY3U1TzFybWdGZDBHV254YU5WUHB2aHJzQXlDOXkxdlBUdld1b1dQZE1TVV9RVE5TbHBJU3BiRjYw?oc=5",
+            "published": "Mon, 28 Dec 2026 21:57:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE93MUNEQTAzX2dORjFjVU1lNnJUUnduT3k2amhoaFhXY3U1TzFybWdGZDBHV254YU5WUHB2aHJzQXlDOXkxdlBUdld1b1dQZE1TVV9RVE5TbHBJU3BiRjYw?oc=5\" target=\"_blank\">EV補助金、12月25日登録分から再開へ 当面の上限は130万円→78万円に</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">千葉テレビ放送株式会社</font>",
+            "site_name": "千葉テレビ放送株式会社"
+        },
+        {
+            "id": 703936,
+            "title": "『空飛ぶ』新型テスラ 相次ぐ欧州工場閉鎖 明るいニュースに厳しい現実も 約730本から選んだ3本【翻訳担当が振り返る2026年】 - AUTOCAR JAPAN",
+            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ocWxIZ2hwUy1xenRJbnZHRzVfMEdWZDZHaTJHM1ozb2VtSlRlOUUxb1hXWXpmTGhwRlZLbk1sNWpVVy1NdTlEaXFWQQ?oc=5",
+            "published": "Tue, 29 Dec 2026 08:05:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ocWxIZ2hwUy1xenRJbnZHRzVfMEdWZDZHaTJHM1ozb2VtSlRlOUUxb1hXWXpmTGhwRlZLbk1sNWpVVy1NdTlEaXFWQQ?oc=5\" target=\"_blank\">『空飛ぶ』新型テスラ 相次ぐ欧州工場閉鎖 明るいニュースに厳しい現実も 約730本から選んだ3本【翻訳担当が振り返る2026年】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
+            "site_name": "AUTOCAR JAPAN"
         },
         {
             "id": 271229,
@@ -971,12 +571,12 @@
             "site_name": "トランスカー"
         },
         {
-            "id": 383044,
-            "title": "スズキ、初の軽乗用EV「eスカイ」を公開 今秋に詳細発表 航続距離は310km ガソリン車と違和感ない乗り味追求 - 日刊自動車新聞",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tc18tUGJ1UE5scE5acmdtWVdrTHg5dFFBR0pqTURhU1NWa2hFeTNTcnBSZnBCVXVRTlVrVm9NUXdBb2E5eFpIcC1va09mSExOOHc?oc=5",
-            "published": "Mon, 28 Dec 2026 11:34:30 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tc18tUGJ1UE5scE5acmdtWVdrTHg5dFFBR0pqTURhU1NWa2hFeTNTcnBSZnBCVXVRTlVrVm9NUXdBb2E5eFpIcC1va09mSExOOHc?oc=5\" target=\"_blank\">スズキ、初の軽乗用EV「eスカイ」を公開 今秋に詳細発表 航続距離は310km ガソリン車と違和感ない乗り味追求</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">日刊自動車新聞</font>",
-            "site_name": "日刊自動車新聞"
+            "id": 644316,
+            "title": "【月販目標の約4カ月分を先行受注】スズキ「eスカイ」はなぜ好発進？ 212万円から買える軽EVの価格と走り (carview！) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONk5ZYnNvYUdMaGNlczlheDVjZEJGLVpOUkd0WE8wajFPSWlzSHdhOGFWcjRqS3ZleUdrTThERFVMQlNhVFFJZ2YtcEpyUHZqS2M2amY5S2RGQzBtUFU4WmM1QnhXOFo1YURSTURNZWxsZnpIVVdQb25xTGhRUGlMdWlqMW05MlBScUFUWWFn?oc=5",
+            "published": "Tue, 29 Dec 2026 01:27:12 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxONk5ZYnNvYUdMaGNlczlheDVjZEJGLVpOUkd0WE8wajFPSWlzSHdhOGFWcjRqS3ZleUdrTThERFVMQlNhVFFJZ2YtcEpyUHZqS2M2amY5S2RGQzBtUFU4WmM1QnhXOFo1YURSTURNZWxsZnpIVVdQb25xTGhRUGlMdWlqMW05MlBScUFUWWFn?oc=5\" target=\"_blank\">【月販目標の約4カ月分を先行受注】スズキ「eスカイ」はなぜ好発進？ 212万円から買える軽EVの価格と走り (carview！)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
         },
         {
             "id": 130872,
@@ -985,6 +585,78 @@
             "published": "Mon, 28 Dec 2026 23:00:00 GMT",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uUVFIUHpGTmdtYnlkUEdDZENjNmxhdzFSa2htWHpjdnBYRkdZaWl3b3JjSFJxMmlUT2xmR29YSncxcEJEZlRERkVtc1YzVXFLVlpJVlMtUTk1VVVpRXg4?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
             "site_name": "ライブドアニュース"
+        },
+        {
+            "id": 121285,
+            "title": "【試乗】総額3000万円超「メルセデスS580」のV8が放つEV級の静粛性とエンジンの優位性！ ほぼ完璧ななかにわずかに存在する弱点も指摘（WEB CARTOP） - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeW05eDktUjd5XzhCZ2NBUzJBcGx2d3BhejhVOXdXOUJ3V0h1b2R4dUFxSkVFZ3JMTW0zcC1GeTRJclB0bmRGNlV2ZzVtWmx5UUZYSDdkaEtRb1g1QnNxcTNkWUN4dU91R2tGX3NkN0hHNGQ3WTlVMUtLWGxkZExQZWp1amZZYkk?oc=5",
+            "published": "Tue, 29 Dec 2026 10:27:52 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPeW05eDktUjd5XzhCZ2NBUzJBcGx2d3BhejhVOXdXOUJ3V0h1b2R4dUFxSkVFZ3JMTW0zcC1GeTRJclB0bmRGNlV2ZzVtWmx5UUZYSDdkaEtRb1g1QnNxcTNkWUN4dU91R2tGX3NkN0hHNGQ3WTlVMUtLWGxkZExQZWp1amZZYkk?oc=5\" target=\"_blank\">【試乗】総額3000万円超「メルセデスS580」のV8が放つEV級の静粛性とエンジンの優位性！ ほぼ完璧ななかにわずかに存在する弱点も指摘（WEB CARTOP）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
+        },
+        {
+            "id": 665353,
+            "title": "日産「サクラ」乗りがスズキ「e SKY」に試乗! 何が違う? (マイナビニュース) - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlRxVVlIRW80NEJOZVNYc1R1ejczcm9sOXJWeVJScHVZYnVKV1N1aUJWcW5keW41SDhMUC1rWWpWcThINEhfZ1lZTnFyR3h0NlhTdm5ZdTlsNUdDeUx3eGl3Wk1RQ3FEaFVWVVh3bFJWWXhWd0RWRTFXaFN4Ni1MVXlsVks5MXdpS1RuSERR?oc=5",
+            "published": "Tue, 29 Dec 2026 02:31:16 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxNSlRxVVlIRW80NEJOZVNYc1R1ejczcm9sOXJWeVJScHVZYnVKV1N1aUJWcW5keW41SDhMUC1rWWpWcThINEhfZ1lZTnFyR3h0NlhTdm5ZdTlsNUdDeUx3eGl3Wk1RQ3FEaFVWVVh3bFJWWXhWd0RWRTFXaFN4Ni1MVXlsVks5MXdpS1RuSERR?oc=5\" target=\"_blank\">日産「サクラ」乗りがスズキ「e SKY」に試乗! 何が違う? (マイナビニュース)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo!ニュース</font>",
+            "site_name": "Yahoo!ニュース"
+        },
+        {
+            "id": 448087,
+            "title": "『空飛ぶ』新型テスラ 相次ぐ欧州工場閉鎖 明るいニュースに厳しい現実も 約730本から選んだ3本【翻訳担当が振り返る2026年】 - AUTOCAR JAPAN",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUM3JRTEEyYmR6emUwSzNRMU44TmRLaDdtVjRqMVotMkxwb2lQMnk1bU1Bd1c5YV9GdERiM0JfcnNUY2FGZ2Z3Y3VoOTc?oc=5",
+            "published": "Tue, 29 Dec 2026 08:05:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUM3JRTEEyYmR6emUwSzNRMU44TmRLaDdtVjRqMVotMkxwb2lQMnk1bU1Bd1c5YV9GdERiM0JfcnNUY2FGZ2Z3Y3VoOTc?oc=5\" target=\"_blank\">『空飛ぶ』新型テスラ 相次ぐ欧州工場閉鎖 明るいニュースに厳しい現実も 約730本から選んだ3本【翻訳担当が振り返る2026年】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AUTOCAR JAPAN</font>",
+            "site_name": "AUTOCAR JAPAN"
+        },
+        {
+            "id": 537034,
+            "title": "画像15 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説 - ウォーカープラス",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLUpGTUxIazIzYThFZzlkTjIycGgyRmpxWXJIQVFEc0d3ZENWVEhiNkJpQVJQWjlkVnVsUm9DTWZ6R054U25PcUdSRFFhX2U4cm5PQXVqZVpTc1hJYUF4a3BDcFlReW5YV09yQ1BB?oc=5",
+            "published": "Tue, 29 Dec 2026 00:26:39 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBFLUpGTUxIazIzYThFZzlkTjIycGgyRmpxWXJIQVFEc0d3ZENWVEhiNkJpQVJQWjlkVnVsUm9DTWZ6R054U25PcUdSRFFhX2U4cm5PQXVqZVpTc1hJYUF4a3BDcFlReW5YV09yQ1BB?oc=5\" target=\"_blank\">画像15 / 20＞EV性能を引き上げ、気持ちよくドライブできる環境を実現…新型「日産リーフ」機能＆デザインにおけるこだわりを解説</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
+            "site_name": "ウォーカープラス"
+        },
+        {
+            "id": 565910,
+            "title": "月80Lのガソリンがゼロに！ キャリイベースのBEV軽トラ＆V2Hで、スズキが「ちょうどいい電動化」を農家とともに実証実験 - モーターファン",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpVHYzc2F3ZU1VaS1KNXkwcHhXV1RRa1E5ME1HZ251V294a3JUTG9HaHdjQVdxa2hoSUd0X2VwTW8wdDk3Qm42SnU1MnZYZFFaYW1wdGx0aUI1YnVpSXNnbEUxempPMnBzbUE?oc=5",
+            "published": "Tue, 29 Dec 2026 05:43:54 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBpVHYzc2F3ZU1VaS1KNXkwcHhXV1RRa1E5ME1HZ251V294a3JUTG9HaHdjQVdxa2hoSUd0X2VwTW8wdDk3Qm42SnU1MnZYZFFaYW1wdGx0aUI1YnVpSXNnbEUxempPMnBzbUE?oc=5\" target=\"_blank\">月80Lのガソリンがゼロに！ キャリイベースのBEV軽トラ＆V2Hで、スズキが「ちょうどいい電動化」を農家とともに実証実験</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
+            "site_name": "モーターファン"
+        },
+        {
+            "id": 354927,
+            "title": "【試乗】FFからFRベースへ大刷新のBYD新型ATTO 3 EX！　中谷明彦が評価した動力性能と見抜いた課題 - WEB CARTOP",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE15Q21WSERXd1FhdGVWeFhLYVpBU1hLR19NRHFHRDJ6aktMR0FhcWNNWDVhMkVXREpsbkp0WDlZbTlRd1ZRcGhsc2NhZ1dSZWxvM0cw0gFYQVVfeXFMTTN5YzBiaEQxTzZIS1pFcF9xaHZoNjhTSHQ2Z0NtbXF2dGtSOHEtSHVhWENjYVNBTDJmZkR1bEdfRFdJNTF3X3ljNXdOc2lzTnV1T0gyZTdoZQ?oc=5",
+            "published": "Tue, 29 Dec 2026 04:20:06 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE15Q21WSERXd1FhdGVWeFhLYVpBU1hLR19NRHFHRDJ6aktMR0FhcWNNWDVhMkVXREpsbkp0WDlZbTlRd1ZRcGhsc2NhZ1dSZWxvM0cw0gFYQVVfeXFMTTN5YzBiaEQxTzZIS1pFcF9xaHZoNjhTSHQ2Z0NtbXF2dGtSOHEtSHVhWENjYVNBTDJmZkR1bEdfRFdJNTF3X3ljNXdOc2lzTnV1T0gyZTdoZQ?oc=5\" target=\"_blank\">【試乗】FFからFRベースへ大刷新のBYD新型ATTO 3 EX！　中谷明彦が評価した動力性能と見抜いた課題</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WEB CARTOP</font>",
+            "site_name": "WEB CARTOP"
+        },
+        {
+            "id": 800943,
+            "title": "テスラ『モデル3』と『モデルY』、2027年もCEV補助金の対象に…モデル3は実質455万1000円から 2枚目の写真・画像 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjZkNHcwLU5WMzR0eDRONU1rUVpfNWRKWHAyRU1LWUNNSlJ0Ti04TWlSUFY2RFoyalRjTFlZZ3V3ZHpidU9aTjRqUVRJY2FWUFhvak45NDFndndBSDdhamhMLWkxTE9DSVMwMEJFekRNcjRlWlB6aWZJNjZsY0xXSHdwaXg3emYtcFE3WVduTQ?oc=5",
+            "published": "Tue, 29 Dec 2026 04:00:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjZkNHcwLU5WMzR0eDRONU1rUVpfNWRKWHAyRU1LWUNNSlJ0Ti04TWlSUFY2RFoyalRjTFlZZ3V3ZHpidU9aTjRqUVRJY2FWUFhvak45NDFndndBSDdhamhMLWkxTE9DSVMwMEJFekRNcjRlWlB6aWZJNjZsY0xXSHdwaXg3emYtcFE3WVduTQ?oc=5\" target=\"_blank\">テスラ『モデル3』と『モデルY』、2027年もCEV補助金の対象に…モデル3は実質455万1000円から 2枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 584541,
+            "title": "ボルボ・カーズ、ES90のスタンダードサスペンションモデルを発売 - 매일경제",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LelBxUXl3Z3hjbnprdXY4U0tDc0JpTUpSb3lPR1MtbEFRNkJNZHBYYlhSU0k0OTZ1N3VoLWtKX1B0WFN0N1hxalk4OUtCTW0wNzZz?oc=5",
+            "published": "Tue, 29 Dec 2026 05:53:27 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LelBxUXl3Z3hjbnprdXY4U0tDc0JpTUpSb3lPR1MtbEFRNkJNZHBYYlhSU0k0OTZ1N3VoLWtKX1B0WFN0N1hxalk4OUtCTW0wNzZz?oc=5\" target=\"_blank\">ボルボ・カーズ、ES90のスタンダードサスペンションモデルを発売</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">매일경제</font>",
+            "site_name": "매일경제"
+        },
+        {
+            "id": 233591,
+            "title": "スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】 - Infoseek",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pMm1QSnNPQlNxM0VURWdpSTdXNk0wY1hhRTJmaFpEQ3B4RDJHNFlZRllwcENZZE9maE4zTHI0cHFqcnFLUDB1Nnk0MEYtcEtIdVI4amNISklzb0MtdkxkWGpTWUZqdzd1?oc=5",
+            "published": "Tue, 29 Dec 2026 03:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pMm1QSnNPQlNxM0VURWdpSTdXNk0wY1hhRTJmaFpEQ3B4RDJHNFlZRllwcENZZE9maE4zTHI0cHFqcnFLUDB1Nnk0MEYtcEtIdVI4amNISklzb0MtdkxkWGpTWUZqdzd1?oc=5\" target=\"_blank\">スズキの軽EV「e SKY」は街乗りだけではわからない！ 高速では軽ターボ以上の加速感!? 実は玄人好みの一台だった【公道試乗】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
+            "site_name": "Infoseek"
         },
         {
             "id": 198018,
@@ -1003,12 +675,28 @@
             "site_name": "北海道新聞デジタル"
         },
         {
-            "id": 857150,
-            "title": "欧州製ＥＶ優遇 ＥＵ、日韓部品巡り対立 仏、支援除外主張 年内の合意断念 - 読売新聞",
-            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYkVwTldRQ3owVGp3T1JNTjdPM2ROSURYWXV4VHRULTQxUnJZMGlDTDJ6cE1RY2s1VWViMDZaTzZEQVVjSTZlem5mWE9WV2FLQXNuSndkRjh6OHBDUGU3OTV1QQ?oc=5",
-            "published": "Mon, 28 Dec 2026 20:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYkVwTldRQ3owVGp3T1JNTjdPM2ROSURYWXV4VHRULTQxUnJZMGlDTDJ6cE1RY2s1VWViMDZaTzZEQVVjSTZlem5mWE9WV2FLQXNuSndkRjh6OHBDUGU3OTV1QQ?oc=5\" target=\"_blank\">欧州製ＥＶ優遇 ＥＵ、日韓部品巡り対立 仏、支援除外主張 年内の合意断念</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
-            "site_name": "読売新聞"
+            "id": 505596,
+            "title": "三井金属とFLOSFIA、パワー半導体用機能膜の共同開発を開始…EVなどで需要拡大 - レスポンス（Response.jp）",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZ2Fmd1pSZS15LVNHX3UtczhXQVhvaGthdW45d25DUTE1aWlIVVF5U2lycDk1Mk1TQ0J2a3hURUs2Qk1kYjZpYUI1ejJHNElnYVFsd2hLTzFobjBZeG5R?oc=5",
+            "published": "Mon, 28 Dec 2026 23:45:03 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qZ2Fmd1pSZS15LVNHX3UtczhXQVhvaGthdW45d25DUTE1aWlIVVF5U2lycDk1Mk1TQ0J2a3hURUs2Qk1kYjZpYUI1ejJHNElnYVFsd2hLTzFobjBZeG5R?oc=5\" target=\"_blank\">三井金属とFLOSFIA、パワー半導体用機能膜の共同開発を開始…EVなどで需要拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
+            "site_name": "レスポンス（Response.jp）"
+        },
+        {
+            "id": 304312,
+            "title": "EV用電池の生産拡大で成長へ、世界のアルミニウムメッシュ集電体市場予測 - ニュースと統計 - IndexBox",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2h0UmtQelJ0VGVmcW4wdFlEN3dlRmVpMl9ENjZ3ZW1VWG8zbDZuMk5fMC05S1FuZjRHaWhBdEVlWTFzLWU4ankxRDR4YlE1dnJ4NXM0YTZqVWd1eU1GSXdnbWoyamYwZUk1aTlJcUQ0SnpDaFpZS3VjN3Y5cDlqdUNja2ZxcUFiVngyYnpoOTFCRkpKWGgxNnEzd2tLa3phN2RLYS1fNWZJZUs3TG1OekdtMm9GRHhPS3RMYUVaQXlfc09DSkJNUTUxa2hvd3lh?oc=5",
+            "published": "Tue, 29 Dec 2026 04:31:18 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNa2h0UmtQelJ0VGVmcW4wdFlEN3dlRmVpMl9ENjZ3ZW1VWG8zbDZuMk5fMC05S1FuZjRHaWhBdEVlWTFzLWU4ankxRDR4YlE1dnJ4NXM0YTZqVWd1eU1GSXdnbWoyamYwZUk1aTlJcUQ0SnpDaFpZS3VjN3Y5cDlqdUNja2ZxcUFiVngyYnpoOTFCRkpKWGgxNnEzd2tLa3phN2RLYS1fNWZJZUs3TG1OekdtMm9GRHhPS3RMYUVaQXlfc09DSkJNUTUxa2hvd3lh?oc=5\" target=\"_blank\">EV用電池の生産拡大で成長へ、世界のアルミニウムメッシュ集電体市場予測 - ニュースと統計</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IndexBox</font>",
+            "site_name": "IndexBox"
+        },
+        {
+            "id": 876528,
+            "title": "米当局、テスラ車３７０万台調査＝電動ドア不具合、対象拡大 - ｄメニューニュース",
+            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDk1YVVYLUFGay00SHhZemJpUGNnb1FuazUzbHJJNUp1UU9UZ0llOFdFaXk3U2lTeWF1OENESkh1M0RKOWd2eGhmTFo2MFFoUHRhbFhXQWZQX09zTzBLRU1WZGZMZDhPcmJsYmNHZXVTZVl3cFBuTGZzUEhHWDFJS2Nn0gGCAUFVX3lxTE00OTVhVVgtQUZrLTRIeFl6YmlQY2dvUW5rNTNsckk1SnVRT1RnSWU4V0VpeTdTaVN5YXU4Q0RKSHUzREo5Z3Z4aGZMWjYwUWhQdGFsWFdBZlBfT3NPMEtFTVZkZkxkOE9yYmxiY0dldVNlWXdwUG5MZnNQSEdYMUlLY2c?oc=5",
+            "published": "Tue, 29 Dec 2026 13:13:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNNDk1YVVYLUFGay00SHhZemJpUGNnb1FuazUzbHJJNUp1UU9UZ0llOFdFaXk3U2lTeWF1OENESkh1M0RKOWd2eGhmTFo2MFFoUHRhbFhXQWZQX09zTzBLRU1WZGZMZDhPcmJsYmNHZXVTZVl3cFBuTGZzUEhHWDFJS2Nn0gGCAUFVX3lxTE00OTVhVVgtQUZrLTRIeFl6YmlQY2dvUW5rNTNsckk1SnVRT1RnSWU4V0VpeTdTaVN5YXU4Q0RKSHUzREo5Z3Z4aGZMWjYwUWhQdGFsWFdBZlBfT3NPMEtFTVZkZkxkOE9yYmxiY0dldVNlWXdwUG5MZnNQSEdYMUlLY2c?oc=5\" target=\"_blank\">米当局、テスラ車３７０万台調査＝電動ドア不具合、対象拡大</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
+            "site_name": "ｄメニューニュース"
         },
         {
             "id": 58156,
@@ -1019,6 +707,14 @@
             "site_name": "レスポンス（Response.jp）"
         },
         {
+            "id": 857150,
+            "title": "欧州製ＥＶ優遇 ＥＵ、日韓部品巡り対立 仏、支援除外主張 年内の合意断念 - 読売新聞",
+            "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYkVwTldRQ3owVGp3T1JNTjdPM2ROSURYWXV4VHRULTQxUnJZMGlDTDJ6cE1RY2s1VWViMDZaTzZEQVVjSTZlem5mWE9WV2FLQXNuSndkRjh6OHBDUGU3OTV1QQ?oc=5",
+            "published": "Mon, 28 Dec 2026 20:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yYkVwTldRQ3owVGp3T1JNTjdPM2ROSURYWXV4VHRULTQxUnJZMGlDTDJ6cE1RY2s1VWViMDZaTzZEQVVjSTZlem5mWE9WV2FLQXNuSndkRjh6OHBDUGU3OTV1QQ?oc=5\" target=\"_blank\">欧州製ＥＶ優遇 ＥＵ、日韓部品巡り対立 仏、支援除外主張 年内の合意断念</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">読売新聞</font>",
+            "site_name": "読売新聞"
+        },
+        {
             "id": 834749,
             "title": "Lucid、5万ドル未満の中型EV投入へ 普及価格帯に本格参入 - 디지털투데이",
             "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUVhVTMtak0wZUVxSE5yNzBRNEpKZTQzcGQyYkIwaHhVZHZRVWgwRTFmSktEM0RXNWY3X3A3YkhWM1FHckNod0ZiNzJjMG82RWZqTU5vOTF1bXpPanE1dm9hOXF1QjFJNjFqT3BUUGtCUnVuWHYyWmFCTDRpd25wYWV2eEVVR3IxZVR5SW5JZmdKRW9yNmE4VGJwN0Y0N1d5R0R4YVVuaW9NQlhBZ1FQRDdUenRtRW8?oc=5",
@@ -1027,11 +723,35 @@
             "site_name": "디지털투데이"
         },
         {
-            "id": 908144,
-            "title": "画像14 / 14＞コンセプトトラック「VCCC」や「エルガEV 自動運転バス」を初公開！「ジャパンモビリティショー2025」いすゞグループの注目展示 - ウォーカープラス",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTlpiakh3TmJtUFNTVHBwS0hyd1EtT2lSTk4zdVh4TUpVcGtILUdwUjJyeWJScW1xUlJoYmhPa1E4X2dpNUxQQ1VPdlBkeXVIZ3pLTzhSMFhDUG9SbG5VSUUyTkw3MjlCcl8xUXZB?oc=5",
-            "published": "Mon, 28 Dec 2026 15:47:01 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1OTlpiakh3TmJtUFNTVHBwS0hyd1EtT2lSTk4zdVh4TUpVcGtILUdwUjJyeWJScW1xUlJoYmhPa1E4X2dpNUxQQ1VPdlBkeXVIZ3pLTzhSMFhDUG9SbG5VSUUyTkw3MjlCcl8xUXZB?oc=5\" target=\"_blank\">画像14 / 14＞コンセプトトラック「VCCC」や「エルガEV 自動運転バス」を初公開！「ジャパンモビリティショー2025」いすゞグループの注目展示</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
+            "id": 353293,
+            "title": "【画像】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 1/4 - ライブドアニュース",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45OVhnMVFQX0ZVN1VyZVVOSGRDbTNoZW1JY21HNVhvWllTY1ZUc0RONG1zN3M2LTBKcGlHX21MQ0FHRTB5S1FUQ3Q0S2h3ckhwOVlhb0ptTHdYSmhDU2xueXpNbGZ2SGlEeXJlV3RGNEp2YXotck5MQ3BhZ2M?oc=5",
+            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE45OVhnMVFQX0ZVN1VyZVVOSGRDbTNoZW1JY21HNVhvWllTY1ZUc0RONG1zN3M2LTBKcGlHX21MQ0FHRTB5S1FUQ3Q0S2h3ckhwOVlhb0ptTHdYSmhDU2xueXpNbGZ2SGlEeXJlV3RGNEp2YXotck5MQ3BhZ2M?oc=5\" target=\"_blank\">【画像】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 1/4</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+            "site_name": "ライブドアニュース"
+        },
+        {
+            "id": 406071,
+            "title": "【画像】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 2/4 - ライブドアニュース",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE01V1RyUlVic1BhRXR4cDgzdlFqeTZzdFFyTXdvN0F2clNhVHc5elVjdHJleTdQN3VON01EczA1bWR3NnhES21uVmdGM01yaUM3Q0JxRXBqd0Izamp3VDkxMElTcUNScmtSd0ozMWQ0SXhkaHNxZUxXT1FUUEc?oc=5",
+            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE01V1RyUlVic1BhRXR4cDgzdlFqeTZzdFFyTXdvN0F2clNhVHc5elVjdHJleTdQN3VON01EczA1bWR3NnhES21uVmdGM01yaUM3Q0JxRXBqd0Izamp3VDkxMElTcUNScmtSd0ozMWQ0SXhkaHNxZUxXT1FUUEc?oc=5\" target=\"_blank\">【画像】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 2/4</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+            "site_name": "ライブドアニュース"
+        },
+        {
+            "id": 622488,
+            "title": "【画像】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 3/4 - ライブドアニュース",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kN1pVM2swY2w2R1c2eTdFejVac2w3X29yTWdsV3JuZ1dqV19PVkRablNxTm56a3prRjVkYTUzNk5uRHRUM2NZMWlGS3Rkb3lUSmZ3MDd0UlR5d1VaX0ZCZVVmLVM4Z1lubGM0STlJVlJJUHdZdS1hamd5RUI?oc=5",
+            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE1kN1pVM2swY2w2R1c2eTdFejVac2w3X29yTWdsV3JuZ1dqV19PVkRablNxTm56a3prRjVkYTUzNk5uRHRUM2NZMWlGS3Rkb3lUSmZ3MDd0UlR5d1VaX0ZCZVVmLVM4Z1lubGM0STlJVlJJUHdZdS1hamd5RUI?oc=5\" target=\"_blank\">【画像】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 3/4</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
+            "site_name": "ライブドアニュース"
+        },
+        {
+            "id": 31910,
+            "title": "＜画像4 / 6＞高級感あふれる光岡自動車のEV「雷駆（ライク）」本日予約開始 - ウォーカープラス",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RTGVEc1Uyd0F0MjJRRnNERlFxNjllNDNnMktIU244RHp1Q3N1NlRDZmxOZjZBb0JDRVdPdlFVZm85RWZHZHBVcVVoQzNUNi1GOWZFTFFvcEMwQWREOXVDNFJETHBncFE?oc=5",
+            "published": "Mon, 28 Dec 2026 17:03:30 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RTGVEc1Uyd0F0MjJRRnNERlFxNjllNDNnMktIU244RHp1Q3N1NlRDZmxOZjZBb0JDRVdPdlFVZm85RWZHZHBVcVVoQzNUNi1GOWZFTFFvcEMwQWREOXVDNFJETHBncFE?oc=5\" target=\"_blank\">＜画像4 / 6＞高級感あふれる光岡自動車のEV「雷駆（ライク）」本日予約開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ウォーカープラス</font>",
             "site_name": "ウォーカープラス"
         },
         {
@@ -1043,20 +763,20 @@
             "site_name": "日本経済新聞"
         },
         {
+            "id": 913597,
+            "title": "新型キャンピングカーからEV、防災まで。創業31年のトイファクトリーが、旅の可能性をさらに広げた2026年を振り返り。 - ニコニコニュース",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZaDBoenkyN2dvbXpnTUk5UkVfSmVWRnBUcXJQajdlUENHV2lIU0xqb3dtQUZtOFhSUW5ZY181bV9qZnJXUUdycWFBbVNTZTFMaWthYjFOTEtzaktjLXM1Tmo0MmI5Vi1NTzJOa3psN1dmMHZMQWdIZVIyRQ?oc=5",
+            "published": "Tue, 29 Dec 2026 07:30:25 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZaDBoenkyN2dvbXpnTUk5UkVfSmVWRnBUcXJQajdlUENHV2lIU0xqb3dtQUZtOFhSUW5ZY181bV9qZnJXUUdycWFBbVNTZTFMaWthYjFOTEtzaktjLXM1Tmo0MmI5Vi1NTzJOa3psN1dmMHZMQWdIZVIyRQ?oc=5\" target=\"_blank\">新型キャンピングカーからEV、防災まで。創業31年のトイファクトリーが、旅の可能性をさらに広げた2026年を振り返り。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
+            "site_name": "ニコニコニュース"
+        },
+        {
             "id": 546993,
             "title": "ボルボ韓国法人、EV「ES90」に廉価モデル - Chosunbiz",
             "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUQ3djZ3c2N6ajRwMkVyYlBpOG9OV29ZdUowT1VMZ1BsamVkdW1jNGtMLXJpRVdVNzFoN3RTUXVUNDRQN0dzZktxb1FVWl9xeG91cWhpVU5VQl90UmRvdTRZVzNwV0s0VUJFVW9XRHNEVkxGQlFibXpjMXBNYURsclFn0gGWAUFVX3lxTE9sd2Jzam9xQ2daN1c5clJiMURwTE83dnBnZnppR0FFZW9vQ0xOaXRZaFNfbl9WQnRhU2pDODVkZkRDZFJoWnVia081VmNyU0ZuSE9hQkhRUVF1a2c2Z0tPR09NQVY3eENuZHdiTDRrbmNoRFRhQWhveXFuWGV4bllVR2pIbllIakRIMW5sTGJtcllJRW5iZw?oc=5",
             "published": "Tue, 29 Dec 2026 01:14:00 GMT",
             "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQeUQ3djZ3c2N6ajRwMkVyYlBpOG9OV29ZdUowT1VMZ1BsamVkdW1jNGtMLXJpRVdVNzFoN3RTUXVUNDRQN0dzZktxb1FVWl9xeG91cWhpVU5VQl90UmRvdTRZVzNwV0s0VUJFVW9XRHNEVkxGQlFibXpjMXBNYURsclFn0gGWAUFVX3lxTE9sd2Jzam9xQ2daN1c5clJiMURwTE83dnBnZnppR0FFZW9vQ0xOaXRZaFNfbl9WQnRhU2pDODVkZkRDZFJoWnVia081VmNyU0ZuSE9hQkhRUVF1a2c2Z0tPR09NQVY3eENuZHdiTDRrbmNoRFRhQWhveXFuWGV4bllVR2pIbllIakRIMW5sTGJtcllJRW5iZw?oc=5\" target=\"_blank\">ボルボ韓国法人、EV「ES90」に廉価モデル</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Chosunbiz</font>",
             "site_name": "Chosunbiz"
-        },
-        {
-            "id": 790550,
-            "title": "テラチャージ、「総会 2026 winter」を実施 - PR TIMES",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1URDBmTGVjc1BZRnc1YXBiQmh0SEtxN05faU05ZnVkSlRYbDVOdktLLXVzRlFiRHBTQ0JFekdyNEwtZVVqNnFRc1BvNGJGSWRENVMxRXN6RzdfN0NrZ0tYMElZVURYQng2dk1r?oc=5",
-            "published": "Mon, 28 Dec 2026 07:00:01 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1URDBmTGVjc1BZRnc1YXBiQmh0SEtxN05faU05ZnVkSlRYbDVOdktLLXVzRlFiRHBTQ0JFekdyNEwtZVVqNnFRc1BvNGJGSWRENVMxRXN6RzdfN0NrZ0tYMElZVURYQng2dk1r?oc=5\" target=\"_blank\">テラチャージ、「総会 2026 winter」を実施</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PR TIMES</font>",
-            "site_name": "PR TIMES"
         },
         {
             "id": 370256,
@@ -1067,260 +787,20 @@
             "site_name": "ライブドアニュース"
         },
         {
-            "id": 370946,
-            "title": "マイクロEV市場 - 世界市場規模、シェア、動向および成長レポート、2026年～2034年 - Newscast.jp",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nTlNWTi1WWmU2SG1ab25WVG84OWFxNUUzRnVVT2hZMVVBb0FScWJoYk5qd1h0SXVlQ1NzUjlMUU1uNllnZTRoVGFpa2gySFU?oc=5",
-            "published": "Mon, 28 Dec 2026 04:19:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nTlNWTi1WWmU2SG1ab25WVG84OWFxNUUzRnVVT2hZMVVBb0FScWJoYk5qd1h0SXVlQ1NzUjlMUU1uNllnZTRoVGFpa2gySFU?oc=5\" target=\"_blank\">マイクロEV市場 - 世界市場規模、シェア、動向および成長レポート、2026年～2034年</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newscast.jp</font>",
-            "site_name": "Newscast.jp"
-        },
-        {
-            "id": 284476,
-            "title": "EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 - ニコニコニュース",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDc2VIMlpwOV82ZVZrbW1KYmZrNF90bUVKNnh3MmVCZGp4bC1wVVZzeEZLNVRqblpJZ1hZU05oVl9SN2ZIVWZoSUxNVjhXMXVVZjF6MlM0NFM3QjVrYWxxR0lQRXBjYlpkcnZHR3RKU0lvek10d1JMUXBCcw?oc=5",
-            "published": "Mon, 28 Dec 2026 23:09:10 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBDc2VIMlpwOV82ZVZrbW1KYmZrNF90bUVKNnh3MmVCZGp4bC1wVVZzeEZLNVRqblpJZ1hZU05oVl9SN2ZIVWZoSUxNVjhXMXVVZjF6MlM0NFM3QjVrYWxxR0lQRXBjYlpkcnZHR3RKU0lvek10d1JMUXBCcw?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-            "site_name": "ニコニコニュース"
-        },
-        {
-            "id": 527903,
-            "title": "市議会議員になったアイドルとかつてはワーゲンでドライブ　「吉川くん」女優　EV車初体験で「マジ心配」 - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3ozRTBIa2theUtFV192NWdlUWRvcWF0dkpHNTUtSHprbXpSYkhsTVoyT2VIUGh4NUtxR205YzgtUnZITURUT3l1ZTNtLWlTcUlsak5iaWl1bFJEWnNkeXZxYm00X1dMMVJxQmtmdklFZ0ZQNkdGQW5naFJSU1ZLT2t0eTQ0b0dOVTlxbXVwdVFrdmFy0gGUAUFVX3lxTE93ejNFMEhra2F5S0VXX3Y1Z2VRZG9xYXR2Skc1NS1IemttelJiSGxNWjJPZUhQaHg1S3FHbTljOC1SdkhNRFRPeXVlM20taVNxSWxqTmJpaXVsUkRac2R5dnFibTRfV0wxUnFCa2Z2SUVnRlA2R0ZBbmdoUlJTVktPa3R5NDRvR05VOXFtdXB1UWt2YXI?oc=5",
-            "published": "Mon, 28 Dec 2026 22:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3ozRTBIa2theUtFV192NWdlUWRvcWF0dkpHNTUtSHprbXpSYkhsTVoyT2VIUGh4NUtxR205YzgtUnZITURUT3l1ZTNtLWlTcUlsak5iaWl1bFJEWnNkeXZxYm00X1dMMVJxQmtmdklFZ0ZQNkdGQW5naFJSU1ZLT2t0eTQ0b0dOVTlxbXVwdVFrdmFy0gGUAUFVX3lxTE93ejNFMEhra2F5S0VXX3Y1Z2VRZG9xYXR2Skc1NS1IemttelJiSGxNWjJPZUhQaHg1S3FHbTljOC1SdkhNRFRPeXVlM20taVNxSWxqTmJpaXVsUkRac2R5dnFibTRfV0wxUnFCa2Z2SUVnRlA2R0ZBbmdoUlJTVktPa3R5NDRvR05VOXFtdXB1UWt2YXI?oc=5\" target=\"_blank\">市議会議員になったアイドルとかつてはワーゲンでドライブ　「吉川くん」女優　EV車初体験で「マジ心配」</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
-            "site_name": "ｄメニューニュース"
-        },
-        {
-            "id": 251132,
-            "title": "米テスラ７～９月期、５６％減益 ＡＩ投資重荷、ＥＶ販売は堅調 - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2UTh2dzBoaC1EZU1LOC1mSW8ySExPODNRbGtHNUVzMzRYVWpnVGVORmdHQmtNcTRpYnowOE94NUdSbGNBbXZPX3dySm15ZTBtejFLZmpfclNROEJFcUVnLXZsa3pGQzA?oc=5",
-            "published": "Mon, 28 Dec 2026 07:50:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2UTh2dzBoaC1EZU1LOC1mSW8ySExPODNRbGtHNUVzMzRYVWpnVGVORmdHQmtNcTRpYnowOE94NUdSbGNBbXZPX3dySm15ZTBtejFLZmpfclNROEJFcUVnLXZsa3pGQzA?oc=5\" target=\"_blank\">米テスラ７～９月期、５６％減益 ＡＩ投資重荷、ＥＶ販売は堅調</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-            "site_name": "山陽新聞"
-        },
-        {
-            "id": 831142,
-            "title": "トヨタ、中国に学び上海で新車開発18カ月短縮へ｜中国製レクサスは日本に来る？ - トランスカー",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jRmhpcVVyUDR0bDhNVUhmaExKX29weHJWYlVkX3diekVLZm1QT3FqYmFnVlNYVDluZWEtTEJiYmdsR2xZQXpVYkxRekd3dENBRkRBU0xBcEY2UWhQdWRqczQ2cW5ycXQwaXN4TQ?oc=5",
-            "published": "Tue, 29 Dec 2026 02:34:13 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1jRmhpcVVyUDR0bDhNVUhmaExKX29weHJWYlVkX3diekVLZm1QT3FqYmFnVlNYVDluZWEtTEJiYmdsR2xZQXpVYkxRekd3dENBRkRBU0xBcEY2UWhQdWRqczQ2cW5ycXQwaXN4TQ?oc=5\" target=\"_blank\">トヨタ、中国に学び上海で新車開発18カ月短縮へ｜中国製レクサスは日本に来る？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">トランスカー</font>",
-            "site_name": "トランスカー"
-        },
-        {
-            "id": 505868,
-            "title": "ペダルで発電できる10万円台の電動バイク「ENNE ZERO」がモニター参加者を募集中。電動アシスト自転車の代替になりうる特定小型原付 - スマートモビリティJP",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YNVF0eWFoUkFQNXNUMElNXzdvallGbDlETGZLWDBoYXpXQ1FwZjJ1cnd2VnNwY2NkbHdLREV1WjVlb05fSVk1VzFXbFQ1R1Q0X2hPdQ?oc=5",
-            "published": "Mon, 28 Dec 2026 21:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YNVF0eWFoUkFQNXNUMElNXzdvallGbDlETGZLWDBoYXpXQ1FwZjJ1cnd2VnNwY2NkbHdLREV1WjVlb05fSVk1VzFXbFQ1R1Q0X2hPdQ?oc=5\" target=\"_blank\">ペダルで発電できる10万円台の電動バイク「ENNE ZERO」がモニター参加者を募集中。電動アシスト自転車の代替になりうる特定小型原付</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">スマートモビリティJP</font>",
-            "site_name": "スマートモビリティJP"
-        },
-        {
-            "id": 601719,
-            "title": "固体電池市場、2035年に149億580万米ドル規模へ急成長｜CAGR 32.5％、次世代EVバッテリー高エネルギー密度・急速充電・安全性向上が市場拡大を加速 (2026年12月29日掲載) - ライブドアニュース",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLeVRtQmhza2RZTFQ1SDR4VXR1QzkzOVM2OGtIUndEWW9KbW1RVW5Hc19Kd0FEZmJONkM1Q2N5RkhYQnMwRkU5RmU5Q3FQaVp4M3BTdXgxT3A3em1iT1l6bjdB?oc=5",
-            "published": "Tue, 29 Dec 2026 02:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLeVRtQmhza2RZTFQ1SDR4VXR1QzkzOVM2OGtIUndEWW9KbW1RVW5Hc19Kd0FEZmJONkM1Q2N5RkhYQnMwRkU5RmU5Q3FQaVp4M3BTdXgxT3A3em1iT1l6bjdB?oc=5\" target=\"_blank\">固体電池市場、2035年に149億580万米ドル規模へ急成長｜CAGR 32.5％、次世代EVバッテリー高エネルギー密度・急速充電・安全性向上が市場拡大を加速 (2026年12月29日掲載)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ライブドアニュース</font>",
-            "site_name": "ライブドアニュース"
-        },
-        {
-            "id": 234763,
-            "title": "英ＥＵ、ＥＶ供給網強化 欧州製優遇の適用議論へ - 山陽新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zRldIelUtY0dQM2xBNGsyR3BoV1dST2NZSmpLM1R6d2xYVC0xdC04LUdrQU5YYXVWOUtlM0k3bHdzUUxBbF92aEhVaWZ0RmF2ZHZwSWhNZ3hnSkhRRmhXSFYxNERwYTg?oc=5",
-            "published": "Mon, 28 Dec 2026 05:39:26 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zRldIelUtY0dQM2xBNGsyR3BoV1dST2NZSmpLM1R6d2xYVC0xdC04LUdrQU5YYXVWOUtlM0k3bHdzUUxBbF92aEhVaWZ0RmF2ZHZwSWhNZ3hnSkhRRmhXSFYxNERwYTg?oc=5\" target=\"_blank\">英ＥＵ、ＥＶ供給網強化 欧州製優遇の適用議論へ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">山陽新聞</font>",
-            "site_name": "山陽新聞"
-        },
-        {
-            "id": 574720,
-            "title": "新型「軽ハイトワゴン」まもなく登場！ \"ネコ\"のような「新キャラクター」も公開 インパネには\"大型ディスプレイ\"搭載 EMTAがティザーサイト発表 - くるまのニュース",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Zb0pzWGhqeDZIRmNqTDZHaGVyQWlzNmRxN2QzVENWcG44Z2g4ODJoVTVxM1gzeU5zMEVUZ09hcC03TUdPZ3ZEZzE3QQ?oc=5",
-            "published": "Mon, 28 Dec 2026 10:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Zb0pzWGhqeDZIRmNqTDZHaGVyQWlzNmRxN2QzVENWcG44Z2g4ODJoVTVxM1gzeU5zMEVUZ09hcC03TUdPZ3ZEZzE3QQ?oc=5\" target=\"_blank\">新型「軽ハイトワゴン」まもなく登場！ \"ネコ\"のような「新キャラクター」も公開 インパネには\"大型ディスプレイ\"搭載 EMTAがティザーサイト発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">くるまのニュース</font>",
-            "site_name": "くるまのニュース"
-        },
-        {
-            "id": 362223,
-            "title": "画像 | すべてが\"適切\"､スズキらしい真っ向勝負…新型軽EV｢e SKY｣､電動化でも伝統｢小･少･軽･短･美｣を貫く哲学 - 東洋経済オンライン",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRRHpwbk93R2tvby1XRmJscVRaZnV3RVBOc1FUNEMxa2JFVHFTVEdzZHVkRW5KQnFEc3FnbTdwMVVnWXc3TGFWNVpQTVhqLWVnMjkwN0JCcDc3TDN5YTJR?oc=5",
-            "published": "Mon, 28 Dec 2026 04:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRRHpwbk93R2tvby1XRmJscVRaZnV3RVBOc1FUNEMxa2JFVHFTVEdzZHVkRW5KQnFEc3FnbTdwMVVnWXc3TGFWNVpQTVhqLWVnMjkwN0JCcDc3TDN5YTJR?oc=5\" target=\"_blank\">画像 | すべてが\"適切\"､スズキらしい真っ向勝負…新型軽EV｢e SKY｣､電動化でも伝統｢小･少･軽･短･美｣を貫く哲学</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">東洋経済オンライン</font>",
-            "site_name": "東洋経済オンライン"
-        },
-        {
-            "id": 899446,
-            "title": "「bZ4X」快進撃・車載全固体電池…2026年に注目を集めた「自動車」記事３選（ニュースイッチ） - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1hZMDBmRDRLakMxMDdsYW5WUHJERGhGOFVoOTczc2hWSktjd2JZSVpONVNmaHpVV3c0Zno4YkRpdjU5cWw0NUJFQnhlVWRfRFdqVjVNT0pFMU5lZnlBQlhjWmhVc2dTajRGM3I0Mjg0MWRMdVNNVlN3bjQxeVAxcWRCajd0UGRlZGFReDktOHE5Y2UzeVhnLW13U0hiQXJ1QzlHdjYxeDJ1MHZCUDJGeXBvakl4YjJQR3RxbHkyU2dJSlhaclFQc0xyWGFOVnBsOHp3SWxn?oc=5",
-            "published": "Mon, 28 Dec 2026 21:01:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQX1hZMDBmRDRLakMxMDdsYW5WUHJERGhGOFVoOTczc2hWSktjd2JZSVpONVNmaHpVV3c0Zno4YkRpdjU5cWw0NUJFQnhlVWRfRFdqVjVNT0pFMU5lZnlBQlhjWmhVc2dTajRGM3I0Mjg0MWRMdVNNVlN3bjQxeVAxcWRCajd0UGRlZGFReDktOHE5Y2UzeVhnLW13U0hiQXJ1QzlHdjYxeDJ1MHZCUDJGeXBvakl4YjJQR3RxbHkyU2dJSlhaclFQc0xyWGFOVnBsOHp3SWxn?oc=5\" target=\"_blank\">「bZ4X」快進撃・車載全固体電池…2026年に注目を集めた「自動車」記事３選（ニュースイッチ）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
-            "site_name": "ｄメニューニュース"
-        },
-        {
-            "id": 89523,
-            "title": "電気自動車用モーター試験台の世界市場（2026年～2032年）、市場規模（自動試験台、手動試験台）・分析レポートを発表 - アットプレス",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBNjB3YmdJVkI0dmFEV3NLRjktX1hNdWFMUHpBMmFxV0FGZ1FWUS1QZ1c1VEd5UzJ0ZjdacHlXVHhvWUo0RUdBOGdiYW0yd28?oc=5",
-            "published": "Tue, 29 Dec 2026 00:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBNjB3YmdJVkI0dmFEV3NLRjktX1hNdWFMUHpBMmFxV0FGZ1FWUS1QZ1c1VEd5UzJ0ZjdacHlXVHhvWUo0RUdBOGdiYW0yd28?oc=5\" target=\"_blank\">電気自動車用モーター試験台の世界市場（2026年～2032年）、市場規模（自動試験台、手動試験台）・分析レポートを発表</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">アットプレス</font>",
-            "site_name": "アットプレス"
-        },
-        {
-            "id": 558369,
-            "title": "トヨタでも､ホンダでも､日産でもない…米誌が｢世界一安全｣と絶賛した\"日本の自動車メーカー\"の名前【自動車トップの光と影3選】 - ニコニコニュース",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MYks4S19iNWJxSVBxRGZOQW54SFNwMnRmb19ITnl0d3dabXNqaDNGa2J5cTZZRm1rb2p4dXJIUlZrLXN0eUdNcGZ2bHBPSE94MVNrQnhwZWFVck9DY0lLRUZnLXU4QjFramxrbjdiNXM3aGFia3pYeWE0VQ?oc=5",
-            "published": "Tue, 29 Dec 2026 03:18:11 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9MYks4S19iNWJxSVBxRGZOQW54SFNwMnRmb19ITnl0d3dabXNqaDNGa2J5cTZZRm1rb2p4dXJIUlZrLXN0eUdNcGZ2bHBPSE94MVNrQnhwZWFVck9DY0lLRUZnLXU4QjFramxrbjdiNXM3aGFia3pYeWE0VQ?oc=5\" target=\"_blank\">トヨタでも､ホンダでも､日産でもない…米誌が｢世界一安全｣と絶賛した\"日本の自動車メーカー\"の名前【自動車トップの光と影3選】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-            "site_name": "ニコニコニュース"
-        },
-        {
-            "id": 32673,
-            "title": "中国車排除の米法案、BYD幹部が猛反発・関税保護を痛烈批判し「米国内に工場建てる」と逆提案 - Infoseek",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjd1ljbFpnMnlTZklibEkyVU9qa1UtQXdSVWFYMVh6SzdueEwyd3E0U1FTaGJKVE50ZF9VbHNzdHlyTk00TzNndXE3OGt6RlppR2RYN3JFb18wclQ1RVhPQlVSN0R3OEl40gFuQVVfeXFMUG5QSm5LbEVieG42bGI0Mm40UzdMMkxUWVkyZXBhaF9TelNvT1BQeHBlSG1LT3djQ0tscWZESkMzYmtUZ1VleDNiY1p2LUotT3VBcy11QVR2c1M2VTBBVFdNLWtsaUZFQzY0d0c2dUE?oc=5",
-            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjd1ljbFpnMnlTZklibEkyVU9qa1UtQXdSVWFYMVh6SzdueEwyd3E0U1FTaGJKVE50ZF9VbHNzdHlyTk00TzNndXE3OGt6RlppR2RYN3JFb18wclQ1RVhPQlVSN0R3OEl40gFuQVVfeXFMUG5QSm5LbEVieG42bGI0Mm40UzdMMkxUWVkyZXBhaF9TelNvT1BQeHBlSG1LT3djQ0tscWZESkMzYmtUZ1VleDNiY1p2LUotT3VBcy11QVR2c1M2VTBBVFdNLWtsaUZFQzY0d0c2dUE?oc=5\" target=\"_blank\">中国車排除の米法案、BYD幹部が猛反発・関税保護を痛烈批判し「米国内に工場建てる」と逆提案</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Infoseek</font>",
-            "site_name": "Infoseek"
-        },
-        {
-            "id": 348413,
-            "title": "新ブランド「EMTA」、販売店調印式を開催…第一弾モデルは東京オートサロン2027で世界初公開 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuRjUtcjM3MXFiaVBTd3Vucy1iRFZBaHJsQVJvV2t1NXd1UjNVZkZaQ19vOS1BeVU1R3IzemRlYWxVWkZaVnVkelpBc3NJZG1qdU53WEN2aV8ySE55aGZv?oc=5",
-            "published": "Mon, 28 Dec 2026 04:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuRjUtcjM3MXFiaVBTd3Vucy1iRFZBaHJsQVJvV2t1NXd1UjNVZkZaQ19vOS1BeVU1R3IzemRlYWxVWkZaVnVkelpBc3NJZG1qdU53WEN2aV8ySE55aGZv?oc=5\" target=\"_blank\">新ブランド「EMTA」、販売店調印式を開催…第一弾モデルは東京オートサロン2027で世界初公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 247656,
-            "title": "アイエーエナジー、EVエコホームの自動見積をリニューアル - Dellows News",
-            "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QzZ5NldQVFZKMXNtRWJNbFcyMjQyY1JZUG9QcFNXUFQ1UGZYT0JYc3BJSFpzdEp6clZrLVRBMENPQ3pValBB?oc=5",
-            "published": "Tue, 29 Dec 2026 02:00:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTE10QzZ5NldQVFZKMXNtRWJNbFcyMjQyY1JZUG9QcFNXUFQ1UGZYT0JYc3BJSFpzdEp6clZrLVRBMENPQ3pValBB?oc=5\" target=\"_blank\">アイエーエナジー、EVエコホームの自動見積をリニューアル</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dellows News</font>",
-            "site_name": "Dellows News"
-        },
-        {
-            "id": 883217,
-            "title": "【画像・写真】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 - 週プレNEWS［週刊プレイボーイのニュースサイト］",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVWg1S1JyQnZpMWp6RkpvdHNUYm02Tk90czUzbUV2a1Z5RWowanJPbWhoZnpmQ3ZKNkRPNjBMWktlWURvNHJNbng2WUthb3BBOU5ENW13dk9MTkhRX0FOSUNValZfLUE0Unc?oc=5",
-            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVWg1S1JyQnZpMWp6RkpvdHNUYm02Tk90czUzbUV2a1Z5RWowanJPbWhoZnpmQ3ZKNkRPNjBMWktlWURvNHJNbng2WUthb3BBOU5ENW13dk9MTkhRX0FOSUNValZfLUE0Unc?oc=5\" target=\"_blank\">【画像・写真】EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">週プレNEWS［週刊プレイボーイのニュースサイト］</font>",
-            "site_name": "週プレNEWS［週刊プレイボーイのニュースサイト］"
-        },
-        {
-            "id": 415694,
-            "title": "EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感 - 週プレNEWS［週刊プレイボーイのニュースサイト］",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05T2c0LUhNc2dYWXI5ZDFQcDFKc3VXNnBmS01VMTBhWW5aTXcwcDhhbGxyaTNTdjhnYThEZHJ6VVlUZjdGUzdobnl1d29RbFIyS08zLVp5VGpzcWVQMjRYbzNn?oc=5",
-            "published": "Mon, 28 Dec 2026 23:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE05T2c0LUhNc2dYWXI5ZDFQcDFKc3VXNnBmS01VMTBhWW5aTXcwcDhhbGxyaTNTdjhnYThEZHJ6VVlUZjdGUzdobnl1d29RbFIyS08zLVp5VGpzcWVQMjRYbzNn?oc=5\" target=\"_blank\">EVへの特例加算の公算も‥‥。自動車重量税にくすぶる不公平感</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">週プレNEWS［週刊プレイボーイのニュースサイト］</font>",
-            "site_name": "週プレNEWS［週刊プレイボーイのニュースサイト］"
-        },
-        {
-            "id": 316652,
-            "title": "Grabは、地域社会におけるグリーン変革の潮流を推進しています。 - Vietnam.vn",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVEg4RmxMZ25DMTllbERmWk9VTk9EMkx6VEhWbXM0Uk1kbWpCbUpueFNrVmJHVmJaXzZVazNwbXZ3bkd0bXZnWmd1dnJhbmxROXZzb2l2bDZ6TlRPbTBhR0JxOFVLckhBLU5aRmxQTFJ3dVZDTHNDLUw5dW10QWlEbFh3cnRIbUE?oc=5",
-            "published": "Tue, 29 Dec 2026 01:27:55 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPVEg4RmxMZ25DMTllbERmWk9VTk9EMkx6VEhWbXM0Uk1kbWpCbUpueFNrVmJHVmJaXzZVazNwbXZ3bkd0bXZnWmd1dnJhbmxROXZzb2l2bDZ6TlRPbTBhR0JxOFVLckhBLU5aRmxQTFJ3dVZDTHNDLUw5dW10QWlEbFh3cnRIbUE?oc=5\" target=\"_blank\">Grabは、地域社会におけるグリーン変革の潮流を推進しています。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-            "site_name": "Vietnam.vn"
-        },
-        {
-            "id": 123165,
-            "title": "テスラの運転支援システム、公道試験を開始 - NNAアジア",
-            "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SVThtTzV6UjdHMXpMcTB3YVZkQ1V6YzZqdzYtRVJTRW5ZQkM2WENRalZWbUFXZzVoUVl1U2x2NEFnVk45Znc?oc=5",
-            "published": "Mon, 28 Dec 2026 15:00:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiRkFVX3lxTE9SVThtTzV6UjdHMXpMcTB3YVZkQ1V6YzZqdzYtRVJTRW5ZQkM2WENRalZWbUFXZzVoUVl1U2x2NEFnVk45Znc?oc=5\" target=\"_blank\">テスラの運転支援システム、公道試験を開始</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NNAアジア</font>",
-            "site_name": "NNAアジア"
-        },
-        {
-            "id": 611997,
-            "title": "ボルボカーズ、ベルギーのゲント工場を合弁化…中国吉利に株式75%売却へ 1枚目の写真・画像 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZmhCNnp2czhVOFNYVUJxelpQaW5aMHNteDBJejk4Y0FJWHJHVHd3Tldqbl9icVQxNjlhZVY2ZGNUWHpQMnRDWC0yOEowemRFbkdRX281M2JQVzdMcUNaeFJ5UFlySTBERk56dFZVQQ?oc=5",
-            "published": "Mon, 28 Dec 2026 07:30:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFBsZmhCNnp2czhVOFNYVUJxelpQaW5aMHNteDBJejk4Y0FJWHJHVHd3Tldqbl9icVQxNjlhZVY2ZGNUWHpQMnRDWC0yOEowemRFbkdRX281M2JQVzdMcUNaeFJ5UFlySTBERk56dFZVQQ?oc=5\" target=\"_blank\">ボルボカーズ、ベルギーのゲント工場を合弁化…中国吉利に株式75%売却へ 1枚目の写真・画像</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 682805,
-            "title": "トヨタ車体「“軽より小さな”クルマ」COMSの“生産終了”を発表！ 16年の歴史に幕（くるまのニュース） | 自動車情報・ニュース - carview!",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTNWSzhqMHpuZFVPeklYRGxfSDJyVjhzeDFab2N4Yy1kSWpxbU53Z1dMZ3JJN0ZPNEhqV2MyQkltOTF2UnFSNTJNVDBoaGR3WDNuTmFkVVJqdFBual84Y2pDMlNuOWdMR1lNUGNEOGhZVlBKaVRRdjNjekIxcE5HR2FlWnkwcmZOeF82ck1yY1dNNTJsVzZN?oc=5",
-            "published": "Mon, 28 Dec 2026 07:10:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNNTNWSzhqMHpuZFVPeklYRGxfSDJyVjhzeDFab2N4Yy1kSWpxbU53Z1dMZ3JJN0ZPNEhqV2MyQkltOTF2UnFSNTJNVDBoaGR3WDNuTmFkVVJqdFBual84Y2pDMlNuOWdMR1lNUGNEOGhZVlBKaVRRdjNjekIxcE5HR2FlWnkwcmZOeF82ck1yY1dNNTJsVzZN?oc=5\" target=\"_blank\">トヨタ車体「“軽より小さな”クルマ」COMSの“生産終了”を発表！ 16年の歴史に幕（くるまのニュース） | 自動車情報・ニュース</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">carview!</font>",
-            "site_name": "carview!"
-        },
-        {
-            "id": 622824,
-            "title": "ホンダ新型「N-BOX」登場へ！ 大人気「軽スライドドア“ワゴン”」に新モデル2028年登場…どんな車になるのか - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTZ1OFNjS2FhT25TbkJEa1hBQUk1NEVuRVAxSkh4OUVIZDV4dFRoS3dCQl9RWWxwelVCdHFoeDRiWkVLdUdJRUViVDB6MUlFekNDZGVjZzVfM1dYT2ZKcGxBVlJjREpvdkVscC1wMkdHQk1VMlJlQnEtMDVuSlZBY0ZVYlRKODQ4YVHSAYYBQVVfeXFMT3NXRDdka3BWTXZCNVZoOXliaV9LdlNybU42THlzTzh3YVZJTkVmbGlHOXFHMk5OWFJhbkdHVUJGRXhLZEUwakZYUDRKbzZvNlQ4d3UwZEdYMEcxd1dleEJDejQzN2NnR05XS0Rxb2MwaGl3OTk3T0x3S3RtemFSTkpCTHJPcVE?oc=5",
-            "published": "Mon, 28 Dec 2026 06:30:00 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNUTZ1OFNjS2FhT25TbkJEa1hBQUk1NEVuRVAxSkh4OUVIZDV4dFRoS3dCQl9RWWxwelVCdHFoeDRiWkVLdUdJRUViVDB6MUlFekNDZGVjZzVfM1dYT2ZKcGxBVlJjREpvdkVscC1wMkdHQk1VMlJlQnEtMDVuSlZBY0ZVYlRKODQ4YVHSAYYBQVVfeXFMT3NXRDdka3BWTXZCNVZoOXliaV9LdlNybU42THlzTzh3YVZJTkVmbGlHOXFHMk5OWFJhbkdHVUJGRXhLZEUwakZYUDRKbzZvNlQ4d3UwZEdYMEcxd1dleEJDejQzN2NnR05XS0Rxb2MwaGl3OTk3T0x3S3RtemFSTkpCTHJPcVE?oc=5\" target=\"_blank\">ホンダ新型「N-BOX」登場へ！ 大人気「軽スライドドア“ワゴン”」に新モデル2028年登場…どんな車になるのか</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ｄメニューニュース</font>",
-            "site_name": "ｄメニューニュース"
-        },
-        {
-            "id": 628091,
-            "title": "Hung Thinh EV Truck社がホーチミン市に電気トラックのショールームをオープン。 - Vietnam.vn",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcm1SeVFDajRFbXdLVTV6QlNWN3I5TzBuMi00aG1hM3pVNXEtOGtVcGFXd1dRZ2VrS01TTGxjbE5raXI2SE4wOXhfYmtlSTZyM1NsbElKX1dsb0JVY0x2bGs3X2hzbjJMMGJsUGdpWEd1c2dOWF9iVUstTDJHMkN6UG1zZGNiQThCX1lILTItNjFpVk0?oc=5",
-            "published": "Mon, 28 Dec 2026 07:45:29 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcm1SeVFDajRFbXdLVTV6QlNWN3I5TzBuMi00aG1hM3pVNXEtOGtVcGFXd1dRZ2VrS01TTGxjbE5raXI2SE4wOXhfYmtlSTZyM1NsbElKX1dsb0JVY0x2bGs3X2hzbjJMMGJsUGdpWEd1c2dOWF9iVUstTDJHMkN6UG1zZGNiQThCX1lILTItNjFpVk0?oc=5\" target=\"_blank\">Hung Thinh EV Truck社がホーチミン市に電気トラックのショールームをオープン。</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>",
-            "site_name": "Vietnam.vn"
-        },
-        {
-            "id": 490401,
-            "title": "【重要】EV急速充電器「FLASH」一部時間帯のご利用休止について（アネスト岩田ターンパイク箱根スカイラウンジ・1月2日） - ニコニコニュース",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HR2pYTE5YbGdNTy1KV1JmeXpQZHlLRDU1RFNOT01HMFQ2aW5JbGhTaS1MXzlZTkZOS1gwbWVsb2puc2xDOWc4d2d3T0Z0R3dBTTAtaERJcXZqU0pOaGVNY2R0c3JWS3F1?oc=5",
-            "published": "Mon, 28 Dec 2026 04:30:30 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HR2pYTE5YbGdNTy1KV1JmeXpQZHlLRDU1RFNOT01HMFQ2aW5JbGhTaS1MXzlZTkZOS1gwbWVsb2puc2xDOWc4d2d3T0Z0R3dBTTAtaERJcXZqU0pOaGVNY2R0c3JWS3F1?oc=5\" target=\"_blank\">【重要】EV急速充電器「FLASH」一部時間帯のご利用休止について（アネスト岩田ターンパイク箱根スカイラウンジ・1月2日）</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-            "site_name": "ニコニコニュース"
-        },
-        {
-            "id": 892340,
-            "title": "テスラ「スーパーチャージャー」、セブン‐イレブン3店舗で運用開始…佐賀・山口・富山に設置 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QUERjWnVHNUt6cXRBa2JWUndteGoyV1VISWVWcVdYQml3Z0R4YXZoTl9qdmpUeWhFR3RxdXNCQmJFS3h2VktXLW5RUmFacVo3RkFTSzVpN0dwWmVNeFlv?oc=5",
-            "published": "Mon, 28 Dec 2026 03:45:02 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QUERjWnVHNUt6cXRBa2JWUndteGoyV1VISWVWcVdYQml3Z0R4YXZoTl9qdmpUeWhFR3RxdXNCQmJFS3h2VktXLW5RUmFacVo3RkFTSzVpN0dwWmVNeFlv?oc=5\" target=\"_blank\">テスラ「スーパーチャージャー」、セブン‐イレブン3店舗で運用開始…佐賀・山口・富山に設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 387802,
-            "title": "レクサス『TZ』、発光エンブレム採用…東海理化が新開発 - レスポンス（Response.jp）",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wQzdzWk1kZktVOWhkTmNSZnZ6WmxPQVZCMGJEeHY5c2FNbnRvZWVMVWtXdFVKc2pQVHBrZ3FQSkw1WTVCZGF6Tlg2QnVzMEVYSEI2NnQ0ejlGYjNvdWVn?oc=5",
-            "published": "Mon, 28 Dec 2026 06:00:03 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wQzdzWk1kZktVOWhkTmNSZnZ6WmxPQVZCMGJEeHY5c2FNbnRvZWVMVWtXdFVKc2pQVHBrZ3FQSkw1WTVCZGF6Tlg2QnVzMEVYSEI2NnQ0ejlGYjNvdWVn?oc=5\" target=\"_blank\">レクサス『TZ』、発光エンブレム採用…東海理化が新開発</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">レスポンス（Response.jp）</font>",
-            "site_name": "レスポンス（Response.jp）"
-        },
-        {
-            "id": 581287,
-            "title": "今年選んだ3台の名車達、特に「アルピーヌA290」にしびれた理由【2026年の個人的隠れ名車3選】 - モーターファン",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wRFNWYW10bmdRaHV6MnJIalNZSkhmek8zTjFESXhOUk9qa1dyY3ZjdDFYbWRMZUhaak9vR2dRZzM4MHlPRUdOOS1KLUg2Zw?oc=5",
-            "published": "Mon, 28 Dec 2026 06:16:11 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wRFNWYW10bmdRaHV6MnJIalNZSkhmek8zTjFESXhOUk9qa1dyY3ZjdDFYbWRMZUhaak9vR2dRZzM4MHlPRUdOOS1KLUg2Zw?oc=5\" target=\"_blank\">今年選んだ3台の名車達、特に「アルピーヌA290」にしびれた理由【2026年の個人的隠れ名車3選】</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
+            "id": 720009,
+            "title": "TOYOTA_RAV4 PHEV_MECHANISM_51 | Motor Fan｜自動車情報のモーターファン - モーターファン",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZeXpDMFZQbmczUUo5TFZQVzdHWnI1WXpqWVJrMi1LSnh2RWlLN0pKaDhpMldtX0JKdlBNc2FiVHgxSVV6NGx0UVVfOGJoZTk4ZkxhRlpvU2hnWGFvbUVOYU1HbWxEQTd5QVBVb1NyZ1k3Wi1qVVE?oc=5",
+            "published": "Tue, 29 Dec 2026 05:20:09 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZeXpDMFZQbmczUUo5TFZQVzdHWnI1WXpqWVJrMi1LSnh2RWlLN0pKaDhpMldtX0JKdlBNc2FiVHgxSVV6NGx0UVVfOGJoZTk4ZkxhRlpvU2hnWGFvbUVOYU1HbWxEQTd5QVBVb1NyZ1k3Wi1qVVE?oc=5\" target=\"_blank\">TOYOTA_RAV4 PHEV_MECHANISM_51 | Motor Fan｜自動車情報のモーターファン</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">モーターファン</font>",
             "site_name": "モーターファン"
         },
         {
-            "id": 471024,
-            "title": "テスラ「スーパーチャージャー」、セブン‐イレブン3店舗で運用開始…佐賀・山口・富山に設置 - au Webポータル",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wZnNYQVlzR19KMVVWYkxQSHhmOVB2NG95Q0FxZ1U2dzFYZFV1eVg0eFBnZXJVRS1uSWRtZ2ZVN29VdVdhZl93NVEwMGdsLWtJU0xwOFBFOUtaTHhKelY1Rl9XZFg2QkVhS0F3WFl3?oc=5",
-            "published": "Mon, 28 Dec 2026 04:18:29 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE8wZnNYQVlzR19KMVVWYkxQSHhmOVB2NG95Q0FxZ1U2dzFYZFV1eVg0eFBnZXJVRS1uSWRtZ2ZVN29VdVdhZl93NVEwMGdsLWtJU0xwOFBFOUtaTHhKelY1Rl9XZFg2QkVhS0F3WFl3?oc=5\" target=\"_blank\">テスラ「スーパーチャージャー」、セブン‐イレブン3店舗で運用開始…佐賀・山口・富山に設置</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">au Webポータル</font>",
-            "site_name": "au Webポータル"
-        },
-        {
-            "id": 625338,
-            "title": "固体電池市場、2035年に149億580万米ドル規模へ急成長｜CAGR - ニコニコニュース",
-            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yRVJIVG9zZ2pNNUJmZHZ6MG55N2tyYjdIQmJSdWFhakx3dV92cW5QWGhyZUhpUFM4MFJ6NUZPV2UzUFJrZFZPcVJMWkQ3OXY0UU1Ya0pUM2pIUVYwZHJTN2lJZ3ZXRndTaGtyajFnOTJWR3VSRmlxazRNbw?oc=5",
-            "published": "Tue, 29 Dec 2026 02:09:19 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1yRVJIVG9zZ2pNNUJmZHZ6MG55N2tyYjdIQmJSdWFhakx3dV92cW5QWGhyZUhpUFM4MFJ6NUZPV2UzUFJrZFZPcVJMWkQ3OXY0UU1Ya0pUM2pIUVYwZHJTN2lJZ3ZXRndTaGtyajFnOTJWR3VSRmlxazRNbw?oc=5\" target=\"_blank\">固体電池市場、2035年に149億580万米ドル規模へ急成長｜CAGR</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ニコニコニュース</font>",
-            "site_name": "ニコニコニュース"
-        },
-        {
-            "id": 979255,
-            "title": "車両価格は日本円で約315万円から。日産の中国市場向け新型PHEVモデル「NX7」が登場 - カー・アンド・ドライバー",
-            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11U1dhQ2p5WUh3ZkpZRkVrV2JqZW5YNE1ETzk2NmxkTHg4ZC0yWFlhazg4YTYxbDZ0Y2o0MzNjVmZhMUF3R2RZMFJZZzhOZC1NOURJOXVMZ3A?oc=5",
-            "published": "Mon, 28 Dec 2026 09:40:13 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE11U1dhQ2p5WUh3ZkpZRkVrV2JqZW5YNE1ETzk2NmxkTHg4ZC0yWFlhazg4YTYxbDZ0Y2o0MzNjVmZhMUF3R2RZMFJZZzhOZC1NOURJOXVMZ3A?oc=5\" target=\"_blank\">車両価格は日本円で約315万円から。日産の中国市場向け新型PHEVモデル「NX7」が登場</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">カー・アンド・ドライバー</font>",
-            "site_name": "カー・アンド・ドライバー"
-        },
-        {
-            "id": 526944,
-            "title": "XPENG、快適性重視のロボタクシー「YoYo」公開 - 디지털투데이",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZllvMnQ3VmY4VlJMcHU0cUpIc3drZ3lyXzhfbU9VWkF5YUIwamZndk13T3lPVFhvdjVpQTVNSXhvdjN4M1dLZEJrMVBQV0hxNGw4blptSE9TZGZhaWptRWtPb09nczQwSWVPRy1KSGFreVh3UjZBa2tWcVpyanBINVFiUkxhcm04Y1ZLdE9ZdGIxaHJWcUlOeUZ6VldJelFWZTdndlIxMkxWQ0xPUERCb0ZKbzJ6bW5lMXJ6eDNUMy0?oc=5",
-            "published": "Mon, 28 Dec 2026 05:53:20 GMT",
-            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZllvMnQ3VmY4VlJMcHU0cUpIc3drZ3lyXzhfbU9VWkF5YUIwamZndk13T3lPVFhvdjVpQTVNSXhvdjN4M1dLZEJrMVBQV0hxNGw4blptSE9TZGZhaWptRWtPb09nczQwSWVPRy1KSGFreVh3UjZBa2tWcVpyanBINVFiUkxhcm04Y1ZLdE9ZdGIxaHJWcUlOeUZ6VldJelFWZTdndlIxMkxWQ0xPUERCb0ZKbzJ6bW5lMXJ6eDNUMy0?oc=5\" target=\"_blank\">XPENG、快適性重視のロボタクシー「YoYo」公開</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">디지털투데이</font>",
-            "site_name": "디지털투데이"
+            "id": 199994,
+            "title": "固体電池市場、2035年に149億580万米ドル規模へ急成長｜CAGR 32.5％、次世代EVバッテリー高エネルギー密度・急速充電・安全性向上が市場拡大を加速 - Excite エキサイト",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53b1RrcjFaQU5ZemJ2UmV4aE4wNVY2TGpON1dMVXI0YTBDRnZWY3FnbjVUcVYyc3hXek1vSFJsdU5fdjg0aGtDUHpaVmFxMUI5ZHdNb0pOTFYtZDZZUEx5MUotNHQyMmNRcnc?oc=5",
+            "published": "Tue, 29 Dec 2026 02:00:00 GMT",
+            "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE53b1RrcjFaQU5ZemJ2UmV4aE4wNVY2TGpON1dMVXI0YTBDRnZWY3FnbjVUcVYyc3hXek1vSFJsdU5fdjg0aGtDUHpaVmFxMUI5ZHdNb0pOTFYtZDZZUEx5MUotNHQyMmNRcnc?oc=5\" target=\"_blank\">固体電池市場、2035年に149億580万米ドル規模へ急成長｜CAGR 32.5％、次世代EVバッテリー高エネルギー密度・急速充電・安全性向上が市場拡大を加速</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Excite エキサイト</font>",
+            "site_name": "Excite エキサイト"
         }
     ]
 }
